@@ -1,0 +1,43 @@
+{
+  "hybrid": true,
+  "multi": true,
+  "clearance": true,
+  "history": true,
+  "arc": true,
+  "ik": true,
+  "ik_control": true,
+  "efficiency": false,
+  "init": null,
+  "device": "cpu",
+  "envs": 8,
+  "rollout": 128,
+  "updates": 120,
+  "minibatch": 512,
+  "epochs": 4,
+  "lr": 0.001,
+  "gamma": 0.97,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.015,
+  "seed": 111234,
+  "output": "runs\\ppo\\phase11\\control",
+  "save_every": 25,
+  "temperature": 0.35,
+  "hardware": "CPU",
+  "torch": "2.10.0+cu128",
+  "motion_costs": null,
+  "parameters": 32417,
+  "history_settings": {
+    "window": 4,
+    "progress_m": 0.005,
+    "small_deg": 6.0,
+    "repeat_cost": 0.25,
+    "idle_cost": 0.1,
+    "head_lr_factor": 1.0
+  },
+  "ik_settings": {
+    "tolerance": 0.001,
+    "attempts": 8,
+    "level": 4
+  }
+}

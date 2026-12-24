@@ -1,0 +1,20 @@
+{
+  "device": "cuda",
+  "envs": 8,
+  "rollout": 256,
+  "updates": 500,
+  "minibatch": 512,
+  "epochs": 5,
+  "lr": 0.0005,
+  "gamma": 0.97,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.015,
+  "seed": 42,
+  "output": "runs\\ppo\\cuda_full",
+  "save_every": 25,
+  "temperature": 0.35,
+  "hardware": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "parameters": 81195
+}

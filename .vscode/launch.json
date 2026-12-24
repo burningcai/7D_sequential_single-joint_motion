@@ -1,0 +1,372 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MuJoCo | Phase 11 Combined",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase11",
+            "args": ["--mode", "combined", "--seed", "12000048", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 11 IK PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase11",
+            "args": ["--mode", "guard", "--seed", "12000048", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 11 IK Search",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase11",
+            "args": ["--mode", "multi", "--seed", "11000000", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Phase 11 IK PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--ik", "--envs", "8", "--rollout", "128", "--updates", "120", "--epochs", "4", "--lr", "0.001", "--seed", "111234", "--device", "cpu"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 10 Adaptive",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase10/student.pt", "--level", "4",
+                     "--seed", "9800140", "--adaptive", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 10 Three-step Beam",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase9/policy.pt", "--level", "4",
+                     "--seed", "9800140", "--beam", "3", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 10 Student",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase10/student.pt", "--level", "4",
+                     "--seed", "9800140", "--no-guard", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 10 Search",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.plan_eval",
+            "args": ["--output", "runs/ppo/beam_eval", "--workers", "5"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "MuJoCo | Phase 9 Arc PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase9/policy.pt", "--level", "4",
+                     "--seed", "8100684", "--no-guard", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Phase 9 Arc + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--arc", "--efficiency", "--init", "examples/phase8/policy.pt",
+                     "--device", "cuda", "--seed", "91234", "--lr", "0.000105",
+                     "--entropy", "0.012", "--updates", "200"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Phase 9 vs Phase 8",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.eval_multi",
+            "args": ["--policy", "examples/phase9/policy.pt", "--baseline", "examples/phase8/policy.pt",
+                     "--seed", "8100000", "--count", "200", "--output", "runs/ppo/arc_eval"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 8 History PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase8/policy.pt", "--level", "4",
+                     "--seed", "8100603", "--no-guard", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Phase 8 History + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--history", "--efficiency", "--init", "examples/phase7/policy.pt",
+                     "--device", "cuda", "--seed", "81234", "--lr", "0.00012",
+                     "--entropy", "0.012", "--updates", "300"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Phase 8 vs Phase 7",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.eval_multi",
+            "args": ["--policy", "examples/phase8/policy.pt", "--baseline", "examples/phase7/policy.pt",
+                     "--seed", "8100000", "--count", "200", "--output", "runs/ppo/history_eval"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 7 Pure PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase7/policy.pt", "--level", "4",
+                     "--seed", "7000078", "--no-guard", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Phase 7 Clearance + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--clearance", "--efficiency", "--init", "examples/phase6/policy.pt",
+                     "--device", "cuda", "--seed", "71234", "--lr", "0.00022",
+                     "--entropy", "0.010", "--updates", "500"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Phase 7 vs Phase 6",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.eval_multi",
+            "args": ["--policy", "examples/phase7/policy.pt", "--baseline", "examples/phase6/policy.pt",
+                     "--seed", "8100000", "--count", "200", "--output", "runs/ppo/clearance_eval"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 6 Multi-obstacle",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase6/policy.pt", "--level", "4",
+                     "--seed", "7000078", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Phase 6 Attention + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--multi", "--efficiency", "--init", "examples/phase51/policy.pt",
+                     "--device", "cuda", "--seed", "61234", "--lr", "0.00023",
+                     "--entropy", "0.012", "--updates", "500"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Phase 6 Generalization",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.eval_multi",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 5.1 + Recovery",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase51/policy.pt", "--seed", "2000202", "--recover", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Hybrid PPO 5.1",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/phase51/policy.pt", "--seed", "2000003", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Hybrid PPO 5.1 + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--hybrid", "--init", "examples/hybrid/policy.pt", "--efficiency",
+                     "--seed", "31415", "--updates", "300", "--lr", "0.00013",
+                     "--entropy", "0.008", "--device", "cuda"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Phase 5.1 vs control",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.compare",
+            "args": ["--efficient", "examples/phase51/policy.pt", "--control",
+                     "examples/phase51/control.pt", "--output", "runs/ppo/phase51_comparison"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Hybrid PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/hybrid/policy.pt", "--seed", "2000003", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | Hybrid PPO + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--hybrid", "--device", "cuda"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Evaluate | Hybrid vs discrete vs linear",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.compare",
+            "args": ["--hybrid", "examples/hybrid/policy.pt", "--output", "runs/ppo/hybrid_comparison"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | MLP + PPO",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/ppo/policy.pt", "--seed", "2000003", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | PPO + CUDA",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train_ppo",
+            "args": ["--device", "cuda"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "Monitor | TensorBoard",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "tensorboard.main",
+            "args": ["--logdir", "runs/ppo", "--host", "127.0.0.1", "--port", "6006"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | PPO vs linear",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.compare",
+            "args": ["--policy", "examples/ppo/policy.pt", "--output", "runs/ppo/comparison"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | RL obstacle avoidance",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--policy", "examples/policy.json", "--seed", "2000003", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | J1 - J3 - J2",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.demo",
+            "args": ["--commands", "1:90", "3:10", "2:100", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train | 1200 episodes",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.train",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        }
+    ]
+}

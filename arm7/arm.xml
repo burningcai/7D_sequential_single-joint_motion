@@ -1,0 +1,72 @@
+<mujoco model="Sequential 7R">
+  <compiler angle="degree" autolimits="true"/>
+  <option timestep="0.01"/>
+  <visual>
+    <rgba haze=".12 .17 .23 1"/>
+    <global azimuth="130" elevation="-22" offwidth="1280" offheight="800"/>
+    <quality shadowsize="2048"/>
+  </visual>
+  <statistic center="0.35 0 0.42" extent="1.35"/>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".14 .22 .32" rgb2=".07 .10 .15"
+             width="512" height="512"/>
+    <texture name="grid" type="2d" builtin="checker" width="512" height="512"
+             rgb1=".14 .19 .25" rgb2=".17 .22 .28"/>
+    <material name="floor" texture="grid" texrepeat="8 8" texuniform="true" reflectance=".08"/>
+    <material name="arm" rgba=".82 .9 .95 1" specular=".5"/>
+    <material name="motor" rgba=".09 .20 .32 1"/>
+  </asset>
+  <default>
+    <joint type="hinge" range="-165 165"/>
+    <geom type="capsule" size=".032" material="arm"/>
+    <default class="cover">
+      <geom type="sphere" size=".038" material="motor" contype="0" conaffinity="0" mass="0"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="0 -1.5 2.8" dir="0 .5 -1" directional="true"/>
+    <geom name="floor" type="plane" size="0 0 .05" material="floor"/>
+    <geom type="cylinder" pos="0 0 .035" size=".115 .035" material="motor" contype="0" conaffinity="0"/>
+    <body name="goal" mocap="true" pos="0 0 -2">
+      <site name="target" size=".04" rgba=".07 .95 .53 .6"/>
+    </body>
+    <body name="obstacle" mocap="true" pos="0 0 -3">
+      <geom name="ball" type="sphere" size=".085" rgba=".98 .23 .12 .86"/>
+    </body>
+    <body name="link1" pos="0 0 .08">
+      <joint name="j1" axis="0 0 1"/>
+      <geom name="g1" fromto="0 0 0 0 0 .22" size=".046"/>
+      <body name="link2" pos="0 0 .22">
+        <joint name="j2" axis="0 -1 0" range="-110 125"/>
+        <geom class="cover" size=".052"/>
+        <geom name="g2" fromto="0 0 0 .25 0 0" size=".041"/>
+        <body name="link3" pos=".25 0 0">
+          <joint name="j3" axis="1 0 0"/>
+          <geom class="cover" size=".044"/>
+          <geom name="g3" fromto="0 0 0 .13 0 0" size=".038"/>
+          <body name="link4" pos=".13 0 0">
+            <joint name="j4" axis="0 -1 0" range="-140 140"/>
+            <geom class="cover" size=".043"/>
+            <geom name="g4" fromto="0 0 0 .22 0 0" size=".036"/>
+            <body name="link5" pos=".22 0 0">
+              <joint name="j5" axis="1 0 0"/>
+              <geom class="cover"/>
+              <geom name="g5" fromto="0 0 0 .11 0 0"/>
+              <body name="link6" pos=".11 0 0">
+                <joint name="j6" axis="0 -1 0" range="-120 120"/>
+                <geom class="cover" size=".034"/>
+                <geom name="g6" fromto="0 0 0 .10 0 0" size=".028"/>
+                <body name="link7" pos=".10 0 0">
+                  <joint name="j7" axis="0 0 1"/>
+                  <geom class="cover" size=".031"/>
+                  <geom name="g7" fromto="0 0 0 .12 0 0" size=".023" material="motor"/>
+                  <site name="tcp" pos=".12 0 0" size=".023" rgba="1 .68 .08 1"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

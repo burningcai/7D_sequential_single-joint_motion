@@ -1,0 +1,3439 @@
+{
+  "seed": 8100000,
+  "count_per_level": 200,
+  "policy": "examples\\phase9\\policy.pt",
+  "baseline": "examples\\phase8\\policy.pt",
+  "temperature": 0.35,
+  "levels": {
+    "1": {
+      "first_seed": 8100000,
+      "history_raw": {
+        "episodes": 200,
+        "success_rate": 0.98,
+        "collision_rate": 0.005,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.0308381349324554,
+        "mean_steps": 8.62,
+        "mean_return": 9.648107336633498,
+        "successes": 196,
+        "timeouts": 3,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 1,
+        "mean_time_s": 1.6542500000000002,
+        "successful_mean_time_s": 1.6468877551020409,
+        "mean_rotation_deg": 144.93419104210915,
+        "successful_mean_rotation_deg": 144.43239102721552,
+        "successful_mean_steps": 8.285714285714286,
+        "mean_distance": 0.0308381349324554,
+        "successful_mean_distance": 0.027692245175207415,
+        "mean_micro_steps": 0.405,
+        "successful_mean_micro_steps": 0.25,
+        "mean_reversals": 0.14,
+        "successful_mean_reversals": 0.11734693877551021,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1321,
+            "collisions": 1,
+            "rate": 0.000757002271006813
+          },
+          "repeat": {
+            "commands": 203,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.98,
+            "collision_rate": 0.005,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0308381349324554,
+            "mean_steps": 8.62,
+            "mean_return": 9.648107336633498,
+            "successes": 196,
+            "timeouts": 3,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 1,
+            "mean_time_s": 1.6542500000000002,
+            "successful_mean_time_s": 1.6468877551020409,
+            "mean_rotation_deg": 144.93419104210915,
+            "successful_mean_rotation_deg": 144.43239102721552,
+            "successful_mean_steps": 8.285714285714286,
+            "mean_distance": 0.0308381349324554,
+            "successful_mean_distance": 0.027692245175207415,
+            "mean_micro_steps": 0.405,
+            "successful_mean_micro_steps": 0.25,
+            "mean_reversals": 0.14,
+            "successful_mean_reversals": 0.11734693877551021
+          }
+        }
+      },
+      "arc_raw": {
+        "episodes": 200,
+        "success_rate": 0.985,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.03422357454474341,
+        "mean_steps": 7.945,
+        "mean_return": 9.681252940510618,
+        "successes": 197,
+        "timeouts": 3,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.5852000000000004,
+        "successful_mean_time_s": 1.5671065989847723,
+        "mean_rotation_deg": 139.17340489276103,
+        "successful_mean_rotation_deg": 137.70296613411,
+        "successful_mean_steps": 7.5786802030456855,
+        "mean_distance": 0.03422357454474341,
+        "successful_mean_distance": 0.029879565296264086,
+        "mean_micro_steps": 0.21,
+        "successful_mean_micro_steps": 0.1218274111675127,
+        "mean_reversals": 0.075,
+        "successful_mean_reversals": 0.07106598984771574,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1252,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 137,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.985,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.03422357454474341,
+            "mean_steps": 7.945,
+            "mean_return": 9.681252940510618,
+            "successes": 197,
+            "timeouts": 3,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5852000000000004,
+            "successful_mean_time_s": 1.5671065989847723,
+            "mean_rotation_deg": 139.17340489276103,
+            "successful_mean_rotation_deg": 137.70296613411,
+            "successful_mean_steps": 7.5786802030456855,
+            "mean_distance": 0.03422357454474341,
+            "successful_mean_distance": 0.029879565296264086,
+            "mean_micro_steps": 0.21,
+            "successful_mean_micro_steps": 0.1218274111675127,
+            "mean_reversals": 0.075,
+            "successful_mean_reversals": 0.07106598984771574
+          }
+        }
+      },
+      "ablated_raw": {
+        "episodes": 200,
+        "success_rate": 0.96,
+        "collision_rate": 0.04,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.0430080496120679,
+        "mean_steps": 7.23,
+        "mean_return": 9.362008189837372,
+        "successes": 192,
+        "timeouts": 0,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 8,
+        "mean_time_s": 1.5061000000000007,
+        "successful_mean_time_s": 1.5475520833333338,
+        "mean_rotation_deg": 132.3469625583702,
+        "successful_mean_rotation_deg": 135.99598952553302,
+        "successful_mean_steps": 7.416666666666667,
+        "mean_distance": 0.0430080496120679,
+        "successful_mean_distance": 0.03063342868705525,
+        "mean_micro_steps": 0.095,
+        "successful_mean_micro_steps": 0.09895833333333333,
+        "mean_reversals": 0.07,
+        "successful_mean_reversals": 0.07291666666666667,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 5,
+            "rate": 0.025
+          },
+          "switch": {
+            "commands": 1117,
+            "collisions": 3,
+            "rate": 0.0026857654431512983
+          },
+          "repeat": {
+            "commands": 129,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 5
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.96,
+            "collision_rate": 0.04,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0430080496120679,
+            "mean_steps": 7.23,
+            "mean_return": 9.362008189837372,
+            "successes": 192,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 8,
+            "mean_time_s": 1.5061000000000007,
+            "successful_mean_time_s": 1.5475520833333338,
+            "mean_rotation_deg": 132.3469625583702,
+            "successful_mean_rotation_deg": 135.99598952553302,
+            "successful_mean_steps": 7.416666666666667,
+            "mean_distance": 0.0430080496120679,
+            "successful_mean_distance": 0.03063342868705525,
+            "mean_micro_steps": 0.095,
+            "successful_mean_micro_steps": 0.09895833333333333,
+            "mean_reversals": 0.07,
+            "successful_mean_reversals": 0.07291666666666667
+          }
+        }
+      },
+      "paired_raw": {
+        "both_succeeded": 196,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.6468877551020409,
+          "rotation_deg": 144.43239102721552,
+          "steps": 8.285714285714286,
+          "distance": 0.027692245175207415,
+          "micro_steps": 0.25,
+          "reversals": 0.11734693877551021
+        },
+        "arc_only": 1,
+        "arc": {
+          "time_s": 1.5678061224489799,
+          "rotation_deg": 137.77261381478843,
+          "steps": 7.566326530612245,
+          "distance": 0.029864542373861123,
+          "micro_steps": 0.12244897959183673,
+          "reversals": 0.07142857142857142
+        },
+        "success": {
+          "delta": 0.005,
+          "ci95": [
+            0.0,
+            0.015
+          ],
+          "before_only": 0,
+          "after_only": 1
+        },
+        "vs_ablated_success": {
+          "delta": 0.025,
+          "ci95": [
+            0.0,
+            0.05
+          ],
+          "before_only": 1,
+          "after_only": 6
+        },
+        "collision": {
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "before_only": 1,
+          "after_only": 0
+        },
+        "vs_ablated_collision": {
+          "delta": -0.04,
+          "ci95": [
+            -0.07,
+            -0.015
+          ],
+          "before_only": 8,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": 0.0,
+          "ci95": [
+            -0.015,
+            0.015
+          ],
+          "before_only": 1,
+          "after_only": 1
+        },
+        "vs_ablated_timeout": {
+          "delta": 0.015,
+          "ci95": [
+            0.0,
+            0.035
+          ],
+          "before_only": 0,
+          "after_only": 3
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "vs_ablated_repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      },
+      "history_guard": {
+        "episodes": 200,
+        "success_rate": 0.98,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.445,
+        "mean_final_distance_m": 0.031718631412526455,
+        "mean_steps": 8.76,
+        "mean_return": 9.653702371832788,
+        "successes": 196,
+        "timeouts": 4,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.6633499999999999,
+        "successful_mean_time_s": 1.6468877551020409,
+        "mean_rotation_deg": 145.68261387526871,
+        "successful_mean_rotation_deg": 144.43239102721552,
+        "successful_mean_steps": 8.285714285714286,
+        "mean_distance": 0.031718631412526455,
+        "successful_mean_distance": 0.027692245175207415,
+        "mean_micro_steps": 0.46,
+        "successful_mean_micro_steps": 0.25,
+        "mean_reversals": 0.15,
+        "successful_mean_reversals": 0.11734693877551021,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1339,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 213,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.98,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.445,
+            "mean_final_distance_m": 0.031718631412526455,
+            "mean_steps": 8.76,
+            "mean_return": 9.653702371832788,
+            "successes": 196,
+            "timeouts": 4,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6633499999999999,
+            "successful_mean_time_s": 1.6468877551020409,
+            "mean_rotation_deg": 145.68261387526871,
+            "successful_mean_rotation_deg": 144.43239102721552,
+            "successful_mean_steps": 8.285714285714286,
+            "mean_distance": 0.031718631412526455,
+            "successful_mean_distance": 0.027692245175207415,
+            "mean_micro_steps": 0.46,
+            "successful_mean_micro_steps": 0.25,
+            "mean_reversals": 0.15,
+            "successful_mean_reversals": 0.11734693877551021
+          }
+        }
+      },
+      "arc_guard": {
+        "episodes": 200,
+        "success_rate": 0.985,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.03422357454474341,
+        "mean_steps": 7.945,
+        "mean_return": 9.681252940510618,
+        "successes": 197,
+        "timeouts": 3,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.5852000000000004,
+        "successful_mean_time_s": 1.5671065989847723,
+        "mean_rotation_deg": 139.17340489276103,
+        "successful_mean_rotation_deg": 137.70296613411,
+        "successful_mean_steps": 7.5786802030456855,
+        "mean_distance": 0.03422357454474341,
+        "successful_mean_distance": 0.029879565296264086,
+        "mean_micro_steps": 0.21,
+        "successful_mean_micro_steps": 0.1218274111675127,
+        "mean_reversals": 0.075,
+        "successful_mean_reversals": 0.07106598984771574,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1252,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 137,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.985,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.03422357454474341,
+            "mean_steps": 7.945,
+            "mean_return": 9.681252940510618,
+            "successes": 197,
+            "timeouts": 3,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5852000000000004,
+            "successful_mean_time_s": 1.5671065989847723,
+            "mean_rotation_deg": 139.17340489276103,
+            "successful_mean_rotation_deg": 137.70296613411,
+            "successful_mean_steps": 7.5786802030456855,
+            "mean_distance": 0.03422357454474341,
+            "successful_mean_distance": 0.029879565296264086,
+            "mean_micro_steps": 0.21,
+            "successful_mean_micro_steps": 0.1218274111675127,
+            "mean_reversals": 0.075,
+            "successful_mean_reversals": 0.07106598984771574
+          }
+        }
+      },
+      "paired_guard": {
+        "both_succeeded": 196,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.6468877551020409,
+          "rotation_deg": 144.43239102721552,
+          "steps": 8.285714285714286,
+          "distance": 0.027692245175207415,
+          "micro_steps": 0.25,
+          "reversals": 0.11734693877551021
+        },
+        "arc_only": 1,
+        "arc": {
+          "time_s": 1.5678061224489799,
+          "rotation_deg": 137.77261381478843,
+          "steps": 7.566326530612245,
+          "distance": 0.029864542373861123,
+          "micro_steps": 0.12244897959183673,
+          "reversals": 0.07142857142857142
+        },
+        "success": {
+          "delta": 0.005,
+          "ci95": [
+            0.0,
+            0.015
+          ],
+          "before_only": 0,
+          "after_only": 1
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "before_only": 1,
+          "after_only": 0
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      },
+      "history_recovery": {
+        "episodes": 200,
+        "success_rate": 0.995,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.75,
+        "mean_final_distance_m": 0.02801357452740179,
+        "mean_steps": 8.055,
+        "mean_return": 9.778952940684034,
+        "successes": 199,
+        "timeouts": 1,
+        "assisted": 38,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.6748499999999995,
+        "successful_mean_time_s": 1.6398994974874372,
+        "mean_rotation_deg": 147.05941843657638,
+        "successful_mean_rotation_deg": 143.97350134362523,
+        "successful_mean_steps": 7.934673366834171,
+        "mean_distance": 0.02801357452740179,
+        "successful_mean_distance": 0.02654073012418283,
+        "mean_micro_steps": 0.145,
+        "successful_mean_micro_steps": 0.1457286432160804,
+        "mean_reversals": 0.21,
+        "successful_mean_reversals": 0.10050251256281408,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1201,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 210,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.995,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.75,
+            "mean_final_distance_m": 0.02801357452740179,
+            "mean_steps": 8.055,
+            "mean_return": 9.778952940684034,
+            "successes": 199,
+            "timeouts": 1,
+            "assisted": 38,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6748499999999995,
+            "successful_mean_time_s": 1.6398994974874372,
+            "mean_rotation_deg": 147.05941843657638,
+            "successful_mean_rotation_deg": 143.97350134362523,
+            "successful_mean_steps": 7.934673366834171,
+            "mean_distance": 0.02801357452740179,
+            "successful_mean_distance": 0.02654073012418283,
+            "mean_micro_steps": 0.145,
+            "successful_mean_micro_steps": 0.1457286432160804,
+            "mean_reversals": 0.21,
+            "successful_mean_reversals": 0.10050251256281408
+          }
+        }
+      },
+      "arc_recovery": {
+        "episodes": 200,
+        "success_rate": 0.995,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.59,
+        "mean_final_distance_m": 0.030226654888283785,
+        "mean_steps": 7.66,
+        "mean_return": 9.772622137075214,
+        "successes": 199,
+        "timeouts": 1,
+        "assisted": 32,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.5983499999999997,
+        "successful_mean_time_s": 1.5800502512562817,
+        "mean_rotation_deg": 140.44715791232883,
+        "successful_mean_rotation_deg": 138.85024215127504,
+        "successful_mean_steps": 7.5376884422110555,
+        "mean_distance": 0.030226654888283785,
+        "successful_mean_distance": 0.028890451638168294,
+        "mean_micro_steps": 0.115,
+        "successful_mean_micro_steps": 0.11557788944723618,
+        "mean_reversals": 0.105,
+        "successful_mean_reversals": 0.08542713567839195,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1191,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 141,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 200,
+            "success_rate": 0.995,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.59,
+            "mean_final_distance_m": 0.030226654888283785,
+            "mean_steps": 7.66,
+            "mean_return": 9.772622137075214,
+            "successes": 199,
+            "timeouts": 1,
+            "assisted": 32,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5983499999999997,
+            "successful_mean_time_s": 1.5800502512562817,
+            "mean_rotation_deg": 140.44715791232883,
+            "successful_mean_rotation_deg": 138.85024215127504,
+            "successful_mean_steps": 7.5376884422110555,
+            "mean_distance": 0.030226654888283785,
+            "successful_mean_distance": 0.028890451638168294,
+            "mean_micro_steps": 0.115,
+            "successful_mean_micro_steps": 0.11557788944723618,
+            "mean_reversals": 0.105,
+            "successful_mean_reversals": 0.08542713567839195
+          }
+        }
+      },
+      "paired_recovery": {
+        "both_succeeded": 199,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.6398994974874372,
+          "rotation_deg": 143.97350134362523,
+          "steps": 7.934673366834171,
+          "distance": 0.02654073012418283,
+          "micro_steps": 0.1457286432160804,
+          "reversals": 0.10050251256281408
+        },
+        "arc_only": 0,
+        "arc": {
+          "time_s": 1.5800502512562817,
+          "rotation_deg": 138.85024215127504,
+          "steps": 7.5376884422110555,
+          "distance": 0.028890451638168294,
+          "micro_steps": 0.11557788944723618,
+          "reversals": 0.08542713567839195
+        },
+        "success": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "repeated_timeout": {
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "before_only": 1,
+          "after_only": 0
+        }
+      }
+    },
+    "2": {
+      "first_seed": 8100200,
+      "history_raw": {
+        "episodes": 200,
+        "success_rate": 0.945,
+        "collision_rate": 0.03,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.04255892091380357,
+        "mean_steps": 9.165,
+        "mean_return": 9.235882064127587,
+        "successes": 189,
+        "timeouts": 5,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 6,
+        "mean_time_s": 1.6968999999999994,
+        "successful_mean_time_s": 1.7067195767195764,
+        "mean_rotation_deg": 148.5914193938389,
+        "successful_mean_rotation_deg": 149.67595543183666,
+        "successful_mean_steps": 8.751322751322752,
+        "mean_distance": 0.04255892091380357,
+        "successful_mean_distance": 0.027904543175195175,
+        "mean_micro_steps": 0.42,
+        "successful_mean_micro_steps": 0.2222222222222222,
+        "mean_reversals": 0.1,
+        "successful_mean_reversals": 0.08465608465608465,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 3,
+            "rate": 0.015
+          },
+          "switch": {
+            "commands": 1408,
+            "collisions": 3,
+            "rate": 0.002130681818181818
+          },
+          "repeat": {
+            "commands": 225,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 2
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 0.9913793103448276,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.028310541807836542,
+            "mean_steps": 8.913793103448276,
+            "mean_return": 9.71643241016866,
+            "successes": 115,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6763793103448277,
+            "successful_mean_time_s": 1.6735652173913045,
+            "mean_rotation_deg": 146.81908705906082,
+            "successful_mean_rotation_deg": 146.67212420688753,
+            "successful_mean_steps": 8.71304347826087,
+            "mean_distance": 0.028310541807836542,
+            "successful_mean_distance": 0.02807578136204906,
+            "mean_micro_steps": 0.31896551724137934,
+            "successful_mean_micro_steps": 0.22608695652173913,
+            "mean_reversals": 0.07758620689655173,
+            "successful_mean_reversals": 0.0782608695652174
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.8809523809523809,
+            "collision_rate": 0.07142857142857142,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.062235253964900886,
+            "mean_steps": 9.511904761904763,
+            "mean_return": 8.572264919594677,
+            "successes": 74,
+            "timeouts": 4,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 6,
+            "mean_time_s": 1.7252380952380941,
+            "successful_mean_time_s": 1.7582432432432427,
+            "mean_rotation_deg": 151.03892595138961,
+            "successful_mean_rotation_deg": 154.344071524663,
+            "successful_mean_steps": 8.81081081081081,
+            "mean_distance": 0.062235253964900886,
+            "successful_mean_distance": 0.027638429776706035,
+            "mean_micro_steps": 0.5595238095238095,
+            "successful_mean_micro_steps": 0.21621621621621623,
+            "mean_reversals": 0.13095238095238096,
+            "successful_mean_reversals": 0.0945945945945946
+          }
+        }
+      },
+      "arc_raw": {
+        "episodes": 200,
+        "success_rate": 0.99,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.03230522850736859,
+        "mean_steps": 8.845,
+        "mean_return": 9.651218988191937,
+        "successes": 198,
+        "timeouts": 2,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.6353499999999999,
+        "successful_mean_time_s": 1.6240404040404044,
+        "mean_rotation_deg": 143.22967435696583,
+        "successful_mean_rotation_deg": 142.3196956138397,
+        "successful_mean_steps": 8.61111111111111,
+        "mean_distance": 0.03230522850736859,
+        "successful_mean_distance": 0.027589077062439293,
+        "mean_micro_steps": 0.315,
+        "successful_mean_micro_steps": 0.23737373737373738,
+        "mean_reversals": 0.07,
+        "successful_mean_reversals": 0.06565656565656566,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1393,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 176,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.02728712684217697,
+            "mean_steps": 8.224137931034482,
+            "mean_return": 9.788735525342496,
+            "successes": 116,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5657758620689661,
+            "successful_mean_time_s": 1.5657758620689661,
+            "mean_rotation_deg": 137.3163941302605,
+            "successful_mean_rotation_deg": 137.3163941302605,
+            "successful_mean_steps": 8.224137931034482,
+            "mean_distance": 0.02728712684217697,
+            "successful_mean_distance": 0.02728712684217697,
+            "mean_micro_steps": 0.2413793103448276,
+            "successful_mean_micro_steps": 0.2413793103448276,
+            "mean_reversals": 0.02586206896551724,
+            "successful_mean_reversals": 0.02586206896551724
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.9761904761904762,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.039234987949776076,
+            "mean_steps": 9.702380952380953,
+            "mean_return": 9.461315198793542,
+            "successes": 82,
+            "timeouts": 2,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.7314285714285704,
+            "successful_mean_time_s": 1.7064634146341457,
+            "mean_rotation_deg": 151.3956327652732,
+            "successful_mean_rotation_deg": 149.39753673695174,
+            "successful_mean_steps": 9.158536585365853,
+            "mean_distance": 0.039234987949776076,
+            "successful_mean_distance": 0.028016226154517706,
+            "mean_micro_steps": 0.4166666666666667,
+            "successful_mean_micro_steps": 0.23170731707317074,
+            "mean_reversals": 0.13095238095238096,
+            "successful_mean_reversals": 0.12195121951219512
+          }
+        }
+      },
+      "ablated_raw": {
+        "episodes": 200,
+        "success_rate": 0.905,
+        "collision_rate": 0.09,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.06421748816308454,
+        "mean_steps": 7.71,
+        "mean_return": 8.677496391634778,
+        "successes": 181,
+        "timeouts": 1,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 18,
+        "mean_time_s": 1.5106000000000006,
+        "successful_mean_time_s": 1.5966298342541443,
+        "mean_rotation_deg": 132.5947041851277,
+        "successful_mean_rotation_deg": 140.14171380722178,
+        "successful_mean_steps": 8.11049723756906,
+        "mean_distance": 0.06421748816308454,
+        "successful_mean_distance": 0.029108160812935845,
+        "mean_micro_steps": 0.135,
+        "successful_mean_micro_steps": 0.13259668508287292,
+        "mean_reversals": 0.055,
+        "successful_mean_reversals": 0.049723756906077346,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 8,
+            "rate": 0.04
+          },
+          "switch": {
+            "commands": 1199,
+            "collisions": 10,
+            "rate": 0.008340283569641367
+          },
+          "repeat": {
+            "commands": 143,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 7
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 0.9827586206896551,
+            "collision_rate": 0.017241379310344827,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0399267116874164,
+            "mean_steps": 7.767241379310345,
+            "mean_return": 9.542684504476306,
+            "successes": 114,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 2,
+            "mean_time_s": 1.5288793103448288,
+            "successful_mean_time_s": 1.5501754385964923,
+            "mean_rotation_deg": 134.26560676728957,
+            "successful_mean_rotation_deg": 136.13346458396995,
+            "successful_mean_steps": 7.87719298245614,
+            "mean_distance": 0.0399267116874164,
+            "successful_mean_distance": 0.02865843175120725,
+            "mean_micro_steps": 0.13793103448275862,
+            "successful_mean_micro_steps": 0.14035087719298245,
+            "mean_reversals": 0.02586206896551724,
+            "successful_mean_reversals": 0.02631578947368421
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.7976190476190477,
+            "collision_rate": 0.19047619047619047,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.09776189377234051,
+            "mean_steps": 7.630952380952381,
+            "mean_return": 7.482712807234567,
+            "successes": 67,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 16,
+            "mean_time_s": 1.485357142857143,
+            "successful_mean_time_s": 1.6756716417910453,
+            "mean_rotation_deg": 130.2872672859518,
+            "successful_mean_rotation_deg": 146.96171994827708,
+            "successful_mean_steps": 8.507462686567164,
+            "mean_distance": 0.09776189377234051,
+            "successful_mean_distance": 0.02987337145528002,
+            "mean_micro_steps": 0.13095238095238096,
+            "successful_mean_micro_steps": 0.11940298507462686,
+            "mean_reversals": 0.09523809523809523,
+            "successful_mean_reversals": 0.08955223880597014
+          }
+        }
+      },
+      "paired_raw": {
+        "both_succeeded": 189,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.7067195767195764,
+          "rotation_deg": 149.67595543183666,
+          "steps": 8.751322751322752,
+          "distance": 0.027904543175195175,
+          "micro_steps": 0.2222222222222222,
+          "reversals": 0.08465608465608465
+        },
+        "arc_only": 9,
+        "arc": {
+          "time_s": 1.6293121693121697,
+          "rotation_deg": 142.87727224780258,
+          "steps": 8.486772486772487,
+          "distance": 0.027320173530871975,
+          "micro_steps": 0.20105820105820105,
+          "reversals": 0.0582010582010582
+        },
+        "success": {
+          "delta": 0.045,
+          "ci95": [
+            0.02,
+            0.075
+          ],
+          "before_only": 0,
+          "after_only": 9
+        },
+        "vs_ablated_success": {
+          "delta": 0.085,
+          "ci95": [
+            0.05,
+            0.125
+          ],
+          "before_only": 0,
+          "after_only": 17
+        },
+        "collision": {
+          "delta": -0.03,
+          "ci95": [
+            -0.055,
+            -0.01
+          ],
+          "before_only": 6,
+          "after_only": 0
+        },
+        "vs_ablated_collision": {
+          "delta": -0.09,
+          "ci95": [
+            -0.13,
+            -0.05
+          ],
+          "before_only": 18,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.015,
+          "ci95": [
+            -0.035,
+            0.0
+          ],
+          "before_only": 3,
+          "after_only": 0
+        },
+        "vs_ablated_timeout": {
+          "delta": 0.005,
+          "ci95": [
+            -0.01,
+            0.025
+          ],
+          "before_only": 1,
+          "after_only": 2
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "vs_ablated_repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      },
+      "history_guard": {
+        "episodes": 200,
+        "success_rate": 0.97,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.455,
+        "mean_final_distance_m": 0.0336105489844376,
+        "mean_steps": 9.615,
+        "mean_return": 9.527365783421246,
+        "successes": 194,
+        "timeouts": 6,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.7427999999999992,
+        "successful_mean_time_s": 1.7159278350515461,
+        "mean_rotation_deg": 152.50744131266535,
+        "successful_mean_rotation_deg": 150.42870031744462,
+        "successful_mean_steps": 8.922680412371134,
+        "mean_distance": 0.0336105489844376,
+        "successful_mean_distance": 0.027983497164296788,
+        "mean_micro_steps": 0.51,
+        "successful_mean_micro_steps": 0.26288659793814434,
+        "mean_reversals": 0.115,
+        "successful_mean_reversals": 0.0979381443298969,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1488,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 235,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 0.9913793103448276,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.028310541807836542,
+            "mean_steps": 8.913793103448276,
+            "mean_return": 9.71643241016866,
+            "successes": 115,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6763793103448277,
+            "successful_mean_time_s": 1.6735652173913045,
+            "mean_rotation_deg": 146.81908705906082,
+            "successful_mean_rotation_deg": 146.67212420688753,
+            "successful_mean_steps": 8.71304347826087,
+            "mean_distance": 0.028310541807836542,
+            "successful_mean_distance": 0.02807578136204906,
+            "mean_micro_steps": 0.31896551724137934,
+            "successful_mean_micro_steps": 0.22608695652173913,
+            "mean_reversals": 0.07758620689655173,
+            "successful_mean_reversals": 0.0782608695652174
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.9404761904761905,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 1.0833333333333333,
+            "mean_final_distance_m": 0.040929606514029535,
+            "mean_steps": 10.583333333333334,
+            "mean_return": 9.266273775055769,
+            "successes": 79,
+            "timeouts": 5,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.8345238095238077,
+            "successful_mean_time_s": 1.7775949367088602,
+            "mean_rotation_deg": 160.36278766288117,
+            "successful_mean_rotation_deg": 155.89713389610372,
+            "successful_mean_steps": 9.227848101265822,
+            "mean_distance": 0.040929606514029535,
+            "successful_mean_distance": 0.027849159408075138,
+            "mean_micro_steps": 0.7738095238095238,
+            "successful_mean_micro_steps": 0.31645569620253167,
+            "mean_reversals": 0.16666666666666666,
+            "successful_mean_reversals": 0.12658227848101267
+          }
+        }
+      },
+      "arc_guard": {
+        "episodes": 200,
+        "success_rate": 0.99,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.03230522850736859,
+        "mean_steps": 8.845,
+        "mean_return": 9.651218988191937,
+        "successes": 198,
+        "timeouts": 2,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.6353499999999999,
+        "successful_mean_time_s": 1.6240404040404044,
+        "mean_rotation_deg": 143.22967435696583,
+        "successful_mean_rotation_deg": 142.3196956138397,
+        "successful_mean_steps": 8.61111111111111,
+        "mean_distance": 0.03230522850736859,
+        "successful_mean_distance": 0.027589077062439293,
+        "mean_micro_steps": 0.315,
+        "successful_mean_micro_steps": 0.23737373737373738,
+        "mean_reversals": 0.07,
+        "successful_mean_reversals": 0.06565656565656566,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1393,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 176,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.02728712684217697,
+            "mean_steps": 8.224137931034482,
+            "mean_return": 9.788735525342496,
+            "successes": 116,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5657758620689661,
+            "successful_mean_time_s": 1.5657758620689661,
+            "mean_rotation_deg": 137.3163941302605,
+            "successful_mean_rotation_deg": 137.3163941302605,
+            "successful_mean_steps": 8.224137931034482,
+            "mean_distance": 0.02728712684217697,
+            "successful_mean_distance": 0.02728712684217697,
+            "mean_micro_steps": 0.2413793103448276,
+            "successful_mean_micro_steps": 0.2413793103448276,
+            "mean_reversals": 0.02586206896551724,
+            "successful_mean_reversals": 0.02586206896551724
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.9761904761904762,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.039234987949776076,
+            "mean_steps": 9.702380952380953,
+            "mean_return": 9.461315198793542,
+            "successes": 82,
+            "timeouts": 2,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.7314285714285704,
+            "successful_mean_time_s": 1.7064634146341457,
+            "mean_rotation_deg": 151.3956327652732,
+            "successful_mean_rotation_deg": 149.39753673695174,
+            "successful_mean_steps": 9.158536585365853,
+            "mean_distance": 0.039234987949776076,
+            "successful_mean_distance": 0.028016226154517706,
+            "mean_micro_steps": 0.4166666666666667,
+            "successful_mean_micro_steps": 0.23170731707317074,
+            "mean_reversals": 0.13095238095238096,
+            "successful_mean_reversals": 0.12195121951219512
+          }
+        }
+      },
+      "paired_guard": {
+        "both_succeeded": 194,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.7159278350515461,
+          "rotation_deg": 150.42870031744462,
+          "steps": 8.922680412371134,
+          "distance": 0.027983497164296788,
+          "micro_steps": 0.26288659793814434,
+          "reversals": 0.0979381443298969
+        },
+        "arc_only": 4,
+        "arc": {
+          "time_s": 1.622628865979382,
+          "rotation_deg": 142.23803624128593,
+          "steps": 8.530927835051546,
+          "distance": 0.027436809191325698,
+          "micro_steps": 0.23195876288659795,
+          "reversals": 0.06701030927835051
+        },
+        "success": {
+          "delta": 0.02,
+          "ci95": [
+            0.005,
+            0.04
+          ],
+          "before_only": 0,
+          "after_only": 4
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.02,
+          "ci95": [
+            -0.04,
+            -0.005
+          ],
+          "before_only": 4,
+          "after_only": 0
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      },
+      "history_recovery": {
+        "episodes": 200,
+        "success_rate": 0.99,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.005,
+        "mean_rejected": 1.455,
+        "mean_final_distance_m": 0.03105178555929757,
+        "mean_steps": 8.745,
+        "mean_return": 9.667753417672646,
+        "successes": 198,
+        "timeouts": 1,
+        "assisted": 55,
+        "blocked": 1,
+        "collisions": 0,
+        "mean_time_s": 1.740999999999999,
+        "successful_mean_time_s": 1.7175757575757573,
+        "mean_rotation_deg": 152.7521972837683,
+        "successful_mean_rotation_deg": 150.7068816110802,
+        "successful_mean_steps": 8.580808080808081,
+        "mean_distance": 0.03105178555929757,
+        "successful_mean_distance": 0.026999538047951105,
+        "mean_micro_steps": 0.205,
+        "successful_mean_micro_steps": 0.20202020202020202,
+        "mean_reversals": 0.17,
+        "successful_mean_reversals": 0.12121212121212122,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1327,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 222,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 0.9913793103448276,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.45689655172413796,
+            "mean_final_distance_m": 0.028441909991785967,
+            "mean_steps": 8.594827586206897,
+            "mean_return": 9.72787734901882,
+            "successes": 115,
+            "timeouts": 1,
+            "assisted": 25,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.699310344827586,
+            "successful_mean_time_s": 1.6707826086956523,
+            "mean_rotation_deg": 149.055080821158,
+            "successful_mean_rotation_deg": 146.56387153432567,
+            "successful_mean_steps": 8.391304347826088,
+            "mean_distance": 0.028441909991785967,
+            "successful_mean_distance": 0.02697234795868536,
+            "mean_micro_steps": 0.1724137931034483,
+            "successful_mean_micro_steps": 0.16521739130434782,
+            "mean_reversals": 0.13793103448275862,
+            "successful_mean_reversals": 0.0782608695652174
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 0.9880952380952381,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.011904761904761904,
+            "mean_rejected": 2.8333333333333335,
+            "mean_final_distance_m": 0.034655899438242155,
+            "mean_steps": 8.952380952380953,
+            "mean_return": 9.584725131527929,
+            "successes": 83,
+            "timeouts": 0,
+            "assisted": 30,
+            "blocked": 1,
+            "collisions": 0,
+            "mean_time_s": 1.798571428571427,
+            "successful_mean_time_s": 1.7824096385542154,
+            "mean_rotation_deg": 157.8577390654683,
+            "successful_mean_rotation_deg": 156.4471967776678,
+            "successful_mean_steps": 8.843373493975903,
+            "mean_distance": 0.034655899438242155,
+            "successful_mean_distance": 0.027037211063198816,
+            "mean_micro_steps": 0.25,
+            "successful_mean_micro_steps": 0.25301204819277107,
+            "mean_reversals": 0.21428571428571427,
+            "successful_mean_reversals": 0.18072289156626506
+          }
+        }
+      },
+      "arc_recovery": {
+        "episodes": 200,
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.485,
+        "mean_final_distance_m": 0.02644224458673337,
+        "mean_steps": 8.19,
+        "mean_return": 9.776048827398288,
+        "successes": 200,
+        "timeouts": 0,
+        "assisted": 51,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.6576999999999993,
+        "successful_mean_time_s": 1.6576999999999993,
+        "mean_rotation_deg": 145.566891860815,
+        "successful_mean_rotation_deg": 145.566891860815,
+        "successful_mean_steps": 8.19,
+        "mean_distance": 0.02644224458673337,
+        "successful_mean_distance": 0.02644224458673337,
+        "mean_micro_steps": 0.13,
+        "successful_mean_micro_steps": 0.13,
+        "mean_reversals": 0.165,
+        "successful_mean_reversals": 0.165,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1251,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 187,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 116,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.017241379310344827,
+            "mean_final_distance_m": 0.02580763221234256,
+            "mean_steps": 7.732758620689655,
+            "mean_return": 9.823185644054634,
+            "successes": 116,
+            "timeouts": 0,
+            "assisted": 28,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.5504310344827597,
+            "successful_mean_time_s": 1.5504310344827597,
+            "mean_rotation_deg": 136.1702706017458,
+            "successful_mean_rotation_deg": 136.1702706017458,
+            "successful_mean_steps": 7.732758620689655,
+            "mean_distance": 0.02580763221234256,
+            "successful_mean_distance": 0.02580763221234256,
+            "mean_micro_steps": 0.13793103448275862,
+            "successful_mean_micro_steps": 0.13793103448275862,
+            "mean_reversals": 0.06896551724137931,
+            "successful_mean_reversals": 0.06896551724137931
+          },
+          "2": {
+            "episodes": 84,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 1.130952380952381,
+            "mean_final_distance_m": 0.02731861405613021,
+            "mean_steps": 8.821428571428571,
+            "mean_return": 9.710955128206193,
+            "successes": 84,
+            "timeouts": 0,
+            "assisted": 23,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.8058333333333303,
+            "successful_mean_time_s": 1.8058333333333303,
+            "mean_rotation_deg": 158.54317836143431,
+            "successful_mean_rotation_deg": 158.54317836143431,
+            "successful_mean_steps": 8.821428571428571,
+            "mean_distance": 0.02731861405613021,
+            "successful_mean_distance": 0.02731861405613021,
+            "mean_micro_steps": 0.11904761904761904,
+            "successful_mean_micro_steps": 0.11904761904761904,
+            "mean_reversals": 0.2976190476190476,
+            "successful_mean_reversals": 0.2976190476190476
+          }
+        }
+      },
+      "paired_recovery": {
+        "both_succeeded": 198,
+        "history_only": 0,
+        "history": {
+          "time_s": 1.7175757575757573,
+          "rotation_deg": 150.7068816110802,
+          "steps": 8.580808080808081,
+          "distance": 0.026999538047951105,
+          "micro_steps": 0.20202020202020202,
+          "reversals": 0.12121212121212122
+        },
+        "arc_only": 2,
+        "arc": {
+          "time_s": 1.6319696969696964,
+          "rotation_deg": 143.30725627333297,
+          "steps": 8.05050505050505,
+          "distance": 0.02646947505087842,
+          "micro_steps": 0.13131313131313133,
+          "reversals": 0.13636363636363635
+        },
+        "success": {
+          "delta": 0.01,
+          "ci95": [
+            0.0,
+            0.025
+          ],
+          "before_only": 0,
+          "after_only": 2
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.005,
+          "ci95": [
+            -0.015,
+            0.0
+          ],
+          "before_only": 1,
+          "after_only": 0
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      }
+    },
+    "3": {
+      "first_seed": 8100400,
+      "history_raw": {
+        "episodes": 200,
+        "success_rate": 0.89,
+        "collision_rate": 0.075,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.06712615828882988,
+        "mean_steps": 10.34,
+        "mean_return": 8.934728781250595,
+        "successes": 178,
+        "timeouts": 7,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 15,
+        "mean_time_s": 1.8016999999999979,
+        "successful_mean_time_s": 1.85634831460674,
+        "mean_rotation_deg": 157.51798850296146,
+        "successful_mean_rotation_deg": 162.61284510121507,
+        "successful_mean_steps": 9.926966292134832,
+        "mean_distance": 0.06712615828882988,
+        "successful_mean_distance": 0.029166606489926968,
+        "mean_micro_steps": 0.385,
+        "successful_mean_micro_steps": 0.23595505617977527,
+        "mean_reversals": 0.12,
+        "successful_mean_reversals": 0.08426966292134831,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 7,
+            "rate": 0.035
+          },
+          "switch": {
+            "commands": 1548,
+            "collisions": 8,
+            "rate": 0.00516795865633075
+          },
+          "repeat": {
+            "commands": 320,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 7
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 0.9696969696969697,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0305918496085394,
+            "mean_steps": 10.0,
+            "mean_return": 10.006202121170015,
+            "successes": 64,
+            "timeouts": 2,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.768484848484847,
+            "successful_mean_time_s": 1.7349999999999992,
+            "mean_rotation_deg": 154.55997738265046,
+            "successful_mean_rotation_deg": 151.90800805322243,
+            "successful_mean_steps": 9.3125,
+            "mean_distance": 0.0305918496085394,
+            "successful_mean_distance": 0.029298544757152798,
+            "mean_micro_steps": 0.3787878787878788,
+            "successful_mean_micro_steps": 0.21875,
+            "mean_reversals": 0.12121212121212122,
+            "successful_mean_reversals": 0.078125
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.8412698412698413,
+            "collision_rate": 0.1111111111111111,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.08434369347838994,
+            "mean_steps": 10.333333333333334,
+            "mean_return": 8.484140880138051,
+            "successes": 53,
+            "timeouts": 3,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 7,
+            "mean_time_s": 1.813015873015871,
+            "successful_mean_time_s": 1.9001886792452813,
+            "mean_rotation_deg": 158.77655914099034,
+            "successful_mean_rotation_deg": 166.99367855796132,
+            "successful_mean_steps": 9.566037735849056,
+            "mean_distance": 0.08434369347838994,
+            "successful_mean_distance": 0.028921493011275928,
+            "mean_micro_steps": 0.3968253968253968,
+            "successful_mean_micro_steps": 0.18867924528301888,
+            "mean_reversals": 0.06349206349206349,
+            "successful_mean_reversals": 0.05660377358490566
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.8591549295774648,
+            "collision_rate": 0.11267605633802817,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.08581009710512409,
+            "mean_steps": 10.661971830985916,
+            "mean_return": 8.338528743721135,
+            "successes": 61,
+            "timeouts": 2,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 8,
+            "mean_time_s": 1.822535211267602,
+            "successful_mean_time_s": 1.9455737704918004,
+            "mean_rotation_deg": 159.15092911908403,
+            "successful_mean_rotation_deg": 170.0378516235753,
+            "successful_mean_steps": 10.885245901639344,
+            "mean_distance": 0.08581009710512409,
+            "successful_mean_distance": 0.029241146904124524,
+            "mean_micro_steps": 0.38028169014084506,
+            "successful_mean_micro_steps": 0.29508196721311475,
+            "mean_reversals": 0.16901408450704225,
+            "successful_mean_reversals": 0.11475409836065574
+          }
+        }
+      },
+      "arc_raw": {
+        "episodes": 200,
+        "success_rate": 0.935,
+        "collision_rate": 0.02,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.046409699420840785,
+        "mean_steps": 10.89,
+        "mean_return": 9.519893369930484,
+        "successes": 187,
+        "timeouts": 9,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 4,
+        "mean_time_s": 1.818099999999998,
+        "successful_mean_time_s": 1.7714438502673788,
+        "mean_rotation_deg": 158.69089728851887,
+        "successful_mean_rotation_deg": 155.04160931739688,
+        "successful_mean_steps": 9.81283422459893,
+        "mean_distance": 0.046409699420840785,
+        "successful_mean_distance": 0.028202189250744702,
+        "mean_micro_steps": 0.635,
+        "successful_mean_micro_steps": 0.22994652406417113,
+        "mean_reversals": 0.175,
+        "successful_mean_reversals": 0.0748663101604278,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1670,
+            "collisions": 4,
+            "rate": 0.0023952095808383233
+          },
+          "repeat": {
+            "commands": 308,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 1
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 0.9848484848484849,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.02903693681374928,
+            "mean_steps": 9.43939393939394,
+            "mean_return": 10.104781552148221,
+            "successes": 65,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6665151515151513,
+            "successful_mean_time_s": 1.6627692307692306,
+            "mean_rotation_deg": 145.85074590962185,
+            "successful_mean_rotation_deg": 145.67286797741056,
+            "successful_mean_steps": 9.092307692307692,
+            "mean_distance": 0.02903693681374928,
+            "successful_mean_distance": 0.027951062745619253,
+            "mean_micro_steps": 0.3787878787878788,
+            "successful_mean_micro_steps": 0.2,
+            "mean_reversals": 0.06060606060606061,
+            "successful_mean_reversals": 0.06153846153846154
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.9365079365079365,
+            "collision_rate": 0.015873015873015872,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.04519300452657899,
+            "mean_steps": 11.428571428571429,
+            "mean_return": 9.593743007751401,
+            "successes": 59,
+            "timeouts": 3,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 1,
+            "mean_time_s": 1.8712698412698394,
+            "successful_mean_time_s": 1.828305084745762,
+            "mean_rotation_deg": 163.14567084439042,
+            "successful_mean_rotation_deg": 159.89181368831876,
+            "successful_mean_steps": 10.23728813559322,
+            "mean_distance": 0.04519300452657899,
+            "successful_mean_distance": 0.027194117554510143,
+            "mean_micro_steps": 0.6349206349206349,
+            "successful_mean_micro_steps": 0.2711864406779661,
+            "mean_reversals": 0.09523809523809523,
+            "successful_mean_reversals": 0.1016949152542373
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.8873239436619719,
+            "collision_rate": 0.04225352112676056,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.06363863055332712,
+            "mean_steps": 11.76056338028169,
+            "mean_return": 8.91066594445037,
+            "successes": 63,
+            "timeouts": 5,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 3,
+            "mean_time_s": 1.9118309859154887,
+            "successful_mean_time_s": 1.8303174603174588,
+            "mean_rotation_deg": 166.67398541510053,
+            "successful_mean_rotation_deg": 160.16551613032897,
+            "successful_mean_steps": 10.158730158730158,
+            "mean_distance": 0.06363863055332712,
+            "successful_mean_distance": 0.029405355169966826,
+            "mean_micro_steps": 0.8732394366197183,
+            "successful_mean_micro_steps": 0.2222222222222222,
+            "mean_reversals": 0.352112676056338,
+            "successful_mean_reversals": 0.06349206349206349
+          }
+        }
+      },
+      "ablated_raw": {
+        "episodes": 200,
+        "success_rate": 0.875,
+        "collision_rate": 0.125,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.07673649140050537,
+        "mean_steps": 8.565,
+        "mean_return": 8.649625450133838,
+        "successes": 175,
+        "timeouts": 0,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 25,
+        "mean_time_s": 1.6107999999999993,
+        "successful_mean_time_s": 1.7617714285714277,
+        "mean_rotation_deg": 141.16429809835444,
+        "successful_mean_rotation_deg": 154.37294084510805,
+        "successful_mean_steps": 9.337142857142856,
+        "mean_distance": 0.07673649140050537,
+        "successful_mean_distance": 0.028983613708212872,
+        "mean_micro_steps": 0.155,
+        "successful_mean_micro_steps": 0.15428571428571428,
+        "mean_reversals": 0.075,
+        "successful_mean_reversals": 0.08,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 12,
+            "rate": 0.06
+          },
+          "switch": {
+            "commands": 1313,
+            "collisions": 12,
+            "rate": 0.00913937547600914
+          },
+          "repeat": {
+            "commands": 200,
+            "collisions": 1,
+            "rate": 0.005
+          },
+          "free_endpoints": 11
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 0.9696969696969697,
+            "collision_rate": 0.030303030303030304,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.034191232291862654,
+            "mean_steps": 8.530303030303031,
+            "mean_return": 9.90778405191254,
+            "successes": 64,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 2,
+            "mean_time_s": 1.5869696969696971,
+            "successful_mean_time_s": 1.63,
+            "mean_rotation_deg": 139.00798157870142,
+            "successful_mean_rotation_deg": 142.7640387645833,
+            "successful_mean_steps": 8.765625,
+            "mean_distance": 0.034191232291862654,
+            "successful_mean_distance": 0.030167346935942953,
+            "mean_micro_steps": 0.13636363636363635,
+            "successful_mean_micro_steps": 0.140625,
+            "mean_reversals": 0.045454545454545456,
+            "successful_mean_reversals": 0.046875
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.8571428571428571,
+            "collision_rate": 0.14285714285714285,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.07934817370536372,
+            "mean_steps": 8.26984126984127,
+            "mean_return": 8.553143696915933,
+            "successes": 54,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 9,
+            "mean_time_s": 1.6230158730158728,
+            "successful_mean_time_s": 1.7987037037037032,
+            "mean_rotation_deg": 142.32133235177608,
+            "successful_mean_rotation_deg": 157.7561200131381,
+            "successful_mean_steps": 9.037037037037036,
+            "mean_distance": 0.07934817370536372,
+            "successful_mean_distance": 0.027742122686895004,
+            "mean_micro_steps": 0.1746031746031746,
+            "successful_mean_micro_steps": 0.16666666666666666,
+            "mean_reversals": 0.09523809523809523,
+            "successful_mean_reversals": 0.1111111111111111
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.8028169014084507,
+            "collision_rate": 0.19718309859154928,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.11396819725915809,
+            "mean_steps": 8.859154929577464,
+            "mean_return": 7.565680136546992,
+            "successes": 57,
+            "timeouts": 0,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 14,
+            "mean_time_s": 1.622112676056337,
+            "successful_mean_time_s": 1.8747368421052615,
+            "mean_rotation_deg": 142.14209714527757,
+            "successful_mean_rotation_deg": 164.2023804605459,
+            "successful_mean_steps": 10.263157894736842,
+            "mean_distance": 0.11396819725915809,
+            "successful_mean_distance": 0.028830659121834634,
+            "mean_micro_steps": 0.15492957746478872,
+            "successful_mean_micro_steps": 0.15789473684210525,
+            "mean_reversals": 0.08450704225352113,
+            "successful_mean_reversals": 0.08771929824561403
+          }
+        }
+      },
+      "paired_raw": {
+        "both_succeeded": 176,
+        "history_only": 2,
+        "history": {
+          "time_s": 1.838579545454544,
+          "rotation_deg": 161.10892037143515,
+          "steps": 9.732954545454545,
+          "distance": 0.02919185001951943,
+          "micro_steps": 0.2215909090909091,
+          "reversals": 0.08522727272727272
+        },
+        "arc_only": 11,
+        "arc": {
+          "time_s": 1.7650568181818174,
+          "rotation_deg": 154.61262094327287,
+          "steps": 9.511363636363637,
+          "distance": 0.028338677351606723,
+          "micro_steps": 0.19318181818181818,
+          "reversals": 0.07386363636363637
+        },
+        "success": {
+          "delta": 0.045,
+          "ci95": [
+            0.01,
+            0.08
+          ],
+          "before_only": 2,
+          "after_only": 11
+        },
+        "vs_ablated_success": {
+          "delta": 0.06,
+          "ci95": [
+            0.025,
+            0.1
+          ],
+          "before_only": 2,
+          "after_only": 14
+        },
+        "collision": {
+          "delta": -0.055,
+          "ci95": [
+            -0.09,
+            -0.025
+          ],
+          "before_only": 11,
+          "after_only": 0
+        },
+        "vs_ablated_collision": {
+          "delta": -0.105,
+          "ci95": [
+            -0.15,
+            -0.065
+          ],
+          "before_only": 21,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": 0.01,
+          "ci95": [
+            -0.02,
+            0.04
+          ],
+          "before_only": 4,
+          "after_only": 6
+        },
+        "vs_ablated_timeout": {
+          "delta": 0.045,
+          "ci95": [
+            0.02,
+            0.075
+          ],
+          "before_only": 0,
+          "after_only": 9
+        },
+        "repeated_timeout": {
+          "delta": 0.005,
+          "ci95": [
+            0.0,
+            0.015
+          ],
+          "before_only": 0,
+          "after_only": 1
+        },
+        "vs_ablated_repeated_timeout": {
+          "delta": 0.005,
+          "ci95": [
+            0.0,
+            0.015
+          ],
+          "before_only": 0,
+          "after_only": 1
+        }
+      },
+      "history_guard": {
+        "episodes": 200,
+        "success_rate": 0.92,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 4.625,
+        "mean_final_distance_m": 0.04737072669087406,
+        "mean_steps": 12.065,
+        "mean_return": 9.483283097230153,
+        "successes": 184,
+        "timeouts": 16,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.9785499999999958,
+        "successful_mean_time_s": 1.9047826086956494,
+        "mean_rotation_deg": 172.6157972684132,
+        "successful_mean_rotation_deg": 166.8009022985181,
+        "successful_mean_steps": 10.331521739130435,
+        "mean_distance": 0.04737072669087406,
+        "successful_mean_distance": 0.02928424328754617,
+        "mean_micro_steps": 0.74,
+        "successful_mean_micro_steps": 0.2554347826086957,
+        "mean_reversals": 0.31,
+        "successful_mean_reversals": 0.09782608695652174,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1768,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 445,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 3,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 0.9696969696969697,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0305918496085394,
+            "mean_steps": 10.0,
+            "mean_return": 10.006202121170015,
+            "successes": 64,
+            "timeouts": 2,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.768484848484847,
+            "successful_mean_time_s": 1.7349999999999992,
+            "mean_rotation_deg": 154.55997738265046,
+            "successful_mean_rotation_deg": 151.90800805322243,
+            "successful_mean_steps": 9.3125,
+            "mean_distance": 0.0305918496085394,
+            "successful_mean_distance": 0.029298544757152798,
+            "mean_micro_steps": 0.3787878787878788,
+            "successful_mean_micro_steps": 0.21875,
+            "mean_reversals": 0.12121212121212122,
+            "successful_mean_reversals": 0.078125
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.873015873015873,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 3.6031746031746033,
+            "mean_final_distance_m": 0.050199959066557075,
+            "mean_steps": 12.777777777777779,
+            "mean_return": 9.299229017907175,
+            "successes": 55,
+            "timeouts": 8,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.0542857142857094,
+            "successful_mean_time_s": 1.9498181818181792,
+            "mean_rotation_deg": 179.28565477443223,
+            "successful_mean_rotation_deg": 171.27255984011666,
+            "successful_mean_steps": 9.981818181818182,
+            "mean_distance": 0.050199959066557075,
+            "successful_mean_distance": 0.02909837523758403,
+            "mean_micro_steps": 0.9841269841269841,
+            "successful_mean_micro_steps": 0.23636363636363636,
+            "mean_reversals": 0.3968253968253968,
+            "successful_mean_reversals": 0.07272727272727272
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.9154929577464789,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 9.830985915492958,
+            "mean_final_distance_m": 0.06045754708194532,
+            "mean_steps": 13.352112676056338,
+            "mean_return": 9.160504948178275,
+            "successes": 65,
+            "timeouts": 6,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.1066197183098536,
+            "successful_mean_time_s": 2.033846153846149,
+            "mean_rotation_deg": 183.48175627659825,
+            "successful_mean_rotation_deg": 177.68096486637967,
+            "successful_mean_steps": 11.63076923076923,
+            "mean_distance": 0.06045754708194532,
+            "successful_mean_distance": 0.02942743480590144,
+            "mean_micro_steps": 0.8591549295774648,
+            "successful_mean_micro_steps": 0.3076923076923077,
+            "mean_reversals": 0.4084507042253521,
+            "successful_mean_reversals": 0.13846153846153847
+          }
+        }
+      },
+      "arc_guard": {
+        "episodes": 200,
+        "success_rate": 0.94,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.715,
+        "mean_final_distance_m": 0.04357024084216033,
+        "mean_steps": 11.155,
+        "mean_return": 9.63768795571729,
+        "successes": 188,
+        "timeouts": 12,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.8454499999999978,
+        "successful_mean_time_s": 1.7738297872340418,
+        "mean_rotation_deg": 161.00825522516345,
+        "successful_mean_rotation_deg": 155.25135385782897,
+        "successful_mean_steps": 9.824468085106384,
+        "mean_distance": 0.04357024084216033,
+        "successful_mean_distance": 0.0282015474917383,
+        "mean_micro_steps": 0.655,
+        "successful_mean_micro_steps": 0.22872340425531915,
+        "mean_reversals": 0.185,
+        "successful_mean_reversals": 0.07446808510638298,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1717,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 314,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 0.9848484848484849,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.02903693681374928,
+            "mean_steps": 9.43939393939394,
+            "mean_return": 10.104781552148221,
+            "successes": 65,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6665151515151513,
+            "successful_mean_time_s": 1.6627692307692306,
+            "mean_rotation_deg": 145.85074590962185,
+            "successful_mean_rotation_deg": 145.67286797741056,
+            "successful_mean_steps": 9.092307692307692,
+            "mean_distance": 0.02903693681374928,
+            "successful_mean_distance": 0.027951062745619253,
+            "mean_micro_steps": 0.3787878787878788,
+            "successful_mean_micro_steps": 0.2,
+            "mean_reversals": 0.06060606060606061,
+            "successful_mean_reversals": 0.06153846153846154
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.9365079365079365,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.031746031746031744,
+            "mean_final_distance_m": 0.041948918777363065,
+            "mean_steps": 11.619047619047619,
+            "mean_return": 9.682056881116576,
+            "successes": 59,
+            "timeouts": 4,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.8977777777777758,
+            "successful_mean_time_s": 1.828305084745762,
+            "mean_rotation_deg": 165.43340515195857,
+            "successful_mean_rotation_deg": 159.89181368831876,
+            "successful_mean_steps": 10.23728813559322,
+            "mean_distance": 0.041948918777363065,
+            "successful_mean_distance": 0.027194117554510143,
+            "mean_micro_steps": 0.6349206349206349,
+            "successful_mean_micro_steps": 0.2711864406779661,
+            "mean_reversals": 0.09523809523809523,
+            "successful_mean_reversals": 0.1016949152542373
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.9014084507042254,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 1.9859154929577465,
+            "mean_final_distance_m": 0.05851871064437662,
+            "mean_steps": 12.338028169014084,
+            "mean_return": 9.164118664666637,
+            "successes": 64,
+            "timeouts": 7,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.9653521126760523,
+            "successful_mean_time_s": 1.8364062499999982,
+            "mean_rotation_deg": 171.17179282287685,
+            "successful_mean_rotation_deg": 160.7015796738962,
+            "successful_mean_steps": 10.1875,
+            "mean_distance": 0.05851871064437662,
+            "successful_mean_distance": 0.029384670535397672,
+            "mean_micro_steps": 0.9295774647887324,
+            "successful_mean_micro_steps": 0.21875,
+            "mean_reversals": 0.38028169014084506,
+            "successful_mean_reversals": 0.0625
+          }
+        }
+      },
+      "paired_guard": {
+        "both_succeeded": 181,
+        "history_only": 3,
+        "history": {
+          "time_s": 1.882541436464086,
+          "rotation_deg": 164.9230961197664,
+          "steps": 10.082872928176796,
+          "distance": 0.029293636926942562,
+          "micro_steps": 0.23756906077348067,
+          "reversals": 0.09944751381215469
+        },
+        "arc_only": 7,
+        "arc": {
+          "time_s": 1.7671270718232035,
+          "rotation_deg": 154.78030609678757,
+          "steps": 9.535911602209945,
+          "distance": 0.028294341385430993,
+          "micro_steps": 0.1878453038674033,
+          "reversals": 0.0718232044198895
+        },
+        "success": {
+          "delta": 0.02,
+          "ci95": [
+            -0.01,
+            0.05
+          ],
+          "before_only": 3,
+          "after_only": 7
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.02,
+          "ci95": [
+            -0.05,
+            0.01
+          ],
+          "before_only": 7,
+          "after_only": 3
+        },
+        "repeated_timeout": {
+          "delta": -0.01,
+          "ci95": [
+            -0.025,
+            0.0
+          ],
+          "before_only": 2,
+          "after_only": 0
+        }
+      },
+      "history_recovery": {
+        "episodes": 200,
+        "success_rate": 0.955,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.005,
+        "mean_rejected": 5.12,
+        "mean_final_distance_m": 0.03997023438722722,
+        "mean_steps": 10.74,
+        "mean_return": 9.75028802026662,
+        "successes": 191,
+        "timeouts": 8,
+        "assisted": 80,
+        "blocked": 1,
+        "collisions": 0,
+        "mean_time_s": 2.073549999999994,
+        "successful_mean_time_s": 1.9415183246073264,
+        "mean_rotation_deg": 181.7404089701109,
+        "successful_mean_rotation_deg": 170.30901709831682,
+        "successful_mean_steps": 9.858638743455497,
+        "mean_distance": 0.03997023438722722,
+        "successful_mean_distance": 0.027737283252412717,
+        "mean_micro_steps": 0.36,
+        "successful_mean_micro_steps": 0.20418848167539266,
+        "mean_reversals": 0.5,
+        "successful_mean_reversals": 0.12041884816753927,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1537,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 411,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 2,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.06060606060606061,
+            "mean_final_distance_m": 0.028189790199917367,
+            "mean_steps": 8.742424242424242,
+            "mean_return": 10.201737866771387,
+            "successes": 66,
+            "timeouts": 0,
+            "assisted": 18,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6906060606060604,
+            "successful_mean_time_s": 1.6906060606060604,
+            "mean_rotation_deg": 148.1749554032258,
+            "successful_mean_rotation_deg": 148.1749554032258,
+            "successful_mean_steps": 8.742424242424242,
+            "mean_distance": 0.028189790199917367,
+            "successful_mean_distance": 0.028189790199917367,
+            "mean_micro_steps": 0.15151515151515152,
+            "successful_mean_micro_steps": 0.15151515151515152,
+            "mean_reversals": 0.07575757575757576,
+            "successful_mean_reversals": 0.07575757575757576
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.9365079365079365,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.015873015873015872,
+            "mean_rejected": 7.365079365079365,
+            "mean_final_distance_m": 0.041232508814245325,
+            "mean_steps": 10.698412698412698,
+            "mean_return": 9.726046377573152,
+            "successes": 59,
+            "timeouts": 3,
+            "assisted": 29,
+            "blocked": 1,
+            "collisions": 0,
+            "mean_time_s": 2.0442857142857096,
+            "successful_mean_time_s": 1.9816949152542338,
+            "mean_rotation_deg": 179.39899601853625,
+            "successful_mean_rotation_deg": 174.26938045092274,
+            "successful_mean_steps": 9.64406779661017,
+            "mean_distance": 0.041232508814245325,
+            "successful_mean_distance": 0.028080067569279353,
+            "mean_micro_steps": 0.42857142857142855,
+            "successful_mean_micro_steps": 0.23728813559322035,
+            "mean_reversals": 0.4603174603174603,
+            "successful_mean_reversals": 0.1694915254237288
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.9295774647887324,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 7.830985915492958,
+            "mean_final_distance_m": 0.04980102350638652,
+            "mean_steps": 12.633802816901408,
+            "mean_return": 9.352140606469073,
+            "successes": 66,
+            "timeouts": 5,
+            "assisted": 33,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.4554929577464666,
+            "successful_mean_time_s": 2.1565151515151446,
+            "mean_rotation_deg": 215.01968997523232,
+            "successful_mean_rotation_deg": 188.90275397819946,
+            "successful_mean_steps": 11.166666666666666,
+            "mean_distance": 0.04980102350638652,
+            "successful_mean_distance": 0.02697834790043636,
+            "mean_micro_steps": 0.49295774647887325,
+            "successful_mean_micro_steps": 0.22727272727272727,
+            "mean_reversals": 0.9295774647887324,
+            "successful_mean_reversals": 0.12121212121212122
+          }
+        }
+      },
+      "arc_recovery": {
+        "episodes": 200,
+        "success_rate": 0.97,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 2.27,
+        "mean_final_distance_m": 0.03156540136684472,
+        "mean_steps": 10.215,
+        "mean_return": 9.915336350470445,
+        "successes": 194,
+        "timeouts": 6,
+        "assisted": 58,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 1.914699999999997,
+        "successful_mean_time_s": 1.824329896907215,
+        "mean_rotation_deg": 167.70185013834518,
+        "successful_mean_rotation_deg": 159.89385663258375,
+        "successful_mean_steps": 9.541237113402062,
+        "mean_distance": 0.03156540136684472,
+        "successful_mean_distance": 0.02646712744104206,
+        "mean_micro_steps": 0.31,
+        "successful_mean_micro_steps": 0.20103092783505155,
+        "mean_reversals": 0.265,
+        "successful_mean_reversals": 0.15463917525773196,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1546,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 297,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "1": {
+            "episodes": 66,
+            "success_rate": 1.0,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.015151515151515152,
+            "mean_final_distance_m": 0.02615513838450867,
+            "mean_steps": 8.727272727272727,
+            "mean_return": 10.222690445531533,
+            "successes": 66,
+            "timeouts": 0,
+            "assisted": 14,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.6684848484848482,
+            "successful_mean_time_s": 1.6684848484848482,
+            "mean_rotation_deg": 146.3488949531561,
+            "successful_mean_rotation_deg": 146.3488949531561,
+            "successful_mean_steps": 8.727272727272727,
+            "mean_distance": 0.02615513838450867,
+            "successful_mean_distance": 0.02615513838450867,
+            "mean_micro_steps": 0.16666666666666666,
+            "successful_mean_micro_steps": 0.16666666666666666,
+            "mean_reversals": 0.07575757575757576,
+            "successful_mean_reversals": 0.07575757575757576
+          },
+          "2": {
+            "episodes": 63,
+            "success_rate": 0.9841269841269841,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 1.7142857142857142,
+            "mean_final_distance_m": 0.02670809166302243,
+            "mean_steps": 10.238095238095237,
+            "mean_return": 10.080179437974264,
+            "successes": 62,
+            "timeouts": 1,
+            "assisted": 16,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 1.9106349206349182,
+            "successful_mean_time_s": 1.8809677419354818,
+            "mean_rotation_deg": 167.26497930066313,
+            "successful_mean_rotation_deg": 164.7698216225602,
+            "successful_mean_steps": 9.887096774193548,
+            "mean_distance": 0.02670809166302243,
+            "successful_mean_distance": 0.025962428429009112,
+            "mean_micro_steps": 0.2698412698412698,
+            "successful_mean_micro_steps": 0.22580645161290322,
+            "mean_reversals": 0.1746031746031746,
+            "successful_mean_reversals": 0.16129032258064516
+          },
+          "3": {
+            "episodes": 71,
+            "success_rate": 0.9295774647887324,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 4.859154929577465,
+            "mean_final_distance_m": 0.04090466711578817,
+            "mean_steps": 11.577464788732394,
+            "mean_return": 9.483357691501816,
+            "successes": 66,
+            "timeouts": 5,
+            "assisted": 28,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.1471830985915425,
+            "successful_mean_time_s": 1.9269696969696941,
+            "mean_rotation_deg": 187.93872203970366,
+            "successful_mean_rotation_deg": 168.85836635173052,
+            "successful_mean_steps": 10.030303030303031,
+            "mean_distance": 0.04090466711578817,
+            "successful_mean_distance": 0.027253227690697313,
+            "mean_micro_steps": 0.4788732394366197,
+            "successful_mean_micro_steps": 0.21212121212121213,
+            "mean_reversals": 0.5211267605633803,
+            "successful_mean_reversals": 0.22727272727272727
+          }
+        }
+      },
+      "paired_recovery": {
+        "both_succeeded": 189,
+        "history_only": 2,
+        "history": {
+          "time_s": 1.903439153439151,
+          "rotation_deg": 166.95241864033724,
+          "steps": 9.693121693121693,
+          "distance": 0.027823167931644043,
+          "micro_steps": 0.20105820105820105,
+          "reversals": 0.1111111111111111
+        },
+        "arc_only": 5,
+        "arc": {
+          "time_s": 1.7964550264550252,
+          "rotation_deg": 157.4829134044407,
+          "steps": 9.338624338624339,
+          "distance": 0.026369397979129468,
+          "micro_steps": 0.1693121693121693,
+          "reversals": 0.12169312169312169
+        },
+        "success": {
+          "delta": 0.015,
+          "ci95": [
+            -0.01,
+            0.04
+          ],
+          "before_only": 2,
+          "after_only": 5
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.01,
+          "ci95": [
+            -0.035,
+            0.015
+          ],
+          "before_only": 4,
+          "after_only": 2
+        },
+        "repeated_timeout": {
+          "delta": -0.01,
+          "ci95": [
+            -0.025,
+            0.0
+          ],
+          "before_only": 2,
+          "after_only": 0
+        }
+      }
+    },
+    "4": {
+      "first_seed": 8100600,
+      "history_raw": {
+        "episodes": 200,
+        "success_rate": 0.74,
+        "collision_rate": 0.21,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.14186228202698778,
+        "mean_steps": 11.115,
+        "mean_return": 7.159898181665722,
+        "successes": 148,
+        "timeouts": 10,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 42,
+        "mean_time_s": 1.848549999999996,
+        "successful_mean_time_s": 2.039189189189186,
+        "mean_rotation_deg": 161.502004859126,
+        "successful_mean_rotation_deg": 178.46049801182124,
+        "successful_mean_steps": 11.472972972972974,
+        "mean_distance": 0.14186228202698778,
+        "successful_mean_distance": 0.028545375947379343,
+        "mean_micro_steps": 0.58,
+        "successful_mean_micro_steps": 0.3918918918918919,
+        "mean_reversals": 0.145,
+        "successful_mean_reversals": 0.10135135135135136,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 20,
+            "rate": 0.1
+          },
+          "switch": {
+            "commands": 1624,
+            "collisions": 20,
+            "rate": 0.012315270935960592
+          },
+          "repeat": {
+            "commands": 399,
+            "collisions": 2,
+            "rate": 0.005012531328320802
+          },
+          "free_endpoints": 14
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.74,
+            "collision_rate": 0.21,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.14186228202698778,
+            "mean_steps": 11.115,
+            "mean_return": 7.159898181665722,
+            "successes": 148,
+            "timeouts": 10,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 42,
+            "mean_time_s": 1.848549999999996,
+            "successful_mean_time_s": 2.039189189189186,
+            "mean_rotation_deg": 161.502004859126,
+            "successful_mean_rotation_deg": 178.46049801182124,
+            "successful_mean_steps": 11.472972972972974,
+            "mean_distance": 0.14186228202698778,
+            "successful_mean_distance": 0.028545375947379343,
+            "mean_micro_steps": 0.58,
+            "successful_mean_micro_steps": 0.3918918918918919,
+            "mean_reversals": 0.145,
+            "successful_mean_reversals": 0.10135135135135136
+          }
+        }
+      },
+      "arc_raw": {
+        "episodes": 200,
+        "success_rate": 0.815,
+        "collision_rate": 0.04,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.08839714348659677,
+        "mean_steps": 13.82,
+        "mean_return": 8.566349567069631,
+        "successes": 163,
+        "timeouts": 29,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 8,
+        "mean_time_s": 2.1330499999999937,
+        "successful_mean_time_s": 1.989938650306745,
+        "mean_rotation_deg": 185.63665343019943,
+        "successful_mean_rotation_deg": 174.11438555365123,
+        "successful_mean_steps": 10.877300613496933,
+        "mean_distance": 0.08839714348659677,
+        "successful_mean_distance": 0.029454146225805434,
+        "mean_micro_steps": 0.93,
+        "successful_mean_micro_steps": 0.3006134969325153,
+        "mean_reversals": 0.26,
+        "successful_mean_reversals": 0.04294478527607362,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 1,
+            "rate": 0.005
+          },
+          "switch": {
+            "commands": 2162,
+            "collisions": 7,
+            "rate": 0.0032377428307123032
+          },
+          "repeat": {
+            "commands": 402,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 4
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.815,
+            "collision_rate": 0.04,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.08839714348659677,
+            "mean_steps": 13.82,
+            "mean_return": 8.566349567069631,
+            "successes": 163,
+            "timeouts": 29,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 8,
+            "mean_time_s": 2.1330499999999937,
+            "successful_mean_time_s": 1.989938650306745,
+            "mean_rotation_deg": 185.63665343019943,
+            "successful_mean_rotation_deg": 174.11438555365123,
+            "successful_mean_steps": 10.877300613496933,
+            "mean_distance": 0.08839714348659677,
+            "successful_mean_distance": 0.029454146225805434,
+            "mean_micro_steps": 0.93,
+            "successful_mean_micro_steps": 0.3006134969325153,
+            "mean_reversals": 0.26,
+            "successful_mean_reversals": 0.04294478527607362
+          }
+        }
+      },
+      "ablated_raw": {
+        "episodes": 200,
+        "success_rate": 0.61,
+        "collision_rate": 0.385,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.20000102573099707,
+        "mean_steps": 7.79,
+        "mean_return": 5.491510744625629,
+        "successes": 122,
+        "timeouts": 1,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 77,
+        "mean_time_s": 1.4515499999999986,
+        "successful_mean_time_s": 1.8520491803278674,
+        "mean_rotation_deg": 127.16663537600573,
+        "successful_mean_rotation_deg": 162.2864004576967,
+        "successful_mean_steps": 9.69672131147541,
+        "mean_distance": 0.20000102573099707,
+        "successful_mean_distance": 0.028975264737774804,
+        "mean_micro_steps": 0.26,
+        "successful_mean_micro_steps": 0.22131147540983606,
+        "mean_reversals": 0.07,
+        "successful_mean_reversals": 0.05737704918032787,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 30,
+            "rate": 0.15
+          },
+          "switch": {
+            "commands": 1157,
+            "collisions": 46,
+            "rate": 0.03975799481417459
+          },
+          "repeat": {
+            "commands": 201,
+            "collisions": 1,
+            "rate": 0.004975124378109453
+          },
+          "free_endpoints": 26
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.61,
+            "collision_rate": 0.385,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.20000102573099707,
+            "mean_steps": 7.79,
+            "mean_return": 5.491510744625629,
+            "successes": 122,
+            "timeouts": 1,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 77,
+            "mean_time_s": 1.4515499999999986,
+            "successful_mean_time_s": 1.8520491803278674,
+            "mean_rotation_deg": 127.16663537600573,
+            "successful_mean_rotation_deg": 162.2864004576967,
+            "successful_mean_steps": 9.69672131147541,
+            "mean_distance": 0.20000102573099707,
+            "successful_mean_distance": 0.028975264737774804,
+            "mean_micro_steps": 0.26,
+            "successful_mean_micro_steps": 0.22131147540983606,
+            "mean_reversals": 0.07,
+            "successful_mean_reversals": 0.05737704918032787
+          }
+        }
+      },
+      "paired_raw": {
+        "both_succeeded": 139,
+        "history_only": 9,
+        "history": {
+          "time_s": 2.030503597122299,
+          "rotation_deg": 177.82695871721086,
+          "steps": 11.079136690647482,
+          "distance": 0.028538615011909057,
+          "micro_steps": 0.31654676258992803,
+          "reversals": 0.09352517985611511
+        },
+        "arc_only": 24,
+        "arc": {
+          "time_s": 1.961726618705033,
+          "rotation_deg": 171.73819382351277,
+          "steps": 10.510791366906474,
+          "distance": 0.029311793389625248,
+          "micro_steps": 0.2733812949640288,
+          "reversals": 0.03597122302158273
+        },
+        "success": {
+          "delta": 0.075,
+          "ci95": [
+            0.02,
+            0.13
+          ],
+          "before_only": 9,
+          "after_only": 24
+        },
+        "vs_ablated_success": {
+          "delta": 0.205,
+          "ci95": [
+            0.145,
+            0.265
+          ],
+          "before_only": 3,
+          "after_only": 44
+        },
+        "collision": {
+          "delta": -0.17,
+          "ci95": [
+            -0.225,
+            -0.115
+          ],
+          "before_only": 36,
+          "after_only": 2
+        },
+        "vs_ablated_collision": {
+          "delta": -0.345,
+          "ci95": [
+            -0.415,
+            -0.275
+          ],
+          "before_only": 71,
+          "after_only": 2
+        },
+        "timeout": {
+          "delta": 0.095,
+          "ci95": [
+            0.05,
+            0.145
+          ],
+          "before_only": 3,
+          "after_only": 22
+        },
+        "vs_ablated_timeout": {
+          "delta": 0.14,
+          "ci95": [
+            0.09,
+            0.19
+          ],
+          "before_only": 1,
+          "after_only": 29
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "vs_ablated_repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      },
+      "history_guard": {
+        "episodes": 200,
+        "success_rate": 0.82,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 12.895,
+        "mean_final_distance_m": 0.0921946132367281,
+        "mean_steps": 15.53,
+        "mean_return": 8.639974869568318,
+        "successes": 164,
+        "timeouts": 36,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 2.265949999999992,
+        "successful_mean_time_s": 2.0545731707317034,
+        "mean_rotation_deg": 196.81898900352434,
+        "successful_mean_rotation_deg": 179.6394785137617,
+        "successful_mean_steps": 11.914634146341463,
+        "mean_distance": 0.0921946132367281,
+        "successful_mean_distance": 0.028730212999545767,
+        "mean_micro_steps": 1.69,
+        "successful_mean_micro_steps": 0.4817073170731707,
+        "mean_reversals": 0.695,
+        "successful_mean_reversals": 0.12195121951219512,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 2220,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 686,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 6,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.82,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 12.895,
+            "mean_final_distance_m": 0.0921946132367281,
+            "mean_steps": 15.53,
+            "mean_return": 8.639974869568318,
+            "successes": 164,
+            "timeouts": 36,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.265949999999992,
+            "successful_mean_time_s": 2.0545731707317034,
+            "mean_rotation_deg": 196.81898900352434,
+            "successful_mean_rotation_deg": 179.6394785137617,
+            "successful_mean_steps": 11.914634146341463,
+            "mean_distance": 0.0921946132367281,
+            "successful_mean_distance": 0.028730212999545767,
+            "mean_micro_steps": 1.69,
+            "successful_mean_micro_steps": 0.4817073170731707,
+            "mean_reversals": 0.695,
+            "successful_mean_reversals": 0.12195121951219512
+          }
+        }
+      },
+      "arc_guard": {
+        "episodes": 200,
+        "success_rate": 0.835,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.965,
+        "mean_final_distance_m": 0.08272062887221436,
+        "mean_steps": 14.47,
+        "mean_return": 8.837114713213454,
+        "successes": 167,
+        "timeouts": 33,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 0,
+        "mean_time_s": 2.2095999999999925,
+        "successful_mean_time_s": 1.995928143712571,
+        "mean_rotation_deg": 192.20476421378976,
+        "successful_mean_rotation_deg": 174.60787466205647,
+        "successful_mean_steps": 11.005988023952096,
+        "mean_distance": 0.08272062887221436,
+        "successful_mean_distance": 0.02950502501499761,
+        "mean_micro_steps": 1.03,
+        "successful_mean_micro_steps": 0.33532934131736525,
+        "mean_reversals": 0.265,
+        "successful_mean_reversals": 0.05389221556886228,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 2269,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 425,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.835,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.965,
+            "mean_final_distance_m": 0.08272062887221436,
+            "mean_steps": 14.47,
+            "mean_return": 8.837114713213454,
+            "successes": 167,
+            "timeouts": 33,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 0,
+            "mean_time_s": 2.2095999999999925,
+            "successful_mean_time_s": 1.995928143712571,
+            "mean_rotation_deg": 192.20476421378976,
+            "successful_mean_rotation_deg": 174.60787466205647,
+            "successful_mean_steps": 11.005988023952096,
+            "mean_distance": 0.08272062887221436,
+            "successful_mean_distance": 0.02950502501499761,
+            "mean_micro_steps": 1.03,
+            "successful_mean_micro_steps": 0.33532934131736525,
+            "mean_reversals": 0.265,
+            "successful_mean_reversals": 0.05389221556886228
+          }
+        }
+      },
+      "paired_guard": {
+        "both_succeeded": 152,
+        "history_only": 12,
+        "history": {
+          "time_s": 2.0331578947368385,
+          "rotation_deg": 177.95638056798919,
+          "steps": 11.328947368421053,
+          "distance": 0.028694289045971266,
+          "micro_steps": 0.3684210526315789,
+          "reversals": 0.1118421052631579
+        },
+        "arc_only": 15,
+        "arc": {
+          "time_s": 1.9741447368421021,
+          "rotation_deg": 172.73693811830321,
+          "steps": 10.80921052631579,
+          "distance": 0.02945233610205429,
+          "micro_steps": 0.34868421052631576,
+          "reversals": 0.05263157894736842
+        },
+        "success": {
+          "delta": 0.015,
+          "ci95": [
+            -0.035,
+            0.065
+          ],
+          "before_only": 12,
+          "after_only": 15
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.015,
+          "ci95": [
+            -0.065,
+            0.035
+          ],
+          "before_only": 15,
+          "after_only": 12
+        },
+        "repeated_timeout": {
+          "delta": -0.03,
+          "ci95": [
+            -0.055,
+            -0.01
+          ],
+          "before_only": 6,
+          "after_only": 0
+        }
+      },
+      "history_recovery": {
+        "episodes": 200,
+        "success_rate": 0.91,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.02,
+        "mean_rejected": 18.305,
+        "mean_final_distance_m": 0.055638054547758865,
+        "mean_steps": 13.46,
+        "mean_return": 9.448340456458011,
+        "successes": 182,
+        "timeouts": 14,
+        "assisted": 107,
+        "blocked": 4,
+        "collisions": 0,
+        "mean_time_s": 2.3907499999999895,
+        "successful_mean_time_s": 2.233736263736256,
+        "mean_rotation_deg": 209.10758554549258,
+        "successful_mean_rotation_deg": 195.68038657220183,
+        "successful_mean_steps": 11.989010989010989,
+        "mean_distance": 0.055638054547758865,
+        "successful_mean_distance": 0.02803523754660139,
+        "mean_micro_steps": 0.66,
+        "successful_mean_micro_steps": 0.3956043956043956,
+        "mean_reversals": 0.735,
+        "successful_mean_reversals": 0.22527472527472528,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1920,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 572,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.91,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.02,
+            "mean_rejected": 18.305,
+            "mean_final_distance_m": 0.055638054547758865,
+            "mean_steps": 13.46,
+            "mean_return": 9.448340456458011,
+            "successes": 182,
+            "timeouts": 14,
+            "assisted": 107,
+            "blocked": 4,
+            "collisions": 0,
+            "mean_time_s": 2.3907499999999895,
+            "successful_mean_time_s": 2.233736263736256,
+            "mean_rotation_deg": 209.10758554549258,
+            "successful_mean_rotation_deg": 195.68038657220183,
+            "successful_mean_steps": 11.989010989010989,
+            "mean_distance": 0.055638054547758865,
+            "successful_mean_distance": 0.02803523754660139,
+            "mean_micro_steps": 0.66,
+            "successful_mean_micro_steps": 0.3956043956043956,
+            "mean_reversals": 0.735,
+            "successful_mean_reversals": 0.22527472527472528
+          }
+        }
+      },
+      "arc_recovery": {
+        "episodes": 200,
+        "success_rate": 0.93,
+        "collision_rate": 0.0,
+        "blocked_rate": 0.005,
+        "mean_rejected": 5.105,
+        "mean_final_distance_m": 0.0441605263889371,
+        "mean_steps": 12.895,
+        "mean_return": 9.665715738046229,
+        "successes": 186,
+        "timeouts": 13,
+        "assisted": 95,
+        "blocked": 1,
+        "collisions": 0,
+        "mean_time_s": 2.366699999999989,
+        "successful_mean_time_s": 2.1498387096774128,
+        "mean_rotation_deg": 207.18241958420955,
+        "successful_mean_rotation_deg": 188.23656952858792,
+        "successful_mean_steps": 11.559139784946236,
+        "mean_distance": 0.0441605263889371,
+        "successful_mean_distance": 0.027881433434043142,
+        "mean_micro_steps": 0.415,
+        "successful_mean_micro_steps": 0.27956989247311825,
+        "mean_reversals": 0.555,
+        "successful_mean_reversals": 0.26344086021505375,
+        "contacts": {
+          "first": {
+            "commands": 200,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 1952,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "repeat": {
+            "commands": 427,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "4": {
+            "episodes": 200,
+            "success_rate": 0.93,
+            "collision_rate": 0.0,
+            "blocked_rate": 0.005,
+            "mean_rejected": 5.105,
+            "mean_final_distance_m": 0.0441605263889371,
+            "mean_steps": 12.895,
+            "mean_return": 9.665715738046229,
+            "successes": 186,
+            "timeouts": 13,
+            "assisted": 95,
+            "blocked": 1,
+            "collisions": 0,
+            "mean_time_s": 2.366699999999989,
+            "successful_mean_time_s": 2.1498387096774128,
+            "mean_rotation_deg": 207.18241958420955,
+            "successful_mean_rotation_deg": 188.23656952858792,
+            "successful_mean_steps": 11.559139784946236,
+            "mean_distance": 0.0441605263889371,
+            "successful_mean_distance": 0.027881433434043142,
+            "mean_micro_steps": 0.415,
+            "successful_mean_micro_steps": 0.27956989247311825,
+            "mean_reversals": 0.555,
+            "successful_mean_reversals": 0.26344086021505375
+          }
+        }
+      },
+      "paired_recovery": {
+        "both_succeeded": 175,
+        "history_only": 7,
+        "history": {
+          "time_s": 2.2110857142857077,
+          "rotation_deg": 193.7549085798847,
+          "steps": 11.731428571428571,
+          "distance": 0.027927526557116035,
+          "micro_steps": 0.37142857142857144,
+          "reversals": 0.21142857142857144
+        },
+        "arc_only": 11,
+        "arc": {
+          "time_s": 2.146971428571422,
+          "rotation_deg": 188.06396964262876,
+          "steps": 11.394285714285715,
+          "distance": 0.02793655400431567,
+          "micro_steps": 0.2742857142857143,
+          "reversals": 0.26285714285714284
+        },
+        "success": {
+          "delta": 0.02,
+          "ci95": [
+            -0.02,
+            0.06
+          ],
+          "before_only": 7,
+          "after_only": 11
+        },
+        "collision": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        },
+        "timeout": {
+          "delta": -0.005,
+          "ci95": [
+            -0.045,
+            0.035
+          ],
+          "before_only": 9,
+          "after_only": 8
+        },
+        "repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            -0.015,
+            0.015
+          ],
+          "before_only": 1,
+          "after_only": 1
+        }
+      }
+    }
+  }
+}

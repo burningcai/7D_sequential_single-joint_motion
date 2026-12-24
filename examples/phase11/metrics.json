@@ -1,0 +1,298 @@
+{
+  "seed": 11000000,
+  "count": 400,
+  "workers": 5,
+  "policy": "examples\\phase11\\policy.pt",
+  "control": "examples\\phase11\\control.pt",
+  "blind": "examples\\phase11\\blind.pt",
+  "tolerance_mm": 1.0,
+  "modes": {
+    "fixed": {
+      "successes": 60,
+      "verified": 60,
+      "success_rate": 0.15,
+      "within_40mm": 60,
+      "collisions": 0,
+      "stages": {
+        "no_plan": 340,
+        "direct": 60
+      },
+      "success_stages": {
+        "direct": 60
+      },
+      "mean_wall_ms": 0.4204245000028095,
+      "mean_error_mm": 571.2213782889231,
+      "successful": {
+        "distance_mm": 0.2806483442096069,
+        "steps": 7.0,
+        "rotation_deg": 107.19142723672623,
+        "time_s": 1.2263333333333337
+      }
+    },
+    "single": {
+      "successes": 230,
+      "verified": 230,
+      "success_rate": 0.575,
+      "within_40mm": 230,
+      "collisions": 0,
+      "stages": {
+        "direct": 230,
+        "no_plan": 170
+      },
+      "success_stages": {
+        "direct": 230
+      },
+      "mean_wall_ms": 4.358752999969511,
+      "mean_error_mm": 287.19070580142323,
+      "successful": {
+        "distance_mm": 0.2644709631518003,
+        "steps": 7.0,
+        "rotation_deg": 112.32482548573664,
+        "time_s": 1.283869565217392
+      }
+    },
+    "multi": {
+      "successes": 359,
+      "verified": 359,
+      "success_rate": 0.8975,
+      "within_40mm": 359,
+      "collisions": 0,
+      "stages": {
+        "direct": 359,
+        "no_plan": 41
+      },
+      "success_stages": {
+        "direct": 359
+      },
+      "mean_wall_ms": 16.888660000045093,
+      "mean_error_mm": 79.04960230655247,
+      "successful": {
+        "distance_mm": 0.2650282035262884,
+        "steps": 7.0,
+        "rotation_deg": 134.3120607656909,
+        "time_s": 1.5280501392757653
+      }
+    },
+    "control": {
+      "successes": 0,
+      "verified": 0,
+      "success_rate": 0.0,
+      "within_40mm": 2,
+      "collisions": 18,
+      "stages": {
+        "control": 400
+      },
+      "success_stages": {},
+      "mean_wall_ms": 20.28905049999139,
+      "mean_error_mm": 293.66397741890347,
+      "successful": {
+        "distance_mm": null,
+        "steps": null,
+        "rotation_deg": null,
+        "time_s": null
+      }
+    },
+    "blind": {
+      "successes": 290,
+      "verified": 290,
+      "success_rate": 0.725,
+      "within_40mm": 290,
+      "collisions": 89,
+      "stages": {
+        "blind": 400
+      },
+      "success_stages": {
+        "blind": 290
+      },
+      "mean_wall_ms": 7.482599499985554,
+      "mean_error_mm": 129.3575640199704,
+      "successful": {
+        "distance_mm": 0.2826691935155518,
+        "steps": 9.13448275862069,
+        "rotation_deg": 203.87195957364884,
+        "time_s": 2.311793103448267
+      }
+    },
+    "raw": {
+      "successes": 313,
+      "verified": 313,
+      "success_rate": 0.7825,
+      "within_40mm": 313,
+      "collisions": 24,
+      "stages": {
+        "raw": 400
+      },
+      "success_stages": {
+        "raw": 313
+      },
+      "mean_wall_ms": 9.303668250004193,
+      "mean_error_mm": 115.10727739746301,
+      "successful": {
+        "distance_mm": 0.2875239245146377,
+        "steps": 9.591054313099042,
+        "rotation_deg": 181.61361936679046,
+        "time_s": 2.0669009584664453
+      }
+    },
+    "guard": {
+      "successes": 323,
+      "verified": 323,
+      "success_rate": 0.8075,
+      "within_40mm": 323,
+      "collisions": 0,
+      "stages": {
+        "guard": 400
+      },
+      "success_stages": {
+        "guard": 323
+      },
+      "mean_wall_ms": 11.300941749993854,
+      "mean_error_mm": 103.45559703994616,
+      "successful": {
+        "distance_mm": 0.28892723485121824,
+        "steps": 9.61609907120743,
+        "rotation_deg": 180.5586625339688,
+        "time_s": 2.055386996904016
+      }
+    },
+    "phase10": {
+      "successes": 0,
+      "verified": 0,
+      "success_rate": 0.0,
+      "within_40mm": 400,
+      "collisions": 0,
+      "stages": {
+        "coarse": 400
+      },
+      "success_stages": {},
+      "mean_wall_ms": 35.515742000029604,
+      "mean_error_mm": 26.442925143703455,
+      "successful": {
+        "distance_mm": null,
+        "steps": null,
+        "rotation_deg": null,
+        "time_s": null
+      }
+    },
+    "refine": {
+      "successes": 395,
+      "verified": 395,
+      "success_rate": 0.9875,
+      "within_40mm": 400,
+      "collisions": 0,
+      "stages": {
+        "refine": 395,
+        "refine_failed": 5
+      },
+      "success_stages": {
+        "refine": 395
+      },
+      "mean_wall_ms": 35.601613250034916,
+      "mean_error_mm": 0.6655909110974015,
+      "successful": {
+        "distance_mm": 0.3268034617186231,
+        "steps": 16.5873417721519,
+        "rotation_deg": 168.51981237665794,
+        "time_s": 1.9614430379746801
+      }
+    },
+    "combined": {
+      "successes": 399,
+      "verified": 399,
+      "success_rate": 0.9975,
+      "within_40mm": 400,
+      "collisions": 0,
+      "stages": {
+        "direct": 359,
+        "refine": 40,
+        "refine_failed": 1
+      },
+      "success_stages": {
+        "direct": 359,
+        "refine": 40
+      },
+      "mean_wall_ms": 21.863698249967456,
+      "mean_error_mm": 0.34339125498380907,
+      "successful": {
+        "distance_mm": 0.2697159818551357,
+        "steps": 8.06766917293233,
+        "rotation_deg": 140.9870596244552,
+        "time_s": 1.6080451127819535
+      }
+    }
+  },
+  "paired": {
+    "fixed_to_single": {
+      "delta": 0.425,
+      "ci95": [
+        0.3775,
+        0.4725
+      ],
+      "before_only": 0,
+      "after_only": 170
+    },
+    "single_to_multi": {
+      "delta": 0.3225,
+      "ci95": [
+        0.2775,
+        0.3675
+      ],
+      "before_only": 0,
+      "after_only": 129
+    },
+    "control_to_raw": {
+      "delta": 0.7825,
+      "ci95": [
+        0.74,
+        0.82
+      ],
+      "before_only": 0,
+      "after_only": 313
+    },
+    "blind_to_raw": {
+      "delta": 0.0575,
+      "ci95": [
+        0.0125,
+        0.1025
+      ],
+      "before_only": 32,
+      "after_only": 55
+    },
+    "raw_to_guard": {
+      "delta": 0.025,
+      "ci95": [
+        0.01,
+        0.0425
+      ],
+      "before_only": 0,
+      "after_only": 10
+    },
+    "guard_to_multi": {
+      "delta": 0.09,
+      "ci95": [
+        0.0475,
+        0.1325
+      ],
+      "before_only": 22,
+      "after_only": 58
+    },
+    "multi_to_combined": {
+      "delta": 0.1,
+      "ci95": [
+        0.0725,
+        0.13
+      ],
+      "before_only": 0,
+      "after_only": 40
+    },
+    "refine_to_combined": {
+      "delta": 0.01,
+      "ci95": [
+        0.0025,
+        0.02
+      ],
+      "before_only": 0,
+      "after_only": 4
+    }
+  }
+}

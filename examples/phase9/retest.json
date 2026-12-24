@@ -1,0 +1,324 @@
+{
+  "seed": 8800000,
+  "count_per_level": 400,
+  "policy": "examples\\phase9\\policy.pt",
+  "baseline": "examples\\phase8\\policy.pt",
+  "temperature": 0.35,
+  "levels": {
+    "4": {
+      "first_seed": 8800000,
+      "history_raw": {
+        "episodes": 400,
+        "success_rate": 0.7775,
+        "collision_rate": 0.1525,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.11771244256932635,
+        "mean_steps": 11.4675,
+        "mean_return": 7.801834334465541,
+        "successes": 311,
+        "timeouts": 28,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 61,
+        "mean_time_s": 1.902899999999996,
+        "successful_mean_time_s": 2.057684887459803,
+        "mean_rotation_deg": 166.02074832764941,
+        "successful_mean_rotation_deg": 180.220361356591,
+        "successful_mean_steps": 10.993569131832798,
+        "mean_distance": 0.11771244256932635,
+        "successful_mean_distance": 0.028968686265365817,
+        "mean_micro_steps": 0.7075,
+        "successful_mean_micro_steps": 0.2990353697749196,
+        "mean_reversals": 0.2725,
+        "successful_mean_reversals": 0.14469453376205788,
+        "contacts": {
+          "first": {
+            "commands": 400,
+            "collisions": 28,
+            "rate": 0.07
+          },
+          "switch": {
+            "commands": 3342,
+            "collisions": 32,
+            "rate": 0.009575104727707959
+          },
+          "repeat": {
+            "commands": 845,
+            "collisions": 1,
+            "rate": 0.001183431952662722
+          },
+          "free_endpoints": 25
+        },
+        "repeated_timeouts": 1,
+        "by_count": {
+          "4": {
+            "episodes": 400,
+            "success_rate": 0.7775,
+            "collision_rate": 0.1525,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.11771244256932635,
+            "mean_steps": 11.4675,
+            "mean_return": 7.801834334465541,
+            "successes": 311,
+            "timeouts": 28,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 61,
+            "mean_time_s": 1.902899999999996,
+            "successful_mean_time_s": 2.057684887459803,
+            "mean_rotation_deg": 166.02074832764941,
+            "successful_mean_rotation_deg": 180.220361356591,
+            "successful_mean_steps": 10.993569131832798,
+            "mean_distance": 0.11771244256932635,
+            "successful_mean_distance": 0.028968686265365817,
+            "mean_micro_steps": 0.7075,
+            "successful_mean_micro_steps": 0.2990353697749196,
+            "mean_reversals": 0.2725,
+            "successful_mean_reversals": 0.14469453376205788
+          }
+        }
+      },
+      "arc_raw": {
+        "episodes": 400,
+        "success_rate": 0.8825,
+        "collision_rate": 0.02,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.0697103963072353,
+        "mean_steps": 12.635,
+        "mean_return": 9.185154797086453,
+        "successes": 353,
+        "timeouts": 39,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 8,
+        "mean_time_s": 2.0507249999999955,
+        "successful_mean_time_s": 1.961359773371102,
+        "mean_rotation_deg": 178.8467101027771,
+        "successful_mean_rotation_deg": 171.7534656067261,
+        "successful_mean_steps": 10.529745042492918,
+        "mean_distance": 0.0697103963072353,
+        "successful_mean_distance": 0.028796130541342255,
+        "mean_micro_steps": 0.8525,
+        "successful_mean_micro_steps": 0.24079320113314448,
+        "mean_reversals": 0.18,
+        "successful_mean_reversals": 0.0821529745042493,
+        "contacts": {
+          "first": {
+            "commands": 400,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "switch": {
+            "commands": 3952,
+            "collisions": 8,
+            "rate": 0.0020242914979757085
+          },
+          "repeat": {
+            "commands": 702,
+            "collisions": 0,
+            "rate": 0.0
+          },
+          "free_endpoints": 0
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 400,
+            "success_rate": 0.8825,
+            "collision_rate": 0.02,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.0697103963072353,
+            "mean_steps": 12.635,
+            "mean_return": 9.185154797086453,
+            "successes": 353,
+            "timeouts": 39,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 8,
+            "mean_time_s": 2.0507249999999955,
+            "successful_mean_time_s": 1.961359773371102,
+            "mean_rotation_deg": 178.8467101027771,
+            "successful_mean_rotation_deg": 171.7534656067261,
+            "successful_mean_steps": 10.529745042492918,
+            "mean_distance": 0.0697103963072353,
+            "successful_mean_distance": 0.028796130541342255,
+            "mean_micro_steps": 0.8525,
+            "successful_mean_micro_steps": 0.24079320113314448,
+            "mean_reversals": 0.18,
+            "successful_mean_reversals": 0.0821529745042493
+          }
+        }
+      },
+      "ablated_raw": {
+        "episodes": 400,
+        "success_rate": 0.7,
+        "collision_rate": 0.285,
+        "blocked_rate": 0.0,
+        "mean_rejected": 0.0,
+        "mean_final_distance_m": 0.14990532111054433,
+        "mean_steps": 8.1975,
+        "mean_return": 6.770705549053361,
+        "successes": 280,
+        "timeouts": 6,
+        "assisted": 0,
+        "blocked": 0,
+        "collisions": 114,
+        "mean_time_s": 1.5442249999999984,
+        "successful_mean_time_s": 1.8728928571428558,
+        "mean_rotation_deg": 135.31830274158384,
+        "successful_mean_rotation_deg": 164.22945019245202,
+        "successful_mean_steps": 9.542857142857143,
+        "mean_distance": 0.14990532111054433,
+        "successful_mean_distance": 0.028248702594896452,
+        "mean_micro_steps": 0.2225,
+        "successful_mean_micro_steps": 0.12857142857142856,
+        "mean_reversals": 0.0725,
+        "successful_mean_reversals": 0.06428571428571428,
+        "contacts": {
+          "first": {
+            "commands": 400,
+            "collisions": 53,
+            "rate": 0.1325
+          },
+          "switch": {
+            "commands": 2452,
+            "collisions": 57,
+            "rate": 0.0232463295269168
+          },
+          "repeat": {
+            "commands": 427,
+            "collisions": 4,
+            "rate": 0.00936768149882904
+          },
+          "free_endpoints": 49
+        },
+        "repeated_timeouts": 0,
+        "by_count": {
+          "4": {
+            "episodes": 400,
+            "success_rate": 0.7,
+            "collision_rate": 0.285,
+            "blocked_rate": 0.0,
+            "mean_rejected": 0.0,
+            "mean_final_distance_m": 0.14990532111054433,
+            "mean_steps": 8.1975,
+            "mean_return": 6.770705549053361,
+            "successes": 280,
+            "timeouts": 6,
+            "assisted": 0,
+            "blocked": 0,
+            "collisions": 114,
+            "mean_time_s": 1.5442249999999984,
+            "successful_mean_time_s": 1.8728928571428558,
+            "mean_rotation_deg": 135.31830274158384,
+            "successful_mean_rotation_deg": 164.22945019245202,
+            "successful_mean_steps": 9.542857142857143,
+            "mean_distance": 0.14990532111054433,
+            "successful_mean_distance": 0.028248702594896452,
+            "mean_micro_steps": 0.2225,
+            "successful_mean_micro_steps": 0.12857142857142856,
+            "mean_reversals": 0.0725,
+            "successful_mean_reversals": 0.06428571428571428
+          }
+        }
+      },
+      "paired_raw": {
+        "both_succeeded": 303,
+        "history_only": 8,
+        "history": {
+          "time_s": 2.0412871287128675,
+          "rotation_deg": 178.8204166245279,
+          "steps": 10.838283828382838,
+          "distance": 0.028992809239173717,
+          "micro_steps": 0.30033003300330036,
+          "reversals": 0.1485148514851485
+        },
+        "arc_only": 50,
+        "arc": {
+          "time_s": 1.9279207920792059,
+          "rotation_deg": 169.05762715794418,
+          "steps": 9.844884488448844,
+          "distance": 0.028723632425304412,
+          "micro_steps": 0.18151815181518152,
+          "reversals": 0.056105610561056105
+        },
+        "success": {
+          "delta": 0.105,
+          "ci95": [
+            0.07,
+            0.14
+          ],
+          "before_only": 8,
+          "after_only": 50
+        },
+        "vs_ablated_success": {
+          "delta": 0.1825,
+          "ci95": [
+            0.1425,
+            0.225
+          ],
+          "before_only": 5,
+          "after_only": 78
+        },
+        "collision": {
+          "delta": -0.1325,
+          "ci95": [
+            -0.1675,
+            -0.0975
+          ],
+          "before_only": 56,
+          "after_only": 3
+        },
+        "vs_ablated_collision": {
+          "delta": -0.265,
+          "ci95": [
+            -0.31,
+            -0.22
+          ],
+          "before_only": 108,
+          "after_only": 2
+        },
+        "timeout": {
+          "delta": 0.0275,
+          "ci95": [
+            0.0025,
+            0.0525
+          ],
+          "before_only": 7,
+          "after_only": 18
+        },
+        "vs_ablated_timeout": {
+          "delta": 0.0825,
+          "ci95": [
+            0.055,
+            0.11
+          ],
+          "before_only": 1,
+          "after_only": 34
+        },
+        "repeated_timeout": {
+          "delta": -0.0025,
+          "ci95": [
+            -0.0075,
+            0.0
+          ],
+          "before_only": 1,
+          "after_only": 0
+        },
+        "vs_ablated_repeated_timeout": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "before_only": 0,
+          "after_only": 0
+        }
+      }
+    }
+  }
+}

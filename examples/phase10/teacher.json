@@ -1,0 +1,50 @@
+{
+  "policy": "examples\\phase9\\policy.pt",
+  "workers": 7,
+  "count": 2400,
+  "cohort": null,
+  "seed": 10200000,
+  "width": 8,
+  "proposals": 8,
+  "gamma": 0.97,
+  "modes": {
+    "d3": {
+      "episodes": 2400,
+      "success_rate": 0.9679166666666666,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 29.83791666666667,
+      "mean_final_distance_m": 0.02896626200638734,
+      "mean_steps": 6.631666666666667,
+      "mean_return": 10.073831526770197,
+      "successes": 2323,
+      "timeouts": 77,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 1.874804166666659,
+      "successful_mean_time_s": 1.6819629789065824,
+      "mean_rotation_deg": 165.5067747944853,
+      "successful_mean_rotation_deg": 148.54551883693182,
+      "successful_mean_steps": 5.790787774429617,
+      "mean_distance": 0.02896626200638734,
+      "successful_mean_distance": 0.024583544026519424,
+      "mean_micro_steps": 0.018333333333333333,
+      "successful_mean_micro_steps": 0.008609556607834697,
+      "mean_reversals": 0.1775,
+      "successful_mean_reversals": 0.08351269909599655,
+      "decision_ms": {
+        "mean": 17.220510454888412,
+        "median": 0.2554499999973814,
+        "p95": 59.43597500001374
+      },
+      "search_ms": {
+        "mean": 45.74846190315497,
+        "median": 49.89890000001651,
+        "p95": 65.27619999995976
+      },
+      "ms_per_episode": 114.20068516666831
+    }
+  },
+  "paired": {}
+}

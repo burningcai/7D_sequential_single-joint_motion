@@ -1,0 +1,33 @@
+{
+  "test_seed": 2000000,
+  "random_guarded": {
+    "episodes": 300,
+    "success_rate": 0.0,
+    "collision_rate": 0.0,
+    "blocked_rate": 0.0,
+    "mean_rejected": 1.44,
+    "mean_final_distance_m": 0.7557581260470339,
+    "mean_steps": 32.0,
+    "mean_return": -2.392569910298988
+  },
+  "learned_raw": {
+    "episodes": 300,
+    "success_rate": 0.77,
+    "collision_rate": 0.09666666666666666,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.0,
+    "mean_final_distance_m": 0.06595051968265095,
+    "mean_steps": 10.7,
+    "mean_return": 8.050839486678173
+  },
+  "learned_guarded": {
+    "episodes": 300,
+    "success_rate": 0.86,
+    "collision_rate": 0.0,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.19,
+    "mean_final_distance_m": 0.03448260004043412,
+    "mean_steps": 11.44,
+    "mean_return": 9.082585349767008
+  }
+}

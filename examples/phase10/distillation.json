@@ -1,0 +1,81 @@
+{
+  "train_scenes": 2088,
+  "validation_scenes": 235,
+  "train_steps": 12106,
+  "validation_steps": 1346,
+  "init": "examples\\phase9\\policy.pt",
+  "data": "runs\\ppo\\phase10\\teacher\\episodes.jsonl",
+  "lr": 0.00015,
+  "seed": 100234,
+  "epochs": 10,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 4.745692253112793,
+      "joint_accuracy": 0.5029717683792114,
+      "teacher_joint_mae_deg": 14.622013092041016
+    },
+    {
+      "epoch": 1,
+      "loss": 3.4173383712768555,
+      "joint_accuracy": 0.5,
+      "teacher_joint_mae_deg": 13.892843246459961
+    },
+    {
+      "epoch": 2,
+      "loss": 3.0272037982940674,
+      "joint_accuracy": 0.5148588418960571,
+      "teacher_joint_mae_deg": 13.150630950927734
+    },
+    {
+      "epoch": 3,
+      "loss": 2.8433821201324463,
+      "joint_accuracy": 0.5237741470336914,
+      "teacher_joint_mae_deg": 12.799544334411621
+    },
+    {
+      "epoch": 4,
+      "loss": 2.7005083560943604,
+      "joint_accuracy": 0.5334323644638062,
+      "teacher_joint_mae_deg": 12.539329528808594
+    },
+    {
+      "epoch": 5,
+      "loss": 2.610933542251587,
+      "joint_accuracy": 0.5252600312232971,
+      "teacher_joint_mae_deg": 12.325129508972168
+    },
+    {
+      "epoch": 6,
+      "loss": 2.537156105041504,
+      "joint_accuracy": 0.5378900170326233,
+      "teacher_joint_mae_deg": 12.191106796264648
+    },
+    {
+      "epoch": 7,
+      "loss": 2.4873054027557373,
+      "joint_accuracy": 0.5423476696014404,
+      "teacher_joint_mae_deg": 12.08016300201416
+    },
+    {
+      "epoch": 8,
+      "loss": 2.4355812072753906,
+      "joint_accuracy": 0.54160475730896,
+      "teacher_joint_mae_deg": 11.977607727050781
+    },
+    {
+      "epoch": 9,
+      "loss": 2.4081549644470215,
+      "joint_accuracy": 0.5468053221702576,
+      "teacher_joint_mae_deg": 11.88441276550293
+    },
+    {
+      "epoch": 10,
+      "loss": 2.3758788108825684,
+      "joint_accuracy": 0.5490341782569885,
+      "teacher_joint_mae_deg": 11.759963035583496
+    }
+  ],
+  "best_epoch": 10
+}

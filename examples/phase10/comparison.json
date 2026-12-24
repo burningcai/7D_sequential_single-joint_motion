@@ -1,0 +1,591 @@
+{
+  "seed": 10100000,
+  "count": 400,
+  "modes": {
+    "phase9_raw": {
+      "episodes": 400,
+      "success_rate": 0.8575,
+      "collision_rate": 0.04,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.0,
+      "mean_final_distance_m": 0.06889999779431634,
+      "mean_steps": 12.98,
+      "mean_return": 8.728125761365318,
+      "successes": 343,
+      "timeouts": 41,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 16,
+      "mean_time_s": 2.0584749999999947,
+      "successful_mean_time_s": 1.945918367346936,
+      "mean_rotation_deg": 179.3937048021042,
+      "successful_mean_rotation_deg": 170.30161333397814,
+      "successful_mean_steps": 10.746355685131196,
+      "mean_distance": 0.06889999779431634,
+      "successful_mean_distance": 0.028792879817807013,
+      "mean_micro_steps": 0.795,
+      "successful_mean_micro_steps": 0.30612244897959184,
+      "mean_reversals": 0.225,
+      "successful_mean_reversals": 0.13702623906705538,
+      "decision_ms": {
+        "mean": 0.9926606124812569,
+        "median": 0.9415500000500288,
+        "p95": 1.2998849999803495
+      },
+      "ms_per_episode": 12.884734750006714
+    },
+    "phase9_guard": {
+      "episodes": 400,
+      "success_rate": 0.8725,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.4225,
+      "mean_final_distance_m": 0.0664550703061127,
+      "mean_steps": 13.5425,
+      "mean_return": 8.950075036247355,
+      "successes": 349,
+      "timeouts": 51,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.120324999999994,
+      "successful_mean_time_s": 1.956160458452719,
+      "mean_rotation_deg": 184.69070131934063,
+      "successful_mean_rotation_deg": 171.18723357086904,
+      "successful_mean_steps": 10.845272206303726,
+      "mean_distance": 0.0664550703061127,
+      "successful_mean_distance": 0.028767212014773315,
+      "mean_micro_steps": 0.84,
+      "successful_mean_micro_steps": 0.30659025787965616,
+      "mean_reversals": 0.2375,
+      "successful_mean_reversals": 0.13753581661891118,
+      "decision_ms": {
+        "mean": 1.0905126638371887,
+        "median": 1.037699999983488,
+        "p95": 1.4163400000143154
+      },
+      "ms_per_episode": 14.768267750015127
+    },
+    "phase9_recovery": {
+      "episodes": 400,
+      "success_rate": 0.9375,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 6.0775,
+      "mean_final_distance_m": 0.038771360992858536,
+      "mean_steps": 12.24,
+      "mean_return": 9.539012129379897,
+      "successes": 375,
+      "timeouts": 25,
+      "assisted": 181,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.213224999999992,
+      "successful_mean_time_s": 2.035706666666662,
+      "mean_rotation_deg": 193.6775542246357,
+      "successful_mean_rotation_deg": 178.2973742913171,
+      "successful_mean_steps": 10.922666666666666,
+      "mean_distance": 0.038771360992858536,
+      "successful_mean_distance": 0.027582280799940143,
+      "mean_micro_steps": 0.4475,
+      "successful_mean_micro_steps": 0.33066666666666666,
+      "mean_reversals": 0.4525,
+      "successful_mean_reversals": 0.17866666666666667,
+      "decision_ms": {
+        "mean": 1.1271074142156978,
+        "median": 1.0586999999873115,
+        "p95": 1.6627249999885407
+      },
+      "ms_per_episode": 13.795794750000141
+    },
+    "phase9_d1": {
+      "episodes": 400,
+      "success_rate": 0.835,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 9.36,
+      "mean_final_distance_m": 0.06318248197029928,
+      "mean_steps": 12.36,
+      "mean_return": 8.88010091960549,
+      "successes": 334,
+      "timeouts": 66,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.6987999999999794,
+      "successful_mean_time_s": 1.978502994011969,
+      "mean_rotation_deg": 236.97577445963205,
+      "successful_mean_rotation_deg": 174.06630455496415,
+      "successful_mean_steps": 8.479041916167665,
+      "mean_distance": 0.06318248197029928,
+      "successful_mean_distance": 0.02708364514755299,
+      "mean_micro_steps": 0.265,
+      "successful_mean_micro_steps": 0.09880239520958084,
+      "mean_reversals": 0.405,
+      "successful_mean_reversals": 0.09281437125748503,
+      "decision_ms": {
+        "mean": 5.682440898058559,
+        "median": 5.524700000023586,
+        "p95": 7.3184049999611025
+      },
+      "search_ms": {
+        "mean": 5.516199251618011,
+        "median": 5.36690000001272,
+        "p95": 7.103934999980765
+      },
+      "ms_per_episode": 70.23496950000379
+    },
+    "phase9_d3": {
+      "episodes": 400,
+      "success_rate": 0.9625,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 31.575,
+      "mean_final_distance_m": 0.03155354974333818,
+      "mean_steps": 6.6125,
+      "mean_return": 9.936290241875101,
+      "successes": 385,
+      "timeouts": 15,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 1.8668999999999918,
+      "successful_mean_time_s": 1.6301558441558404,
+      "mean_rotation_deg": 164.85424438916948,
+      "successful_mean_rotation_deg": 144.03511718999422,
+      "successful_mean_steps": 5.623376623376624,
+      "mean_distance": 0.03155354974333818,
+      "successful_mean_distance": 0.024352911334370356,
+      "mean_micro_steps": 0.015,
+      "successful_mean_micro_steps": 0.01038961038961039,
+      "mean_reversals": 0.215,
+      "successful_mean_reversals": 0.07272727272727272,
+      "decision_ms": {
+        "mean": 15.942729943289974,
+        "median": 0.2398000000312095,
+        "p95": 54.72359999998842
+      },
+      "search_ms": {
+        "mean": 42.69524646878218,
+        "median": 46.00469999991219,
+        "p95": 62.429820000033935
+      },
+      "ms_per_episode": 105.42130175000494
+    },
+    "phase9_adaptive": {
+      "episodes": 400,
+      "success_rate": 0.9875,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 8.9675,
+      "mean_final_distance_m": 0.029548304044028206,
+      "mean_steps": 10.105,
+      "mean_return": 9.9166426988682,
+      "successes": 395,
+      "timeouts": 5,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.097699999999994,
+      "successful_mean_time_s": 2.0458734177215137,
+      "mean_rotation_deg": 184.1816494131417,
+      "successful_mean_rotation_deg": 179.63996456203284,
+      "successful_mean_steps": 9.827848101265824,
+      "mean_distance": 0.029548304044028206,
+      "successful_mean_distance": 0.026932605594054207,
+      "mean_micro_steps": 0.165,
+      "successful_mean_micro_steps": 0.15443037974683543,
+      "mean_reversals": 0.135,
+      "successful_mean_reversals": 0.11645569620253164,
+      "planned_episodes": 209,
+      "decision_ms": {
+        "mean": 3.5757689015332006,
+        "median": 0.9786499999790976,
+        "p95": 35.226519999923724
+      },
+      "search_ms": {
+        "mean": 29.869538337794832,
+        "median": 37.006199999950695,
+        "p95": 49.24139999993713
+      },
+      "ms_per_episode": 36.133144749992994
+    },
+    "bc_raw": {
+      "episodes": 400,
+      "success_rate": 0.7825,
+      "collision_rate": 0.115,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.0,
+      "mean_final_distance_m": 0.08703953218088593,
+      "mean_steps": 13.005,
+      "mean_return": 7.945730417499623,
+      "successes": 313,
+      "timeouts": 41,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 46,
+      "mean_time_s": 2.013599999999993,
+      "successful_mean_time_s": 1.963961661341848,
+      "mean_rotation_deg": 175.2873678921802,
+      "successful_mean_rotation_deg": 171.71635329679322,
+      "successful_mean_steps": 11.054313099041533,
+      "mean_distance": 0.08703953218088593,
+      "successful_mean_distance": 0.02909139795925068,
+      "mean_micro_steps": 0.825,
+      "successful_mean_micro_steps": 0.3610223642172524,
+      "mean_reversals": 0.43,
+      "successful_mean_reversals": 0.36421725239616615,
+      "decision_ms": {
+        "mean": 1.004295828526659,
+        "median": 0.9479999999939537,
+        "p95": 1.3561949999257195
+      },
+      "ms_per_episode": 13.060867249989201
+    },
+    "bc_guard": {
+      "episodes": 400,
+      "success_rate": 0.8325,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.3725,
+      "mean_final_distance_m": 0.07627127276667255,
+      "mean_steps": 14.85,
+      "mean_return": 8.639613011641757,
+      "successes": 333,
+      "timeouts": 67,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.1738499999999914,
+      "successful_mean_time_s": 1.9897897897897845,
+      "mean_rotation_deg": 188.8678219820463,
+      "successful_mean_rotation_deg": 173.878906481003,
+      "successful_mean_steps": 11.3993993993994,
+      "mean_distance": 0.07627127276667255,
+      "successful_mean_distance": 0.029255474967116002,
+      "mean_micro_steps": 1.0725,
+      "successful_mean_micro_steps": 0.4144144144144144,
+      "mean_reversals": 0.5425,
+      "successful_mean_reversals": 0.37537537537537535,
+      "decision_ms": {
+        "mean": 1.1089538720553607,
+        "median": 1.0462999998708256,
+        "p95": 1.4727650000281758
+      },
+      "ms_per_episode": 16.467965000022105
+    },
+    "control_raw": {
+      "episodes": 400,
+      "success_rate": 0.8675,
+      "collision_rate": 0.0325,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.0,
+      "mean_final_distance_m": 0.06470371551280106,
+      "mean_steps": 12.8125,
+      "mean_return": 8.846788584180471,
+      "successes": 347,
+      "timeouts": 40,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 13,
+      "mean_time_s": 2.0043749999999956,
+      "successful_mean_time_s": 1.9019884726224758,
+      "mean_rotation_deg": 174.54518628656183,
+      "successful_mean_rotation_deg": 166.34900067729492,
+      "successful_mean_steps": 10.6657060518732,
+      "mean_distance": 0.06470371551280106,
+      "successful_mean_distance": 0.02812421854760474,
+      "mean_micro_steps": 0.8925,
+      "successful_mean_micro_steps": 0.3256484149855908,
+      "mean_reversals": 0.205,
+      "successful_mean_reversals": 0.12103746397694524,
+      "decision_ms": {
+        "mean": 0.9851959804889747,
+        "median": 0.9598999999980151,
+        "p95": 1.159280000092622
+      },
+      "ms_per_episode": 12.622823500014988
+    },
+    "control_guard": {
+      "episodes": 400,
+      "success_rate": 0.8775,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.225,
+      "mean_final_distance_m": 0.06165336081729386,
+      "mean_steps": 13.2875,
+      "mean_return": 9.028292131135544,
+      "successes": 351,
+      "timeouts": 49,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 2.0531499999999947,
+      "successful_mean_time_s": 1.9003418803418777,
+      "mean_rotation_deg": 178.7102727707321,
+      "successful_mean_rotation_deg": 166.1951617776088,
+      "successful_mean_steps": 10.675213675213675,
+      "mean_distance": 0.06165336081729386,
+      "successful_mean_distance": 0.028103449448937914,
+      "mean_micro_steps": 0.9525,
+      "successful_mean_micro_steps": 0.33048433048433046,
+      "mean_reversals": 0.2375,
+      "successful_mean_reversals": 0.1282051282051282,
+      "decision_ms": {
+        "mean": 1.0937549200370276,
+        "median": 1.0615999999572523,
+        "p95": 1.3115799999468438
+      },
+      "ms_per_episode": 14.533268499992005
+    },
+    "student_raw": {
+      "episodes": 400,
+      "success_rate": 0.84,
+      "collision_rate": 0.015,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.0,
+      "mean_final_distance_m": 0.07099345966306965,
+      "mean_steps": 13.395,
+      "mean_return": 8.720591142677785,
+      "successes": 336,
+      "timeouts": 58,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 6,
+      "mean_time_s": 1.8603749999999968,
+      "successful_mean_time_s": 1.7580357142857128,
+      "mean_rotation_deg": 161.32178380640974,
+      "successful_mean_rotation_deg": 153.56653564406182,
+      "successful_mean_steps": 10.229166666666666,
+      "mean_distance": 0.07099345966306965,
+      "successful_mean_distance": 0.029663947861193286,
+      "mean_micro_steps": 1.2175,
+      "successful_mean_micro_steps": 0.43452380952380953,
+      "mean_reversals": 0.4375,
+      "successful_mean_reversals": 0.20238095238095238,
+      "decision_ms": {
+        "mean": 0.975831205675002,
+        "median": 0.9593499999027699,
+        "p95": 1.1385900000277613
+      },
+      "ms_per_episode": 13.071259000016653
+    },
+    "student_guard": {
+      "episodes": 400,
+      "success_rate": 0.85,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 0.0625,
+      "mean_final_distance_m": 0.06800557988970449,
+      "mean_steps": 13.63,
+      "mean_return": 8.841069940411437,
+      "successes": 340,
+      "timeouts": 60,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 1.8785749999999968,
+      "successful_mean_time_s": 1.7687058823529391,
+      "mean_rotation_deg": 162.84508328387207,
+      "successful_mean_rotation_deg": 154.45422065981236,
+      "successful_mean_steps": 10.388235294117647,
+      "mean_distance": 0.06800557988970449,
+      "successful_mean_distance": 0.02963724811944409,
+      "mean_micro_steps": 1.2625,
+      "successful_mean_micro_steps": 0.46176470588235297,
+      "mean_reversals": 0.4525,
+      "successful_mean_reversals": 0.21764705882352942,
+      "decision_ms": {
+        "mean": 1.072938848128103,
+        "median": 1.052350000009028,
+        "p95": 1.2605000001713051
+      },
+      "ms_per_episode": 14.624156499986043
+    },
+    "student_adaptive": {
+      "episodes": 400,
+      "success_rate": 0.99,
+      "collision_rate": 0.0,
+      "blocked_rate": 0.0,
+      "mean_rejected": 9.1975,
+      "mean_final_distance_m": 0.028476875165412495,
+      "mean_steps": 9.73,
+      "mean_return": 9.952356987654358,
+      "successes": 396,
+      "timeouts": 4,
+      "assisted": 0,
+      "blocked": 0,
+      "collisions": 0,
+      "mean_time_s": 1.8144249999999973,
+      "successful_mean_time_s": 1.7901262626262606,
+      "mean_rotation_deg": 158.94947833433153,
+      "successful_mean_rotation_deg": 156.86097432063374,
+      "successful_mean_steps": 9.505050505050505,
+      "mean_distance": 0.028476875165412495,
+      "successful_mean_distance": 0.027359883645182232,
+      "mean_micro_steps": 0.265,
+      "successful_mean_micro_steps": 0.25252525252525254,
+      "mean_reversals": 0.155,
+      "successful_mean_reversals": 0.14898989898989898,
+      "planned_episodes": 196,
+      "decision_ms": {
+        "mean": 3.5127027492255185,
+        "median": 0.9785999999394335,
+        "p95": 33.98241499997989
+      },
+      "search_ms": {
+        "mean": 28.713952732235533,
+        "median": 35.730849999936254,
+        "p95": 48.296100000072784
+      },
+      "ms_per_episode": 34.1785977499643
+    }
+  },
+  "paired": {
+    "phase9_d1_to_phase9_d3": {
+      "success": {
+        "delta": 0.1275,
+        "ci95": [
+          0.0925,
+          0.165
+        ],
+        "before_only": 4,
+        "after_only": 55
+      },
+      "collision": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "before_only": 0,
+        "after_only": 0
+      },
+      "timeout": {
+        "delta": -0.1275,
+        "ci95": [
+          -0.1625,
+          -0.0925
+        ],
+        "before_only": 55,
+        "after_only": 4
+      }
+    },
+    "phase9_d3_to_student_adaptive": {
+      "success": {
+        "delta": 0.0275,
+        "ci95": [
+          0.01,
+          0.0475
+        ],
+        "before_only": 2,
+        "after_only": 13
+      },
+      "collision": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "before_only": 0,
+        "after_only": 0
+      },
+      "timeout": {
+        "delta": -0.0275,
+        "ci95": [
+          -0.0475,
+          -0.01
+        ],
+        "before_only": 13,
+        "after_only": 2
+      }
+    },
+    "phase9_adaptive_to_student_adaptive": {
+      "success": {
+        "delta": 0.0025,
+        "ci95": [
+          -0.01,
+          0.015
+        ],
+        "before_only": 3,
+        "after_only": 4
+      },
+      "collision": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "before_only": 0,
+        "after_only": 0
+      },
+      "timeout": {
+        "delta": -0.0025,
+        "ci95": [
+          -0.015,
+          0.01
+        ],
+        "before_only": 4,
+        "after_only": 3
+      }
+    },
+    "control_raw_to_student_raw": {
+      "success": {
+        "delta": -0.0275,
+        "ci95": [
+          -0.065,
+          0.00756249999999909
+        ],
+        "before_only": 33,
+        "after_only": 22
+      },
+      "collision": {
+        "delta": -0.0175,
+        "ci95": [
+          -0.0375,
+          0.0025
+        ],
+        "before_only": 11,
+        "after_only": 4
+      },
+      "timeout": {
+        "delta": 0.045,
+        "ci95": [
+          0.01,
+          0.08
+        ],
+        "before_only": 18,
+        "after_only": 36
+      }
+    },
+    "phase9_raw_to_student_raw": {
+      "success": {
+        "delta": -0.0175,
+        "ci95": [
+          -0.0525,
+          0.0175
+        ],
+        "before_only": 29,
+        "after_only": 22
+      },
+      "collision": {
+        "delta": -0.025,
+        "ci95": [
+          -0.0425,
+          -0.0075
+        ],
+        "before_only": 12,
+        "after_only": 2
+      },
+      "timeout": {
+        "delta": 0.0425,
+        "ci95": [
+          0.0075,
+          0.0775
+        ],
+        "before_only": 19,
+        "after_only": 36
+      }
+    }
+  }
+}

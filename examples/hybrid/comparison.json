@@ -1,0 +1,178 @@
+{
+  "seed": 2000000,
+  "count": 300,
+  "ppo_temperature": 0.35,
+  "linear_temperature": 0.35,
+  "ppo": "examples\\ppo\\policy.pt",
+  "linear": "examples\\policy.json",
+  "hybrid": "runs\\ppo\\hybrid_cuda\\policy.pt",
+  "hybrid_temperature": 0.35,
+  "linear_raw": {
+    "episodes": 300,
+    "success_rate": 0.77,
+    "collision_rate": 0.09666666666666666,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.0,
+    "mean_final_distance_m": 0.06595051968265095,
+    "mean_steps": 10.7,
+    "mean_return": 8.050839486678173,
+    "successes": 231,
+    "timeouts": 40,
+    "blocked": 0,
+    "collisions": 29,
+    "successful_mean_time_s": 1.5485714285714258,
+    "successful_mean_rotation_deg": 134.88311688311688,
+    "successful_mean_steps": 7.978354978354979,
+    "successful_mean_distance": 0.031223528064650154
+  },
+  "linear_guarded": {
+    "episodes": 300,
+    "success_rate": 0.86,
+    "collision_rate": 0.0,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.19,
+    "mean_final_distance_m": 0.03448260004043412,
+    "mean_steps": 11.44,
+    "mean_return": 9.082585349767008,
+    "successes": 258,
+    "timeouts": 42,
+    "blocked": 0,
+    "collisions": 0,
+    "successful_mean_time_s": 1.5884883720930203,
+    "successful_mean_rotation_deg": 138.4031007751938,
+    "successful_mean_steps": 8.093023255813954,
+    "successful_mean_distance": 0.03132752836024252
+  },
+  "ppo_raw": {
+    "episodes": 300,
+    "success_rate": 0.96,
+    "collision_rate": 0.03333333333333333,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.0,
+    "mean_final_distance_m": 0.04447798465556477,
+    "mean_steps": 8.943333333333333,
+    "mean_return": 9.349164836949036,
+    "successes": 288,
+    "timeouts": 2,
+    "blocked": 0,
+    "collisions": 10,
+    "successful_mean_time_s": 1.5514583333333327,
+    "successful_mean_rotation_deg": 134.51388888888889,
+    "successful_mean_steps": 8.98263888888889,
+    "successful_mean_distance": 0.028756129915552535
+  },
+  "paired_raw": {
+    "both_succeeded": 226,
+    "linear": {
+      "time_s": 1.556548672566369,
+      "rotation_deg": 135.56637168141592,
+      "steps": 8.044247787610619,
+      "distance": 0.031289027650884635
+    },
+    "ppo": {
+      "time_s": 1.5547345132743355,
+      "rotation_deg": 134.86725663716814,
+      "steps": 8.893805309734514,
+      "distance": 0.028482843388363262
+    }
+  },
+  "ppo_guarded": {
+    "episodes": 300,
+    "success_rate": 0.9933333333333333,
+    "collision_rate": 0.0,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.12333333333333334,
+    "mean_final_distance_m": 0.02950906253245509,
+    "mean_steps": 9.32,
+    "mean_return": 9.750454058180132,
+    "successes": 298,
+    "timeouts": 2,
+    "blocked": 0,
+    "collisions": 0,
+    "successful_mean_time_s": 1.5689932885906033,
+    "successful_mean_rotation_deg": 135.99328859060404,
+    "successful_mean_steps": 9.167785234899329,
+    "successful_mean_distance": 0.028708002050513118
+  },
+  "paired_guarded": {
+    "both_succeeded": 256,
+    "linear": {
+      "time_s": 1.593710937499997,
+      "rotation_deg": 138.8515625,
+      "steps": 8.1328125,
+      "distance": 0.031399034217959115
+    },
+    "ppo": {
+      "time_s": 1.5414062499999994,
+      "rotation_deg": 133.6328125,
+      "steps": 8.96875,
+      "distance": 0.02847238791773228
+    }
+  },
+  "hybrid_raw": {
+    "episodes": 300,
+    "success_rate": 0.93,
+    "collision_rate": 0.06333333333333334,
+    "blocked_rate": 0.0,
+    "mean_rejected": 0.0,
+    "mean_final_distance_m": 0.052670328184413424,
+    "mean_steps": 7.1866666666666665,
+    "mean_return": 9.097508068327215,
+    "successes": 279,
+    "timeouts": 2,
+    "blocked": 0,
+    "collisions": 19,
+    "successful_mean_time_s": 1.3730107526881725,
+    "successful_mean_rotation_deg": 120.14610352996056,
+    "successful_mean_steps": 7.318996415770609,
+    "successful_mean_distance": 0.027900861992972516
+  },
+  "paired_hybrid_raw": {
+    "both_succeeded": 274,
+    "ppo": {
+      "time_s": 1.5518613138686124,
+      "rotation_deg": 134.5985401459854,
+      "steps": 8.883211678832117,
+      "distance": 0.028841492352070237
+    },
+    "hybrid": {
+      "time_s": 1.3681386861313876,
+      "rotation_deg": 119.720685459014,
+      "steps": 7.291970802919708,
+      "distance": 0.027961162223952892
+    }
+  },
+  "hybrid_guarded": {
+    "episodes": 300,
+    "success_rate": 0.9733333333333334,
+    "collision_rate": 0.0,
+    "blocked_rate": 0.0033333333333333335,
+    "mean_rejected": 1.5633333333333332,
+    "mean_final_distance_m": 0.034373117686765355,
+    "mean_steps": 8.093333333333334,
+    "mean_return": 9.670880173303695,
+    "successes": 292,
+    "timeouts": 7,
+    "blocked": 1,
+    "collisions": 0,
+    "successful_mean_time_s": 1.3868150684931513,
+    "successful_mean_rotation_deg": 121.29555508385936,
+    "successful_mean_steps": 7.534246575342466,
+    "successful_mean_distance": 0.028141429925119803
+  },
+  "paired_hybrid_guarded": {
+    "both_succeeded": 290,
+    "ppo": {
+      "time_s": 1.5722413793103438,
+      "rotation_deg": 136.3310344827586,
+      "steps": 9.072413793103449,
+      "distance": 0.028701019825009815
+    },
+    "hybrid": {
+      "time_s": 1.3876896551724145,
+      "rotation_deg": 121.37343516974742,
+      "steps": 7.5344827586206895,
+      "distance": 0.028176734444247065
+    }
+  }
+}

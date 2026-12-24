@@ -1,0 +1,33 @@
+{
+  "hybrid": true,
+  "efficiency": true,
+  "init": "examples\\hybrid\\policy.pt",
+  "device": "cuda",
+  "envs": 8,
+  "rollout": 256,
+  "updates": 300,
+  "minibatch": 512,
+  "epochs": 5,
+  "lr": 0.00013,
+  "gamma": 0.97,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.008,
+  "seed": 31415,
+  "output": "runs\\ppo\\phase51",
+  "save_every": 25,
+  "temperature": 0.35,
+  "hardware": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "motion_costs": {
+    "command": 0.07,
+    "per_second": 0.15,
+    "per_degree": 0.0016666666666666666,
+    "micro": 0.12,
+    "reversal": 0.12,
+    "collision": 3.0,
+    "margin_m": 0.025,
+    "proximity": 0.18
+  },
+  "parameters": 75798
+}
