@@ -2,7 +2,7 @@
 
 给定末端目标位置和静态障碍物，七轴机械臂必须在 **32 条指令内** 到达目标。Phase 2～10 的位置容差为 **40 mm**，Phase 11 收紧至 **1 mm**。每条指令只指定一个关节和它的绝对目标角。控制器严格按下发顺序执行，其他关节保持原位，允许连续选择同一关节。
 
-[Phase 11](#phase-11) 在两批共 800 个四障碍物场景中，多解 IK 搜索配合 Phase 10 绕行与精调通过 **799/800**，成功回合平均误差 **0.281 mm**。新训练的 IK 引导 PPO 加预检单独通过 **640/800**。
+[Phase 12](docs/phase12.md) 用独立采样器重放 [Phase 11](#phase-11) 的 800 条组合方案记录。原采样间隔 0.9° 下通过 **799/800**，加密到 0.009° 后发现 5 条途中接触，复核通过 **794/800（99.25%）**。这批场景从本阶段起用于开发。历史章节保留当时的评估口径。
 
 在 [Phase 10 独立测试](#phase-10-results) 的 400 个四障碍物场景中，同一个学生策略单独运行时成功 329 次（82.25%），仅加预检时成功 334 次（83.5%），加上按需搜索后成功 **394 次（98.5%）**，超时 6 次，未检测到碰撞。这些数据来自 MuJoCo 理想位置控制和离散采样，无法保证连续路径或实机安全。
 
@@ -40,6 +40,34 @@ uv run --locked python -m arm7.demo --policy examples/phase10/student.pt --adapt
 | [Phase 9](#phase-9) | 估算关节旋转途中何时会碰到障碍物 | 149 维，增加 14 个方向的估计接触角 |
 | [Phase 10](#phase-10) | 用多步搜索规划绕行，并验证策略蒸馏 | 沿用 149 维，搜索在网络外执行 |
 | [Phase 11](#phase-11) | 用多解 IK 精确定位，比较顺序搜索和引导学习 | 170 维，增加目标角、角度差和到位标记 |
+| [Phase 12](#phase-12) | 复核碰撞并在相同预算下比较 14 种方法 | 固定场景、指令序列、规划耗时和构型检查次数 |
+| [Phase 12.5](docs/phase12.md#pose) | 在 200 个配对场景中加入末端姿态要求 | 位置 1 mm、旋转误差 1° |
+| [Phase 13](#phase-13) | 保守检查单关节旋转，计算当前可达角度区间 | 胶囊体扫掠投影、受阻判据和未判定区间 |
+| [Phase 14](#phase-14) | 在任意指令之间插入一次临时让位 | 双向子集搜索，按指令数和累计转角择优 |
+| [Phase 15](#phase-15) | 计算固定终点的最少指令数下界与累计转角误差界 | 连续角度区间传播、接触排除、独立二分复核 |
+| [Phase 16](#phase-16) | 判断学习引导能否加快搜索 | 理想提示对照、专家标签、多头 MLP、限时消融 |
+| [Phase 17](#phase-17) | 验证六轴和七轴机械臂上的临时让位 | 四机型对照、原始碰撞几何复检与重新规划 |
+| [Phase 17.5](#phase-175) | 在原始碰撞几何上运行连续让位规划 | 多几何体扫掠检查、原始模型采样与独立重放 |
+| [Phase 18](#phase-18) | 分离时机、角度和预搜索的作用 | 同引擎消融、预算对照、配对统计与论文实验草稿 |
+| [Phase 18.5](#phase-185) | 比较相同时间上限下优化后的 RRT 与连续让位 | 576 个独立场景、三轮计时、路径代价分布 |
+| [Phase 18.6](#phase-186) | 允许两条额外指令，比较成功率与路径代价 | 264 个开发场景、固定终点复核、剪枝消融 |
+| [Phase 18.7](#phase-187) | 连续优化两个中间角，量化重排收益 | 11 个开发案例、转角上下界、局部微调消融 |
+| [Phase 18.8](#phase-188) | 联合选择让位关节、顺序和角度 | 206 种分配、指令数优先、离线转角界 |
+| [Phase 18.9](#phase-189) | 在线规划与限时搜索 | 200 ms 首解、交替搜索、路径代价随时间变化 |
+| [Phase 18.10](#phase-1810) | 分配 IK 与关节顺序搜索的时间 | 多初值、切换终点、首解优先、200 ms 配对实验 |
+| [Phase 18.11](#phase-1811) | 用稀疏 IK 减少指令数 | 关节子集、临时让位、跨终点的指令数下界 |
+| [Phase 18.12](#phase-1812) | 验证三条指令能否到达目标 | 连续角度区间、全顺序排除、转角代价对比 |
+| [Phase 18.13](#phase-1813) | 少发指令能否节省时间 | 启停曲线、执行时间下界、Pareto 路径选择 |
+| [Phase 18.14](#phase-1814) | 找到路径后还要搜多久 | 在线规划、停止规则、规划与执行总耗时 |
+| [Phase 18.15](#phase-1815) | 少用关节和少发指令有什么区别 | 文献调查、最少指令下界、41 个开发案例 |
+| [Phase 18.16](#phase-1816) | 同样的指令数下能少转多少 | Mann 2019 改编、优化单轴 RRT、168 个受阻开发场景 |
+| [Phase 18.17](#phase-1817) | 局部精调能缩小多少转角差距 | 等预算精调对照、同指令数分组、双次让位诊断 |
+| [Phase 18.18](#phase-1818) | 双次让位的转角差距从哪里来 | 最少指令数复核、角度与顺序对照、时间预算 |
+| [Phase 18.19](#phase-1819) | 200 ms 内如何优化双次让位 | 固定关节对、多关节对、动态分配和 168 场景对照 |
+| [Phase 18.20](#phase-1820) | 固定关节对优化能否泛化 | 288 个新受阻场景、三轮配对验证与收益分布 |
+| [Phase 18.21](#phase-1821) | 冻结论文方法与评测协议 | 主要指标、两组对照、版本清单和开发集自检 |
+| [Phase 18.22](#phase-1822) | 正式独立评测与消融 | 576 个场景、6,912 次在线调用、384 次离线判定与交叉复核 |
+| [Phase 18.23](#phase-1823) | 最少指令数证明与创新性复核 | 四条引理、一个条件定理、9,847 个几何排除与 377 条路径复验 |
 
 [训练与监控](#training) · [独立测试结果](#phase-10-results) · [复现 Phase 10](#reproduce-10)
 
@@ -837,6 +865,393 @@ uv run --locked python -m arm7.ik_report $root --output "$root/report"
 [评估脚本](arm7/eval_ik.py) 将场景和各模式的指令写入 `episodes.jsonl`，并输出 `metrics.json`。[汇总脚本](arm7/ik_report.py) 合并两个互不重叠的场景集。本次工作区原始记录在 `runs/ppo/phase11/`。
 
 </details>
+
+<a id="phase-12"></a>
+
+## Phase 12 · 独立复核与规划基线
+
+[实验报告与复现命令](docs/phase12.md) · [场景和结果](examples/phase12) · [复核器](arm7/audit12.py) · [基线评估](arm7/phase12.py)
+
+规划时最大间隔 0.09°，独立复核最大间隔 0.009°，位置容差 1 mm。每个场景分别按 200 ms 和 3 万次构型检查评估。后一个预算下，单关节 RRT-Connect 在标准组通过 61/64，在困难组通过 59/82。困难组按历史 IK 失败筛选，不能与标准组合并估计总体成功率。离散复核仍可能漏检。
+
+在 VS Code 选择 `Evaluate | Phase 12 Collision Audit` 按 F5，或运行以下命令，查看第 6 条指令中 J1 旋转时连杆 7 碰到箱体的记录。
+
+```powershell
+uv run --locked python -m arm7.audit12 --seed 11000170
+```
+
+<a id="phase-13"></a>
+
+## Phase 13 · 单关节旋转的可达区间
+
+[实验报告与几何推导](docs/phase13.md) · [区间检测器](arm7/intervals.py) · [运行结果](examples/phase13)
+
+在 VS Code 中选择 `Evaluate | Phase 13 Joint Intervals` 按 F5，或用下列命令重现 Phase 12 的漏检案例。输出角度均为绝对角度（度）。`reachable` 给出包含当前角度的连续可通行区间。落在其他可通行区间的目标角，仍可能无法用单条指令到达。
+
+```powershell
+uv run --locked python -m arm7.phase13 --seed 11000170 --command 6
+```
+
+![第六条指令跨过一个狭窄的受阻区间，原有采样点都避开了它](docs/phase13-contact.svg)
+
+Phase 13 在独立评估入口中为 IK 排序、首步让位和单关节 RRT-Connect 接入了区间检测。历史控制器和训练环境仍沿用原采样方式。
+
+<a id="phase-14"></a>
+
+## Phase 14 · 中途让位与短路径搜索
+
+[原理、消融与复现](docs/phase14.md) · [规划器](arm7/yield14.py) · [评估与回放](arm7/phase14.py) · [开发集结果](examples/phase14)
+
+在 VS Code 选 `MuJoCo | Phase 14 Mid-sequence Detour` 按 F5，或运行下列命令观察 J4 先让位、等 J1 通过后再到位。F5 演示给调试器预留了 1 秒，命令行和实验默认每例 200 ms。去掉 `--view` 可仅输出绝对角序列。
+
+```powershell
+uv run --locked python -m arm7.phase14 --seed 11000074 --view
+uv run --locked python -m arm7.phase14 --seed 11000278
+```
+
+固定首个有效 IK 终点，优先直接排序，再搜索一个关节运动两次的方案。新增 256 个四障碍物开发场景中，完整方法通过 253 例，单轴 RRT-Connect 通过 252 例。在共同通过的 252 例上，两者平均分别使用 7.35 和 10.39 条指令。完整方法花费更多规划时间，结果只适用于当前模型和预算。
+
+<a id="phase-15"></a>
+
+## Phase 15 · 连续角度传播与最优性边界
+
+[推导与实验报告](docs/phase15.md) · [规划器](arm7/propagate15.py) · [独立复核](arm7/audit15.py) · [开发集结果](examples/phase15)
+
+在 VS Code 选择 `Evaluate | Phase 15 Travel Bounds` 按 F5。场景 11000074 在给定 IK 终点下至少需要 8 条指令。本次找到的 8 步路径累计转角为 133.808°，下界为 133.728°。差距 0.080° 指累计转角的优化误差上限，与末端定位误差是不同指标。
+
+```powershell
+uv run --locked python -m arm7.phase15 --seed 11000074 --ms 2000 --epsilon 0.1
+uv run --locked python -m arm7.phase15 --seed 11000173 --method cold --ms 2000
+```
+
+![固定终点的可行路径上界与转角下界](docs/phase15-bounds.svg)
+
+困难组 82 例中，75 例在 2 秒预算下找到 8 步路径并通过 0.1° 误差界复核，3 例在选定终点下至少需要 9 步，4 例没有找到有效 IK 终点。此处未搜索所有 IK 解或 9 步以上的路径。详细报告另列 200 ms 对照。
+
+<a id="phase-16"></a>
+
+## Phase 16 · 用专家数据学习让位顺序
+
+[实验报告和复现方法](docs/phase16.md) · [引导逻辑](arm7/guide16.py) · [监督训练](arm7/learn16.py) · [权重与数据](examples/phase16)
+
+在 VS Code 中选择 `Evaluate | Phase 16 MLP Guidance`，或在根目录用以下命令比较几何搜索和 MLP 引导。已有权重可离线推理。F5 给调试器预留 2 秒，常规对照每例 200 ms。
+
+```powershell
+uv run --locked python -m arm7.phase16 --seed 11000074 --methods baseline mlp
+```
+
+直接排序失败时才调用网络。输出中的 `ranked_joints` 是搜索优先级，`move` 是几何检查后保留的让位动作。网络不排除任何角度区间。Phase 15 仍可作为独立的几何规划器运行。
+
+<a id="phase-17"></a>
+
+## Phase 17 · 跨机械臂规划与碰撞几何复检
+
+[实验结果与复现](docs/phase17.md) · [模型来源](arm7/models17) · [规划对照](arm7/phase17.py) · [原始几何复检](arm7/native17.py) · [冻结场景与日志](examples/phase17)
+
+在 VS Code 选择 `MuJoCo | Phase 17 UR5e Detour`，或运行下面的命令。第 4 条指令让 J3 临时转到 139.56°，J1 和 J2 随后转到目标角，第 7 条指令让 J3 回到 88.70°。
+
+```powershell
+uv run --locked python -m arm7.phase17 --seed 21350011 --ms 2000 --view
+```
+
+成功回放显示胶囊模型。对 Panda、iiwa 和 UR5e，单例命令还会检查 Menagerie 原始碰撞几何。若发现接触，输出中的 `native` 标明发生在起点、终点还是途中，并跳过动画。几何规划器可以跨机型复用，学习策略和历史训练接口仍针对原七轴机械臂。
+
+<a id="phase-175"></a>
+
+## Phase 17.5 · 原始碰撞几何上的连续让位
+
+[实验报告和复现](docs/phase175.md) · [区间检查器](arm7/native_arc175.py) · [新开发集和结果](examples/phase175)
+
+Panda、iiwa 和 UR5e 的规划、路径检查与独立复核均使用 Menagerie 原始碰撞几何。VS Code 选择 `MuJoCo | Phase 17.5 Panda Native Detour`，或运行以下命令。去掉 `--view` 只输出路径和指标。
+
+```powershell
+uv run --locked python -m arm7.phase175 --seed 22050014 --ms 2000 --view
+```
+
+新开发集共 264 例。在 200 ms 预算下，连续让位三轮均通过位置组 168/192、受阻组 63/72。首轮受阻组中，两种方法共同通过的 59 例里，RRT-Connect 平均使用 14.27 条指令，连续让位使用 7.76 条。模拟器显示的是原始碰撞形状，未载入外观网格。
+
+<a id="phase-18"></a>
+
+## Phase 18 · 消融实验与论文准备
+
+[完整分析](docs/phase18/findings.md) · [复现方法](docs/phase18/EXPERIMENT_LOG.md) · [英文实验草稿](docs/phase18/paper.md) · [结果图](examples/phase18/blocked.svg) · [原始日志](examples/phase18/logs.zip)
+
+200 ms 预算下，完整方法在受阻组每轮通过 63/72，单轴 RRT-Connect 通过 60/72。两者三轮均通过的 59 例中，平均指令数从 14.27 降至 7.76，累计转角从 377.25° 降至 245.69°。受阻组总体平均规划耗时从 46.6 ms 增至 113.9 ms。位置组 RRT 通过数更高。结果来自开发集。
+
+在 VS Code 选择 `Evaluate | Phase 18 Ablations` 比较同一案例，或用下面的命令查看完整方法的回放。诊断使用 2 秒，主对照为 200 ms。
+
+```powershell
+uv run --locked python -m arm7.phase18 --seed 22250041 --ms 2000
+uv run --locked python -m arm7.phase175 --seed 22250041 --ms 2000 --view
+```
+
+<a id="phase-185"></a>
+
+## Phase 18.5 · 优化基线与独立测试
+
+[主要结果](docs/phase185/findings.md) · [独立测试协议](docs/phase185/protocol.md) · [英文实验章节](docs/phase185/paper.md) · [复现指南](docs/phase185/reproduction.md) · [配对结果图](examples/phase185/results/paired.svg)
+
+相同 200 ms 时间上限下，优化 RRT 在独立受阻组的平均通过率为 93.75%，连续让位为 85.07%。在双方三轮均通过的 160 个受阻场景中，连续让位平均少用 0.99 条指令、少转 33.27°。其中 127 例的指令数持平。开发组与独立组的通过率排序发生变化，主要比较请采用本节结果。
+
+在 VS Code 选择 `Evaluate | Phase 18.5 Optimized RRT`，或查看一个开发案例的首解、优化解和两种传播方法。
+
+```powershell
+uv run --locked python -m arm7.phase185 --seed 22050014
+```
+
+<a id="phase-186"></a>
+
+## Phase 18.6 · 两次临时让位
+
+[方法与实验](docs/phase186.md) · [逐场景日志](examples/phase186/logs.zip) · [配对统计](examples/phase186/summary.json) · [指令数复核](examples/phase186/audit.json)
+
+在 Phase 17.5 的 264 个开发场景中，三轮分别通过 **242、241、241** 个，单次让位每轮通过 231 个。每轮都新增 11 个成功案例，其中 9 个涉及两个关节各多动一次，2 个涉及同一关节分三段运动。后两轮各有 1 个原本成功的场景超时。每种方法的时间上限均为 200 ms。独立测试结论仍见 Phase 18.5。
+
+在 VS Code 选择 `MuJoCo | Phase 18.6 Multi-Split`，或运行下面的命令，观察 J1 如何配合 J2 和 J3 分三段到位。
+
+```powershell
+uv run --locked python -m arm7.phase186 --seed 22200048 --view
+```
+
+<a id="phase-187"></a>
+
+## Phase 18.7 · 连续二维角度搜索
+
+[方法与边界条件](docs/phase187.md) · [逐例转角区间](examples/phase187/contrasts.json) · [实验汇总](examples/phase187/summary.json) · [原始日志](examples/phase187/episodes.jsonl)
+
+对 Phase 18.6 已找到两次让位解的 11 个开发场景，固定 IK 终点及各关节的指令数，离线优化中间角与关节顺序。允许重排后平均少转 **8.80°**。其中 8 例的可行路径比原顺序的数值下界还短。全部 11 例的累计转角上下界差不超过 0.5°，该差距只适用于给定的关节运动次数分配。
+
+在 VS Code 中选择 `MuJoCo | Phase 18.7 Panda Reordered`，或分别回放同一场景的两条 9 指令路径。
+
+```powershell
+uv run --locked python -m arm7.compare187 --seed 22050053 --view previous
+uv run --locked python -m arm7.compare187 --seed 22050053 --view reorder
+```
+
+<a id="phase-188"></a>
+
+## Phase 18.8 · 全关节组合搜索
+
+[方法与结果](docs/phase188.md) · [逐组合日志](examples/phase188/episodes.jsonl) · [实验汇总](examples/phase188/summary.json) · [对照实验](examples/phase188/basic/summary.json)
+
+延续 Phase 18.7 的 11 个开发案例，先在固定 IK 终点下核对最少指令数，再优化累计转角。1 例采用更短的 8 指令序列。其余 10 例共搜索 206 种额外指令分配，其中 7 例更换让位关节。10 例平均少转 **21.11°**，中位数少转 **6.28°**。所有案例的累计转角数值上下界之差均不超过 0.5°。这是离线验证结果，双让位搜索耗时中位数为 4.35 秒。
+
+在 VS Code 选择 `MuJoCo | Phase 18.8 All Joint Allocations`，或分别回放同一 UR5e 场景的原路径与新路径。
+
+```powershell
+uv run --locked python -m arm7.report188 --seed 22200048 --view previous
+uv run --locked python -m arm7.report188 --seed 22200048 --view all
+```
+
+<a id="phase-189"></a>
+
+## Phase 18.9 · 限时在线规划
+
+[方法与复现](docs/phase189.md) · [预算曲线](examples/phase189/budgets.svg) · [开发集结果](examples/phase189/summary.json) · [新增受阻场景](examples/phase189/fresh/summary.json)
+
+规划器在单次和双次让位之间交替搜索。找到首解就能通过回调取出路径，剩余时间优先减少指令数，再缩短累计转角。200 ms 软预算下，三轮各通过 **243/264** 个开发场景。与 Phase 18.6 共同通过的 242 例中，平均首解时间从 22.99 ms 降到 **17.44 ms**。全体查询的平均规划耗时增加 2.79 ms。
+
+新增 96 个受阻开发场景中，三轮各通过 **90/96**，Phase 18.6 为 88/96，优化版 RRT 为 85/96。相较 Phase 18.6，共同成功的 88 例平均提前 20.73 ms 找到首解，最终路径平均多转 4.92°。两组成功率增益的置信区间均包含零。
+
+在 VS Code 选择 `MuJoCo | Phase 18.9 Anytime 200 ms`。也可以回放同一场景在两个时刻保存的路径，观察指令数从 9 条降到 8 条时的转角变化。
+
+```powershell
+uv run --locked python -m arm7.replay189 --seed 22100037 --at 200 --view
+uv run --locked python -m arm7.replay189 --seed 22100037 --at 500 --view
+```
+
+<a id="phase-1810"></a>
+
+## Phase 18.10 · 多解 IK 与在线规划联合调度
+
+[实验报告](docs/phase1810.md) · [主实验](examples/phase1810/summary.json) · [追加验证](examples/phase1810/followup/summary.json) · [路径对比图](examples/phase1810/paths.svg)
+
+在 200 ms 软预算内，把 IK 初值上限从 8 提高到 64，找到首个有效终点后集中规划。原开发集的位置任务从 **176/192 提高到 188/192**，新增位置任务从 **182/192 提高到 188/192**，三轮结果一致。原有 72 个固定终点任务单独统计，沿用 Phase 18.9。
+
+第三组 192 个新场景中，首解优先调度每轮通过 187 例，提前轮换终点每轮通过 174 例。固定首个有效终点通过 187、187、186 例，平均耗时比首解优先调度少 23.14 ms。关注响应时间时建议使用 `first64`，有剩余预算并希望减少指令数时可使用 `guard64`。
+
+在 VS Code 选择 `MuJoCo | Phase 18.10 Multi-IK` 查看 Panda 的 7 指令路径。以下命令分别回放首解与最终路径。
+
+```powershell
+uv run --locked python -m arm7.replay1810 --seed 33000016 --at first --view
+uv run --locked python -m arm7.replay1810 --seed 33000016 --at best --view
+```
+
+<a id="phase-1811"></a>
+
+## Phase 18.11 · 稀疏逆运动学与临时让位
+
+[实验报告与几何推导](docs/phase1811.md) · [结果汇总](examples/phase1811/summary.json) · [路径对比图](examples/phase1811/commands.svg) · [原始日志](examples/phase1811/logs.zip)
+
+先保留一条可行路径，再尝试只用少数关节达到同一末端位置。如果这些关节无法直接按顺序转到目标角，规划器允许临时让位。在新增的 192 个位置场景中，200 ms 软预算下，三轮分别通过 **190、191、191** 例。与 Phase 18.10 的 `first64` 三轮共同成功的 188 例中，平均指令数从 **6.35 降到 3.62**，累计转角平均减少 19.77°。平均末端误差从 0.236 mm 上升至 0.316 mm，均满足 1 mm 要求。全部查询平均多用 25.97 ms。
+
+VS Code 选择 `MuJoCo | Phase 18.11 Sparse IK` 可回放 Panda 场景。J2 先临时让位，J1 转动后 J2 再回到目标角，最后移动 J4。对比两种方法可执行以下命令。
+
+```powershell
+uv run --locked python -m arm7.replay1811 --seed 34000016 --method first64 --view
+uv run --locked python -m arm7.replay1811 --seed 34000016 --method sparse --view
+```
+
+<a id="phase-1812"></a>
+
+## Phase 18.12 · 连续角度搜索与最少指令数
+
+[实验报告与推导](docs/phase1812.md) · [统计汇总](examples/phase1812/summary.json) · [结果图](examples/phase1812/comparison.svg) · [逐场景记录](examples/phase1812/episodes.jsonl)
+
+在 Phase 18.11 三轮中最短已知路径为四条指令的 130 个场景里，**75 个找到了三指令路径，55 个确认四条最少**。按浮点几何模型和 1 mm 位置容差，全部 384 个开发场景中，最少指令数已确定的场景从 193 个增加到 343 个。这是离线验证结果。
+
+少发一条指令有时会大幅增加关节行程。75 个缩短路径的案例中，有 71 个的三指令转角下界已超过原四指令路径的累计转角。原路径保留在归档中。VS Code 选择 `MuJoCo | Phase 18.12 Three commands` 可回放少发指令同时减少转角的 UR5e 案例。
+
+```powershell
+uv run --locked python -m arm7.report1812 --seed 34200023 --at previous --view
+uv run --locked python -m arm7.report1812 --seed 34200023 --at best --view
+```
+
+<a id="phase-1813"></a>
+
+## Phase 18.13 · 在指令数、转角和执行时间之间选择
+
+[模型与实验报告](docs/phase1813.md) · [统计汇总](examples/phase1813/summary.json) · [结果图](examples/phase1813/comparison.svg) · [路径与时间下界](examples/phase1813/episodes.jsonl)
+
+在 75 个从四条指令降至三条的案例中，**68 个场景的三指令执行时间下界已经超过原四指令路径的估时**。其余 7 个找到了更快的三指令路径。这里假设每条指令从静止开始并停稳，最高速度 90°/s、加速度 360°/s²，每条指令额外等待 50 ms。参数尚未经实机标定。
+
+在有可行路径的 380 个开发场景里，对同一组扩展候选按时间选择，平均估时从指令数优先的 3.006 秒降到 2.588 秒。只对旧路径按时间重选已能达到 2.606 秒。新增搜索还使最少指令数已确定的场景增至 347 / 384。
+
+VS Code 选择 `MuJoCo | Phase 18.13 Timed Pareto`。同一场景在每条指令开销为 0、20、50 ms 时分别选择五、四、三条指令。去掉 `--view` 可直接检查时长和末端误差。
+
+```powershell
+uv run --locked python -m arm7.replay1813 --seed 22200044 --delay-ms 20 --view
+uv run --locked python -m arm7.replay1813 --seed 22200001 --at count --view
+uv run --locked python -m arm7.replay1813 --seed 22200001 --at time --view
+```
+
+<a id="phase-1814"></a>
+
+## Phase 18.14 · 找到路径后还要搜多久
+
+[算法和实验报告](docs/phase1814.md) · [主实验](examples/phase1814/summary.json) · [补充实验](examples/phase1814/guard/summary.json) · [结果图](examples/phase1814/comparison.svg)
+
+在 200 ms 软预算下，从场景直接求解。主实验三轮共同成功的 380 个场景中，首解即停、固定追加 20 ms、自适应停止的平均规划加执行估时分别为 3.671、2.923、2.708 秒。**原稀疏 IK 的均值最低，为 2.671 秒。** 新增 192 个开发场景的补充实验中，给有潜力的绕行路径更多时间，仍未稳定超过稀疏 IK。保留原规划器作为默认基线。执行时间沿用 18.13 的假设，未在实机标定。
+
+VS Code 选择 `MuJoCo | Phase 18.14 Online planning` 可回放延长搜索后收益最大的 Panda 案例。以下第一条命令重新规划，后两条回放归档中的两种决策。
+
+```powershell
+uv run --locked python -m arm7.phase1814 --seed 22100032 --method adaptive
+uv run --locked python -m arm7.replay1814 --seed 35000031 --method adaptive --view
+uv run --locked python -m arm7.replay1814 --seed 35000031 --method guard --view
+```
+
+<a id="phase-1815"></a>
+
+## Phase 18.15 · 少用关节和少发指令有什么区别？
+
+[文献调查与论文定位](docs/phase1815.md) · [20 条注释书目](docs/phase1815-references.md) · [BibTeX](docs/phase1815.bib) · [逐例记录](examples/phase1815/support_gap.csv)
+
+复核 384 个开发场景，至少 41 例有可行路径使用的关节数小于场景的指令数下界。其中 40 例已确定最少指令数，另 1 例需要 4 或 5 条。Panda `22000053` 只用 J2 和 J4，仍须至少三条指令。报告区分固定关节终点的让位规划与给定末端位置时对所有短路径的排除，列出已有研究及当前数值结论的边界。
+
+```powershell
+uv run --locked python -m arm7.report1815
+```
+
+<a id="phase-1816"></a>
+
+## Phase 18.16 · 同样的指令数下能少转多少？
+
+[实验报告](docs/phase1816.md) · [Mann 改编版](arm7/mann1816.py) · [结果图](examples/phase1816/comparison.svg) · [统计](examples/phase1816/summary.json) · [日志](examples/phase1816/logs.zip)
+
+在 168 个固定终点的受阻开发场景上，200 ms 内交替搜索三轮均通过 157 例，Mann 改编版分别通过 153、154、154 例。通过率差的区间包含零。双方每轮都成功且指令数相同的 120 例中，交替搜索平均少转 **37.96°**。Mann 改编版的平均首解时间更短。
+
+```powershell
+uv run --locked python -m arm7.phase1816 --seed 22050014
+```
+
+<a id="phase-1817"></a>
+
+## Phase 18.17 · 局部精调能缩小多少转角差距？
+
+[实验报告](docs/phase1817.md) · [算法](arm7/phase1817.py) · [结果图](examples/phase1817/comparison.svg) · [统计](examples/phase1817/summary.json) · [日志](examples/phase1817/logs.zip)
+
+200 ms 下，三种方法三轮均成功且每轮指令数相同的 114 例中，给 Mann 改编版加入局部角度精调后，交替搜索的平均转角优势从 36.00° 缩至 **3.51°**，剩余差距的 95% 区间包含零。多两条指令的 9 例中有 8 例精调版转角更小。
+
+```powershell
+uv run --locked python -m arm7.phase1817 --seed 31150039
+```
+
+<a id="phase-1818"></a>
+
+## Phase 18.18 · 双次让位的转角差距从哪里来？
+
+[实验报告](docs/phase1818.md) · [结果图](examples/phase1818/comparison.svg) · [统计](examples/phase1818/summary.json) · [复核程序](arm7/report1818.py)
+
+18.17 的 9 个双次让位案例中，2 例在 500 ms 内找到只多一条指令的路径。其余 7 例在固定终点下至少需要两条额外指令。沿用 200 ms 原路径，离线优化临时角平均节省 3.16°，再允许重排节省 32.88°，最后开放关节分配再省 17.17°。数值上下界、筛选条件和适用范围见报告。
+
+```powershell
+uv run --locked python -m arm7.phase1818 --seed 31050010
+```
+
+<a id="phase-1819"></a>
+
+## Phase 18.19 · 双次让位的在线搜索调度
+
+[实验报告](docs/phase1819.md) · [结果图](examples/phase1819/comparison.svg) · [统计](examples/phase1819/summary.json) · [调度器](arm7/schedule1819.py) · [归档](examples/phase1819/logs.zip)
+
+在 168 个受阻开发场景上，固定当前让位关节对、重排运动顺序并调整临时角，200 ms 内三轮各通过 157 例。与原交替搜索三轮共同成功的 156 例指令数相同，平均少转 3.35°。其中四种调度均返回双次让位的 19 例平均少转 27.75°。动态分配在两个场景中三轮都多用一条指令。保留原默认规划器。
+
+```powershell
+uv run --locked python -m arm7.phase1819 --seed 31250022
+```
+
+<a id="phase-1820"></a>
+
+## Phase 18.20 · 固定关节对优化的新场景验证
+
+[实验报告](docs/phase1820.md) · [事前协议](docs/phase1820-protocol.md) · [结果图](examples/phase1820/comparison.svg) · [统计](examples/phase1820/summary.json) · [场景与路径](examples/phase1820/logs.zip)
+
+在 288 个新受阻场景上，固定关节对版本和原交替搜索三轮均通过相同的 273 例。每轮都成功且指令数配对相同的 272 例平均少转 1.09°，95% 区间为 [0.25°, 2.29°]，中位数为 0°。其中双方三轮均返回双次让位路径的 34 例平均少转 9.45°。保留原默认入口。
+
+```powershell
+uv run --locked python -m arm7.report1820 --input examples/phase1820/logs.zip --output runs/phase1820/summary
+```
+
+<a id="phase-1821"></a>
+
+## Phase 18.21 · 论文方法与最终评测协议
+
+[冻结协议](docs/phase1821.md) · [版本清单](examples/phase1821/lock.json) · [开发集自检](examples/phase1821/smoke.json) · [实验计划](refine-logs/EXPERIMENT_PLAN.md) · [进度表](refine-logs/EXPERIMENT_TRACKER.md)
+
+论文主问题是到达 1 mm 位置容差球最少需要多少条单关节指令。离线比较在相同路径上界下，加入连续角度排除后能多判定多少场景。在线以稀疏 IK 加临时让位对照多初值 IK。固定关节终点的顺序优化单独报告。正式评测预留 384 个位置场景与 192 个受阻场景，数据在 Phase 18.22 生成。本阶段只用旧开发场景验证流程。
+
+```powershell
+uv run --locked python -m arm7.phase1821
+```
+
+<a id="phase-1822"></a>
+
+## Phase 18.22 · 正式独立评测与消融
+
+[实验报告](docs/phase1822.md) · [主结果图](examples/phase1822/primary.svg) · [在线对照](examples/phase1822/online.svg) · [逐场景上下界](examples/phase1822/evidence.csv) · [正式归档](examples/phase1822/logs.zip) · [复算与回放](docs/phase1822-reproduction.md)
+
+固定可行路径上界后，连续角度排除把最少指令数可判定的场景从 274/384 增加到 344/384。在线稀疏 IK 加让位在与多初值 IK 三轮共同成功的 369 例中，平均指令数从 6.30 降至 3.66。成功率差的区间跨零。受阻组独立统计，固定关节对优化未稳定降低整体转角。
+
+VS Code 中的两个 Phase 18.22 配置可对比 Panda 场景 37000006 的 3 条与 6 条指令路径。以下命令只执行数值复检，不打开窗口。
+
+```powershell
+uv run --locked python -m arm7.audit1822 --seed 37000006 --method sparse --repeat 1
+uv run --locked python -m arm7.audit1822 --seed 37000006 --method guard64 --repeat 1
+```
+
+<a id="phase-1823"></a>
+## Phase 18.23 · 最少指令数证明与创新性复核
+
+[完整证明](docs/phase1823.md) · [中文复核报告 PDF](docs/phase1823/proof_audit_report.pdf) · [离线 HTML](docs/phase1823/PROOF_AUDIT.html) · [文献与主张边界](docs/phase1823/novelty.md) · [复算数据](examples/phase1823/summary.json)
+
+对姿态自由的 1 mm 位置任务，覆盖所有一至三条的约简指令序列及连续终角，并允许中间关节临时让位。若所有更短路径均已排除，且已有同条数的可行路径，就能在给定模型假设下确定最少指令数。证明限于实数模型，实际计数为双精度数值判定。
+
+复核沿用 18.22 冻结日志。384 例中 279 例最少三条，65 例最少四条，40 例仍未决。新增判定的 70 例中有 62 例用过顺序受阻判据。iiwa 场景 37100059 在相同指令数下可用两个或三个不同关节到达目标。以下命令复核初筛排除和最佳已知路径，不重新计时或训练。
+
+```powershell
+uv run --locked python -m arm7.phase1823
+```
 
 <a id="training"></a>
 

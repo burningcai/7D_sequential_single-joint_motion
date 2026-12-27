@@ -1,0 +1,49 @@
+{
+  "n": 11,
+  "epsilon_deg": 0.5,
+  "width_deg": 0.002,
+  "max_cells": 5000,
+  "time_ms": 60000,
+  "methods": {
+    "cold": {
+      "verified": 11,
+      "bounded": 11,
+      "improved": 11,
+      "changed": 0,
+      "mean_saved_deg": 1.324262415024598,
+      "median_ms": 75.20420000003014,
+      "max_gap_deg": 0.4980536349411864,
+      "max_error_mm": 0.9569184919881337
+    },
+    "fixed": {
+      "verified": 11,
+      "bounded": 11,
+      "improved": 8,
+      "changed": 0,
+      "mean_saved_deg": 1.2958655693063164,
+      "median_ms": 78.49950000002082,
+      "max_gap_deg": 0.49837623899301775,
+      "max_error_mm": 0.9569184919881337
+    },
+    "reorder": {
+      "verified": 11,
+      "bounded": 10,
+      "improved": 10,
+      "changed": 8,
+      "mean_saved_deg": 8.63664150362208,
+      "median_ms": 1145.4062999999906,
+      "max_gap_deg": 0.7408929445168724,
+      "max_error_mm": 0.9569184919881337
+    }
+  },
+  "inputs": {
+    "examples/phase175/dev.jsonl": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+    "examples/phase186/summary.json": "721cfaee7867a2ee1d24109cc39d37ce5e8feec1cc8ddc7f09a8ef0a6291f202",
+    "examples/phase186/audit.json": "09182930dbe61453c7df0011148957f541d956b0a5307c9c2acf3c1916abce3d"
+  },
+  "log_sha256": "e269b4ec6e06fd6cc5de085c4f7d75ea5b0614e8c96cdfa4dbbf29a4508449a4",
+  "workers": 3,
+  "refine": false,
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5"
+}

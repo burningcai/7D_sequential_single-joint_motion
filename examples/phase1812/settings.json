@@ -1,0 +1,21 @@
+{
+  "prior": "9bc0a902f51dee7e4f596df4fffa065c98d80743a230d80119442fde572f3ce4",
+  "workers": 4,
+  "budget": {
+    "max_cells": 3000,
+    "max_boxes": 300000,
+    "width": 0.002
+  },
+  "numpy": "2.5.5",
+  "mujoco": "3.17.0",
+  "code": {
+    "phase1812": "4d717043b338d3b07a74c9b6d16ec60dddd3d9d2bd0870275ac7ddc450bbf7fe",
+    "triples1812": "8ba5d7e338e80aa9992ad7f5a0537ce99b8c80deddd17c709bdd0483aa5ce50b",
+    "boxes187": "592fc00e301d82cf24deaa42b3b9bc0895ec6aeff76c2bae27fe515a61e4a471",
+    "native_arc175": "fb912cd4d44b38d662db33a719f538a9449b670ed52a4c50f7dd972a81454ab5",
+    "intervals": "6b0bd7c821dbb02b654aac031647d6968cc96bc33e8a688a0ea71f9a09d2b6f6",
+    "sparse1811": "9b558658eb4e3a310c28b1ff5ce0ed4c4e586460d2373641346de0523e4d36b0",
+    "phase175": "0b113a7deb86d02d07cbe8d06f331e9047aaf4f4c0539c668abbc15e51e77985",
+    "native17": "f13325851db1919eae0431f1dda0b69c026f43efbf274af643b405d5013c2b66"
+  }
+}

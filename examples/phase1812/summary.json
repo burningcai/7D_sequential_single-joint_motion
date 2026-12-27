@@ -1,0 +1,100 @@
+{
+  "files": {
+    "settings.json": "f2499ed7ed44f6e738b29a38c5e7e072c59c49f50447ca3e61ade15a9d16cf04",
+    "episodes.jsonl": "3d19d86dd779234bfa7ad8c0f0d8b0e1a110e9eedd7141dd53904c851291db54",
+    "config.json": "ba5b94a5a6ac0f6da3cfc6521661908d7c360a3676350fd154d373079b008835",
+    "audit.jsonl": "d7f1983d6f7c8cc02ea1c5882900a7373e0c8427b2e2d2e3cea76fe85e4faa9f",
+    "travel.jsonl": "931728d8564815f7e55fa1176727ee89dc0f653452e82d4ffd99c20f606be112"
+  },
+  "all": {
+    "n": 384,
+    "before": 193,
+    "tight": 343,
+    "improved": 89,
+    "exact": {
+      "3": 284,
+      "4": 55,
+      "2": 4
+    },
+    "gaps": {
+      "5": 22,
+      "8": 5,
+      "None": 4,
+      "6": 3,
+      "7": 6,
+      "9": 1
+    },
+    "four": 130,
+    "shorter": 75,
+    "four_tight": 55,
+    "median_ms": 15.994800000044052,
+    "p95_ms": 76.77711999867817,
+    "max_ms": 1863.0369000002247
+  },
+  "groups": {
+    "dev": {
+      "n": 192,
+      "before": 94,
+      "tight": 172,
+      "improved": 44,
+      "exact": {
+        "3": 144,
+        "4": 28
+      },
+      "gaps": {
+        "5": 8,
+        "8": 5,
+        "None": 3,
+        "6": 2,
+        "7": 2
+      },
+      "four": 61,
+      "shorter": 33,
+      "four_tight": 28,
+      "median_ms": 16.001900000446767,
+      "p95_ms": 96.15296499969187,
+      "max_ms": 372.42049999986193
+    },
+    "fresh": {
+      "n": 192,
+      "before": 99,
+      "tight": 171,
+      "improved": 45,
+      "exact": {
+        "4": 27,
+        "3": 140,
+        "2": 4
+      },
+      "gaps": {
+        "7": 4,
+        "9": 1,
+        "None": 1,
+        "6": 1,
+        "5": 14
+      },
+      "four": 69,
+      "shorter": 42,
+      "four_tight": 27,
+      "median_ms": 15.994800000044052,
+      "p95_ms": 72.74952999960077,
+      "max_ms": 1863.0369000002247
+    }
+  },
+  "audit": {
+    "positions": 1163913,
+    "contacts": 4360,
+    "blocked": 5218,
+    "permutations": 31176
+  },
+  "travel": {
+    "n": 75,
+    "mean_previous": 134.87282281460077,
+    "mean_initial": 341.31173669533575,
+    "mean_best": 310.26900129794205,
+    "median_gap": 1.2756140358669654,
+    "max_gap": 5.247163154622797,
+    "improved": 55,
+    "lower_exceeds_previous": 71,
+    "better_both": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dev": "ea8d4447335ecf38389aa3ae9039a1a7dc8d4c05de7098e60f696a2a19749dc1",
+  "standard_seed": 13000000,
+  "standard": {
+    "count": 64,
+    "sha256": "65ceec8d249b6274f9400b9eea74285987fd9a1eb7e0688da51c86d2a175a50f"
+  },
+  "hard": {
+    "count": 82,
+    "sha256": "8d403c99f73ba4a642555184170eb0cb1672e794f45846fd5aaf186ef11ccd28"
+  }
+}

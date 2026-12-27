@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 466" role="img">
+<title>Fixed endpoints: availability and joint travel</title>
+<rect width="1140" height="466" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="32" y="41" font-size="26" font-weight="650" fill="#152f46" text-anchor="start">Single-joint planning with fixed endpoints</text>
+<text x="32" y="68" font-size="16" font-weight="400" fill="#526577" text-anchor="start">Panda, iiwa and UR5e    /    Blocked development scenes    /    Native collision geometry</text>
+<rect x="32.00" y="86.00" width="1076.00" height="1.00" fill="#d7e0e6"/>
+<rect x="519.00" y="108.00" width="1.00" height="293.00" fill="#d7e0e6"/>
+<text x="32" y="122" font-size="19" font-weight="650" fill="#152f46" text-anchor="start">A    Verified plans per run</text>
+<text x="32" y="147" font-size="15" font-weight="400" fill="#526577" text-anchor="start">Original 72 scenes at each deadline</text>
+<rect x="32.00" y="165.00" width="14.00" height="12.00" fill="#bd522b"/>
+<text x="52" y="176" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">Mann adaptation</text>
+<rect x="210.00" y="165.00" width="14.00" height="12.00" fill="#3c68ac"/>
+<text x="230" y="176" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">RRT-Opt</text>
+<rect x="330.00" y="165.00" width="14.00" height="12.00" fill="#00766a"/>
+<text x="350" y="176" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">Ours</text>
+<text x="32" y="226" font-size="15" font-weight="600" fill="#152f46" text-anchor="start">50 ms</text>
+<rect x="112.00" y="195.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="195.00" width="268.57" height="13.00" fill="#bd522b"/>
+<text x="441" y="207" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">61.0</text>
+<rect x="112.00" y="214.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="214.00" width="264.17" height="13.00" fill="#3c68ac"/>
+<text x="441" y="226" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">60.0</text>
+<rect x="112.00" y="233.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="233.00" width="246.56" height="13.00" fill="#00766a"/>
+<text x="441" y="245" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">56.0</text>
+<text x="32" y="299" font-size="15" font-weight="600" fill="#152f46" text-anchor="start">200 ms</text>
+<rect x="112.00" y="268.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="268.00" width="293.52" height="13.00" fill="#bd522b"/>
+<text x="441" y="280" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">66.7</text>
+<rect x="112.00" y="287.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="287.00" width="283.25" height="13.00" fill="#3c68ac"/>
+<text x="441" y="299" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">64.3</text>
+<rect x="112.00" y="306.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="306.00" width="294.99" height="13.00" fill="#00766a"/>
+<text x="441" y="318" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">67.0</text>
+<text x="32" y="372" font-size="15" font-weight="600" fill="#152f46" text-anchor="start">500 ms</text>
+<rect x="112.00" y="341.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="341.00" width="294.99" height="13.00" fill="#bd522b"/>
+<text x="441" y="353" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">67.0</text>
+<rect x="112.00" y="360.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="360.00" width="290.58" height="13.00" fill="#3c68ac"/>
+<text x="441" y="372" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">66.0</text>
+<rect x="112.00" y="379.00" width="317.00" height="13.00" fill="#edf1f4"/>
+<rect x="112.00" y="379.00" width="294.99" height="13.00" fill="#00766a"/>
+<text x="441" y="391" font-size="14" font-weight="400" fill="#152f46" text-anchor="start">67.0</text>
+<text x="551" y="122" font-size="19" font-weight="650" fill="#152f46" text-anchor="start">B    Joint travel saved at equal command counts</text>
+<text x="551" y="147" font-size="15" font-weight="400" fill="#526577" text-anchor="start">120 scenes matched in all three runs at 200 ms</text>
+<text x="551" y="179" font-size="19" font-weight="650" fill="#00766a" text-anchor="start">Mean saving  38.0°</text>
+<text x="1105" y="179" font-size="14" font-weight="400" fill="#526577" text-anchor="end">106 less   /   6 more   /   8 tied</text>
+<rect x="614.00" y="205.00" width="490.00" height="1.00" fill="#d7e0e6"/>
+<text x="605" y="210.00000000000003" font-size="13" font-weight="400" fill="#526577" text-anchor="end">200°</text>
+<rect x="614.00" y="328.33" width="490.00" height="1.00" fill="#94a7b5"/>
+<text x="605" y="333.33333333333337" font-size="13" font-weight="400" fill="#526577" text-anchor="end">0°</text>
+<rect x="614.00" y="390.00" width="490.00" height="1.00" fill="#d7e0e6"/>
+<text x="605" y="395.00000000000006" font-size="13" font-weight="400" fill="#526577" text-anchor="end">-100°</text>
+<g><title>Seed 22250013 / 168.57° saved</title>
+<rect x="614.00" y="224.38" width="3.47" height="103.95" fill="#00766a"/>
+</g>
+<g><title>Seed 31150038 / 129.32° saved</title>
+<rect x="618.08" y="248.59" width="3.47" height="79.75" fill="#00766a"/>
+</g>
+<g><title>Seed 31250039 / 113.07° saved</title>
+<rect x="622.17" y="258.61" width="3.47" height="69.72" fill="#00766a"/>
+</g>
+<g><title>Seed 31150005 / 107.65° saved</title>
+<rect x="626.25" y="261.95" width="3.47" height="66.39" fill="#00766a"/>
+</g>
+<g><title>Seed 22150021 / 106.91° saved</title>
+<rect x="630.33" y="262.41" width="3.47" height="65.93" fill="#00766a"/>
+</g>
+<g><title>Seed 31150045 / 102.75° saved</title>
+<rect x="634.42" y="264.97" width="3.47" height="63.36" fill="#00766a"/>
+</g>
+<g><title>Seed 31150037 / 94.88° saved</title>
+<rect x="638.50" y="269.82" width="3.47" height="58.51" fill="#00766a"/>
+</g>
+<g><title>Seed 31150044 / 93.84° saved</title>
+<rect x="642.58" y="270.47" width="3.47" height="57.86" fill="#00766a"/>
+</g>
+<g><title>Seed 22150042 / 89.75° saved</title>
+<rect x="646.67" y="272.98" width="3.47" height="55.35" fill="#00766a"/>
+</g>
+<g><title>Seed 31150041 / 86.28° saved</title>
+<rect x="650.75" y="275.13" width="3.47" height="53.20" fill="#00766a"/>
+</g>
+<g><title>Seed 31150012 / 85.16° saved</title>
+<rect x="654.83" y="275.82" width="3.47" height="52.52" fill="#00766a"/>
+</g>
+<g><title>Seed 22250001 / 84.93° saved</title>
+<rect x="658.92" y="275.96" width="3.47" height="52.38" fill="#00766a"/>
+</g>
+<g><title>Seed 31250035 / 84.66° saved</title>
+<rect x="663.00" y="276.13" width="3.47" height="52.20" fill="#00766a"/>
+</g>
+<g><title>Seed 31150023 / 76.41° saved</title>
+<rect x="667.08" y="281.21" width="3.47" height="47.12" fill="#00766a"/>
+</g>
+<g><title>Seed 22050024 / 76.09° saved</title>
+<rect x="671.17" y="281.41" width="3.47" height="46.92" fill="#00766a"/>
+</g>
+<g><title>Seed 22150039 / 73.79° saved</title>
+<rect x="675.25" y="282.83" width="3.47" height="45.50" fill="#00766a"/>
+</g>
+<g><title>Seed 22050015 / 73.38° saved</title>
+<rect x="679.33" y="283.08" width="3.47" height="45.25" fill="#00766a"/>
+</g>
+<g><title>Seed 31150030 / 73.36° saved</title>
+<rect x="683.42" y="283.09" width="3.47" height="45.24" fill="#00766a"/>
+</g>
+<g><title>Seed 22050042 / 66.24° saved</title>
+<rect x="687.50" y="287.48" width="3.47" height="40.85" fill="#00766a"/>
+</g>
+<g><title>Seed 22050017 / 65.90° saved</title>
+<rect x="691.58" y="287.69" width="3.47" height="40.64" fill="#00766a"/>
+</g>
+<g><title>Seed 31150061 / 65.81° saved</title>
+<rect x="695.67" y="287.75" width="3.47" height="40.58" fill="#00766a"/>
+</g>
+<g><title>Seed 31050024 / 65.73° saved</title>
+<rect x="699.75" y="287.80" width="3.47" height="40.53" fill="#00766a"/>
+</g>
+<g><title>Seed 31150021 / 65.15° saved</title>
+<rect x="703.83" y="288.15" width="3.47" height="40.18" fill="#00766a"/>
+</g>
+<g><title>Seed 31150036 / 64.16° saved</title>
+<rect x="707.92" y="288.77" width="3.47" height="39.57" fill="#00766a"/>
+</g>
+<g><title>Seed 31050067 / 61.24° saved</title>
+<rect x="712.00" y="290.57" width="3.47" height="37.76" fill="#00766a"/>
+</g>
+<g><title>Seed 31150003 / 60.22° saved</title>
+<rect x="716.08" y="291.20" width="3.47" height="37.14" fill="#00766a"/>
+</g>
+<g><title>Seed 31150032 / 60.21° saved</title>
+<rect x="720.17" y="291.20" width="3.47" height="37.13" fill="#00766a"/>
+</g>
+<g><title>Seed 22150012 / 59.41° saved</title>
+<rect x="724.25" y="291.70" width="3.47" height="36.64" fill="#00766a"/>
+</g>
+<g><title>Seed 31050086 / 55.97° saved</title>
+<rect x="728.33" y="293.82" width="3.47" height="34.51" fill="#00766a"/>
+</g>
+<g><title>Seed 31250054 / 53.12° saved</title>
+<rect x="732.42" y="295.58" width="3.47" height="32.75" fill="#00766a"/>
+</g>
+<g><title>Seed 22150034 / 52.99° saved</title>
+<rect x="736.50" y="295.66" width="3.47" height="32.67" fill="#00766a"/>
+</g>
+<g><title>Seed 31150043 / 52.13° saved</title>
+<rect x="740.58" y="296.19" width="3.47" height="32.15" fill="#00766a"/>
+</g>
+<g><title>Seed 22150029 / 51.82° saved</title>
+<rect x="744.67" y="296.37" width="3.47" height="31.96" fill="#00766a"/>
+</g>
+<g><title>Seed 22150013 / 51.10° saved</title>
+<rect x="748.75" y="296.82" width="3.47" height="31.51" fill="#00766a"/>
+</g>
+<g><title>Seed 22050058 / 50.33° saved</title>
+<rect x="752.83" y="297.30" width="3.47" height="31.04" fill="#00766a"/>
+</g>
+<g><title>Seed 22050067 / 50.30° saved</title>
+<rect x="756.92" y="297.32" width="3.47" height="31.02" fill="#00766a"/>
+</g>
+<g><title>Seed 31250044 / 50.15° saved</title>
+<rect x="761.00" y="297.41" width="3.47" height="30.92" fill="#00766a"/>
+</g>
+<g><title>Seed 31250046 / 50.06° saved</title>
+<rect x="765.08" y="297.46" width="3.47" height="30.87" fill="#00766a"/>
+</g>
+<g><title>Seed 31250037 / 48.90° saved</title>
+<rect x="769.17" y="298.18" width="3.47" height="30.15" fill="#00766a"/>
+</g>
+<g><title>Seed 22150032 / 48.44° saved</title>
+<rect x="773.25" y="298.46" width="3.47" height="29.87" fill="#00766a"/>
+</g>
+<g><title>Seed 22050047 / 47.21° saved</title>
+<rect x="777.33" y="299.22" width="3.47" height="29.11" fill="#00766a"/>
+</g>
+<g><title>Seed 22150038 / 46.24° saved</title>
+<rect x="781.42" y="299.82" width="3.47" height="28.52" fill="#00766a"/>
+</g>
+<g><title>Seed 22250027 / 46.21° saved</title>
+<rect x="785.50" y="299.84" width="3.47" height="28.49" fill="#00766a"/>
+</g>
+<g><title>Seed 22150019 / 45.17° saved</title>
+<rect x="789.58" y="300.48" width="3.47" height="27.85" fill="#00766a"/>
+</g>
+<g><title>Seed 22150004 / 44.51° saved</title>
+<rect x="793.67" y="300.89" width="3.47" height="27.45" fill="#00766a"/>
+</g>
+<g><title>Seed 31150060 / 43.76° saved</title>
+<rect x="797.75" y="301.35" width="3.47" height="26.99" fill="#00766a"/>
+</g>
+<g><title>Seed 31050040 / 43.30° saved</title>
+<rect x="801.83" y="301.63" width="3.47" height="26.70" fill="#00766a"/>
+</g>
+<g><title>Seed 22250002 / 43.04° saved</title>
+<rect x="805.92" y="301.79" width="3.47" height="26.54" fill="#00766a"/>
+</g>
+<g><title>Seed 31050048 / 43.03° saved</title>
+<rect x="810.00" y="301.80" width="3.47" height="26.54" fill="#00766a"/>
+</g>
+<g><title>Seed 31050069 / 42.71° saved</title>
+<rect x="814.08" y="301.99" width="3.47" height="26.34" fill="#00766a"/>
+</g>
+<g><title>Seed 22050026 / 41.93° saved</title>
+<rect x="818.17" y="302.47" width="3.47" height="25.86" fill="#00766a"/>
+</g>
+<g><title>Seed 31250008 / 40.89° saved</title>
+<rect x="822.25" y="303.12" width="3.47" height="25.22" fill="#00766a"/>
+</g>
+<g><title>Seed 22150035 / 40.59° saved</title>
+<rect x="826.33" y="303.30" width="3.47" height="25.03" fill="#00766a"/>
+</g>
+<g><title>Seed 22050040 / 40.30° saved</title>
+<rect x="830.42" y="303.48" width="3.47" height="24.85" fill="#00766a"/>
+</g>
+<g><title>Seed 22150033 / 39.49° saved</title>
+<rect x="834.50" y="303.98" width="3.47" height="24.35" fill="#00766a"/>
+</g>
+<g><title>Seed 22150031 / 39.34° saved</title>
+<rect x="838.58" y="304.07" width="3.47" height="24.26" fill="#00766a"/>
+</g>
+<g><title>Seed 31050031 / 37.25° saved</title>
+<rect x="842.67" y="305.37" width="3.47" height="22.97" fill="#00766a"/>
+</g>
+<g><title>Seed 31150063 / 35.91° saved</title>
+<rect x="846.75" y="306.19" width="3.47" height="22.15" fill="#00766a"/>
+</g>
+<g><title>Seed 31250057 / 35.25° saved</title>
+<rect x="850.83" y="306.60" width="3.47" height="21.74" fill="#00766a"/>
+</g>
+<g><title>Seed 22150040 / 35.00° saved</title>
+<rect x="854.92" y="306.75" width="3.47" height="21.58" fill="#00766a"/>
+</g>
+<g><title>Seed 31050039 / 34.93° saved</title>
+<rect x="859.00" y="306.79" width="3.47" height="21.54" fill="#00766a"/>
+</g>
+<g><title>Seed 31050046 / 34.60° saved</title>
+<rect x="863.08" y="307.00" width="3.47" height="21.34" fill="#00766a"/>
+</g>
+<g><title>Seed 22150047 / 34.49° saved</title>
+<rect x="867.17" y="307.06" width="3.47" height="21.27" fill="#00766a"/>
+</g>
+<g><title>Seed 31150029 / 34.25° saved</title>
+<rect x="871.25" y="307.21" width="3.47" height="21.12" fill="#00766a"/>
+</g>
+<g><title>Seed 31050027 / 34.17° saved</title>
+<rect x="875.33" y="307.26" width="3.47" height="21.07" fill="#00766a"/>
+</g>
+<g><title>Seed 31250013 / 34.12° saved</title>
+<rect x="879.42" y="307.29" width="3.47" height="21.04" fill="#00766a"/>
+</g>
+<g><title>Seed 31150050 / 32.71° saved</title>
+<rect x="883.50" y="308.16" width="3.47" height="20.17" fill="#00766a"/>
+</g>
+<g><title>Seed 31050088 / 31.81° saved</title>
+<rect x="887.58" y="308.72" width="3.47" height="19.62" fill="#00766a"/>
+</g>
+<g><title>Seed 22050033 / 31.68° saved</title>
+<rect x="891.67" y="308.80" width="3.47" height="19.54" fill="#00766a"/>
+</g>
+<g><title>Seed 22050028 / 31.15° saved</title>
+<rect x="895.75" y="309.12" width="3.47" height="19.21" fill="#00766a"/>
+</g>
+<g><title>Seed 22250042 / 29.89° saved</title>
+<rect x="899.83" y="309.90" width="3.47" height="18.43" fill="#00766a"/>
+</g>
+<g><title>Seed 31250004 / 29.34° saved</title>
+<rect x="903.92" y="310.24" width="3.47" height="18.09" fill="#00766a"/>
+</g>
+<g><title>Seed 22150043 / 28.89° saved</title>
+<rect x="908.00" y="310.52" width="3.47" height="17.82" fill="#00766a"/>
+</g>
+<g><title>Seed 31150062 / 28.73° saved</title>
+<rect x="912.08" y="310.62" width="3.47" height="17.72" fill="#00766a"/>
+</g>
+<g><title>Seed 31050012 / 28.23° saved</title>
+<rect x="916.17" y="310.93" width="3.47" height="17.41" fill="#00766a"/>
+</g>
+<g><title>Seed 31150008 / 27.49° saved</title>
+<rect x="920.25" y="311.38" width="3.47" height="16.95" fill="#00766a"/>
+</g>
+<g><title>Seed 31050064 / 27.15° saved</title>
+<rect x="924.33" y="311.59" width="3.47" height="16.74" fill="#00766a"/>
+</g>
+<g><title>Seed 31050044 / 26.89° saved</title>
+<rect x="928.42" y="311.75" width="3.47" height="16.58" fill="#00766a"/>
+</g>
+<g><title>Seed 22150003 / 26.52° saved</title>
+<rect x="932.50" y="311.98" width="3.47" height="16.35" fill="#00766a"/>
+</g>
+<g><title>Seed 31150055 / 25.51° saved</title>
+<rect x="936.58" y="312.60" width="3.47" height="15.73" fill="#00766a"/>
+</g>
+<g><title>Seed 22250040 / 23.75° saved</title>
+<rect x="940.67" y="313.68" width="3.47" height="14.65" fill="#00766a"/>
+</g>
+<g><title>Seed 31050010 / 22.43° saved</title>
+<rect x="944.75" y="314.50" width="3.47" height="13.83" fill="#00766a"/>
+</g>
+<g><title>Seed 31250023 / 22.12° saved</title>
+<rect x="948.83" y="314.69" width="3.47" height="13.64" fill="#00766a"/>
+</g>
+<g><title>Seed 22050032 / 21.78° saved</title>
+<rect x="952.92" y="314.90" width="3.47" height="13.43" fill="#00766a"/>
+</g>
+<g><title>Seed 31250053 / 20.78° saved</title>
+<rect x="957.00" y="315.52" width="3.47" height="12.82" fill="#00766a"/>
+</g>
+<g><title>Seed 22250038 / 19.59° saved</title>
+<rect x="961.08" y="316.25" width="3.47" height="12.08" fill="#00766a"/>
+</g>
+<g><title>Seed 31050077 / 18.75° saved</title>
+<rect x="965.17" y="316.77" width="3.47" height="11.56" fill="#00766a"/>
+</g>
+<g><title>Seed 31150066 / 17.67° saved</title>
+<rect x="969.25" y="317.44" width="3.47" height="10.90" fill="#00766a"/>
+</g>
+<g><title>Seed 22050019 / 16.79° saved</title>
+<rect x="973.33" y="317.98" width="3.47" height="10.36" fill="#00766a"/>
+</g>
+<g><title>Seed 22050073 / 16.69° saved</title>
+<rect x="977.42" y="318.04" width="3.47" height="10.29" fill="#00766a"/>
+</g>
+<g><title>Seed 31250011 / 16.13° saved</title>
+<rect x="981.50" y="318.39" width="3.47" height="9.95" fill="#00766a"/>
+</g>
+<g><title>Seed 31150000 / 14.83° saved</title>
+<rect x="985.58" y="319.19" width="3.47" height="9.15" fill="#00766a"/>
+</g>
+<g><title>Seed 31050032 / 13.92° saved</title>
+<rect x="989.67" y="319.75" width="3.47" height="8.59" fill="#00766a"/>
+</g>
+<g><title>Seed 31150017 / 13.64° saved</title>
+<rect x="993.75" y="319.92" width="3.47" height="8.41" fill="#00766a"/>
+</g>
+<g><title>Seed 31050005 / 13.24° saved</title>
+<rect x="997.83" y="320.17" width="3.47" height="8.17" fill="#00766a"/>
+</g>
+<g><title>Seed 22150008 / 13.16° saved</title>
+<rect x="1001.92" y="320.22" width="3.47" height="8.11" fill="#00766a"/>
+</g>
+<g><title>Seed 22250005 / 12.58° saved</title>
+<rect x="1006.00" y="320.57" width="3.47" height="7.76" fill="#00766a"/>
+</g>
+<g><title>Seed 22250043 / 11.77° saved</title>
+<rect x="1010.08" y="321.07" width="3.47" height="7.26" fill="#00766a"/>
+</g>
+<g><title>Seed 31250002 / 10.74° saved</title>
+<rect x="1014.17" y="321.71" width="3.47" height="6.62" fill="#00766a"/>
+</g>
+<g><title>Seed 31150020 / 10.57° saved</title>
+<rect x="1018.25" y="321.82" width="3.47" height="6.52" fill="#00766a"/>
+</g>
+<g><title>Seed 31250050 / 9.85° saved</title>
+<rect x="1022.33" y="322.26" width="3.47" height="6.08" fill="#00766a"/>
+</g>
+<g><title>Seed 22050039 / 7.39° saved</title>
+<rect x="1026.42" y="323.78" width="3.47" height="4.56" fill="#00766a"/>
+</g>
+<g><title>Seed 22250007 / 7.33° saved</title>
+<rect x="1030.50" y="323.82" width="3.47" height="4.52" fill="#00766a"/>
+</g>
+<g><title>Seed 22250041 / 6.79° saved</title>
+<rect x="1034.58" y="324.14" width="3.47" height="4.19" fill="#00766a"/>
+</g>
+<g><title>Seed 22250006 / 6.57° saved</title>
+<rect x="1038.67" y="324.28" width="3.47" height="4.05" fill="#00766a"/>
+</g>
+<g><title>Seed 31150024 / 0.95° saved</title>
+<rect x="1042.75" y="327.75" width="3.47" height="0.58" fill="#00766a"/>
+</g>
+<g><title>Seed 22250037 / 0.00° saved</title>
+<rect x="1046.83" y="328.33" width="3.47" height="0.00" fill="#00766a"/>
+</g>
+<g><title>Seed 31150047 / 0.00° saved</title>
+<rect x="1050.92" y="328.33" width="3.47" height="0.00" fill="#00766a"/>
+</g>
+<g><title>Seed 22250028 / 0.00° saved</title>
+<rect x="1055.00" y="328.33" width="3.47" height="0.00" fill="#00766a"/>
+</g>
+<g><title>Seed 22050050 / 0.00° saved</title>
+<rect x="1059.08" y="328.33" width="3.47" height="0.00" fill="#00766a"/>
+</g>
+<g><title>Seed 31250003 / -0.00° saved</title>
+<rect x="1063.17" y="328.33" width="3.47" height="0.00" fill="#bd522b"/>
+</g>
+<g><title>Seed 22250019 / -0.00° saved</title>
+<rect x="1067.25" y="328.33" width="3.47" height="0.00" fill="#bd522b"/>
+</g>
+<g><title>Seed 22150010 / -0.00° saved</title>
+<rect x="1071.33" y="328.33" width="3.47" height="0.00" fill="#bd522b"/>
+</g>
+<g><title>Seed 31250043 / -0.00° saved</title>
+<rect x="1075.42" y="328.33" width="3.47" height="0.00" fill="#bd522b"/>
+</g>
+<g><title>Seed 31050076 / -5.77° saved</title>
+<rect x="1079.50" y="328.33" width="3.47" height="3.56" fill="#bd522b"/>
+</g>
+<g><title>Seed 31250017 / -12.90° saved</title>
+<rect x="1083.58" y="328.33" width="3.47" height="7.95" fill="#bd522b"/>
+</g>
+<g><title>Seed 31150039 / -16.37° saved</title>
+<rect x="1087.67" y="328.33" width="3.47" height="10.10" fill="#bd522b"/>
+</g>
+<g><title>Seed 22250025 / -42.40° saved</title>
+<rect x="1091.75" y="328.33" width="3.47" height="26.15" fill="#bd522b"/>
+</g>
+<g><title>Seed 31050021 / -59.44° saved</title>
+<rect x="1095.83" y="328.33" width="3.47" height="36.65" fill="#bd522b"/>
+</g>
+<g><title>Seed 31250058 / -91.14° saved</title>
+<rect x="1099.92" y="328.33" width="3.47" height="56.20" fill="#bd522b"/>
+</g>
+<rect x="32.00" y="416.00" width="1076.00" height="1.00" fill="#d7e0e6"/>
+<text x="32" y="445" font-size="14" font-weight="400" fill="#526577" text-anchor="start">200 ms averages three runs. Other budgets use one run.</text>
+<text x="551" y="445" font-size="14" font-weight="400" fill="#526577" text-anchor="start">One bar per scene, sorted by travel of Mann adaptation minus ours.</text>
+</g></svg>

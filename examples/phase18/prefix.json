@@ -1,0 +1,36 @@
+{
+  "ms": 200,
+  "workers": 4,
+  "source": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+  "results": {
+    "position": {
+      "count": 192,
+      "prefix": 168,
+      "full": 168,
+      "prefix_splits": 68,
+      "improved": 36,
+      "saved_per_split_deg": 10.06004870837991,
+      "mean_ms": {
+        "prefix": 15.21660208332302,
+        "full": 47.37956510418447
+      },
+      "rescued": []
+    },
+    "blocked": {
+      "count": 72,
+      "prefix": 61,
+      "full": 63,
+      "prefix_splits": 61,
+      "improved": 35,
+      "saved_per_split_deg": 12.356332353289767,
+      "mean_ms": {
+        "prefix": 45.447854166695834,
+        "full": 114.29970138890945
+      },
+      "rescued": [
+        22250037,
+        22250041
+      ]
+    }
+  }
+}

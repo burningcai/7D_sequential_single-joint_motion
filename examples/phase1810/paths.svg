@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 485" role="img">
+<title>Two different joint targets for Panda scene 33000016</title>
+<rect width="1080" height="485" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="30" y="37" font-size="25" font-weight="650" fill="#143446" text-anchor="start">One Cartesian goal, two IK solutions</text>
+<text x="30" y="62" font-size="16" font-weight="400" fill="#486677" text-anchor="start">Panda  /  33000016  /  First repetition  /  Bars show absolute joint travel per command</text>
+<text x="30" y="104" font-size="18" font-weight="650" fill="#547aa3" text-anchor="start">First path   ·   IK attempt 2   ·   46.28 ms</text>
+<text x="30" y="130" font-size="16" font-weight="600" fill="#143446" text-anchor="start">9 commands     535.78° total     0.053 mm error</text>
+<text x="30" y="165" font-size="15" font-weight="400" fill="#486677" text-anchor="start">1</text>
+<text x="63" y="165" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J1</text>
+<rect x="95" y="152" width="225.00" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="165" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-75.00°</text>
+<text x="30" y="195" font-size="15" font-weight="400" fill="#486677" text-anchor="start">2</text>
+<text x="63" y="195" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J2</text>
+<rect x="95" y="182" width="224.25" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="195" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-74.75°</text>
+<text x="30" y="225" font-size="15" font-weight="400" fill="#486677" text-anchor="start">3</text>
+<text x="63" y="225" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J1</text>
+<rect x="95" y="212" width="225.00" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="225" font-size="15" font-weight="400" fill="#143446" text-anchor="end">+75.00°</text>
+<text x="30" y="255" font-size="15" font-weight="400" fill="#486677" text-anchor="start">4</text>
+<text x="63" y="255" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J7</text>
+<rect x="95" y="242" width="11.06" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="255" font-size="15" font-weight="400" fill="#143446" text-anchor="end">+3.69°</text>
+<text x="30" y="285" font-size="15" font-weight="400" fill="#486677" text-anchor="start">5</text>
+<text x="63" y="285" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J6</text>
+<rect x="95" y="272" width="191.15" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="285" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-63.72°</text>
+<text x="30" y="315" font-size="15" font-weight="400" fill="#486677" text-anchor="start">6</text>
+<text x="63" y="315" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J5</text>
+<rect x="95" y="302" width="165.83" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="315" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-55.28°</text>
+<text x="30" y="345" font-size="15" font-weight="400" fill="#486677" text-anchor="start">7</text>
+<text x="63" y="345" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J3</text>
+<rect x="95" y="332" width="279.02" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="345" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-93.01°</text>
+<text x="30" y="375" font-size="15" font-weight="400" fill="#486677" text-anchor="start">8</text>
+<text x="63" y="375" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J4</text>
+<rect x="95" y="362" width="274.78" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="375" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-91.59°</text>
+<text x="30" y="405" font-size="15" font-weight="400" fill="#486677" text-anchor="start">9</text>
+<text x="63" y="405" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J1</text>
+<rect x="95" y="392" width="11.25" height="16" fill="#547aa3" rx="3"/>
+<text x="498" y="405" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-3.75°</text>
+<text x="560" y="104" font-size="18" font-weight="650" fill="#007965" text-anchor="start">Best path   ·   IK attempt 20   ·   66.29 ms</text>
+<text x="560" y="130" font-size="16" font-weight="600" fill="#143446" text-anchor="start">7 commands     268.42° total     0.025 mm error</text>
+<text x="560" y="165" font-size="15" font-weight="400" fill="#486677" text-anchor="start">1</text>
+<text x="593" y="165" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J1</text>
+<rect x="625" y="152" width="92.65" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="165" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-30.88°</text>
+<text x="560" y="195" font-size="15" font-weight="400" fill="#486677" text-anchor="start">2</text>
+<text x="593" y="195" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J2</text>
+<rect x="625" y="182" width="13.38" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="195" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-4.46°</text>
+<text x="560" y="225" font-size="15" font-weight="400" fill="#486677" text-anchor="start">3</text>
+<text x="593" y="225" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J3</text>
+<rect x="625" y="212" width="241.81" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="225" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-80.60°</text>
+<text x="560" y="255" font-size="15" font-weight="400" fill="#486677" text-anchor="start">4</text>
+<text x="593" y="255" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J4</text>
+<rect x="625" y="242" width="252.19" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="255" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-84.06°</text>
+<text x="560" y="285" font-size="15" font-weight="400" fill="#486677" text-anchor="start">5</text>
+<text x="593" y="285" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J5</text>
+<rect x="625" y="272" width="65.80" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="285" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-21.93°</text>
+<text x="560" y="315" font-size="15" font-weight="400" fill="#486677" text-anchor="start">6</text>
+<text x="593" y="315" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J6</text>
+<rect x="625" y="302" width="136.35" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="315" font-size="15" font-weight="400" fill="#143446" text-anchor="end">-45.45°</text>
+<text x="560" y="345" font-size="15" font-weight="400" fill="#486677" text-anchor="start">7</text>
+<text x="593" y="345" font-size="15" font-weight="650" fill="#143446" text-anchor="start">J7</text>
+<rect x="625" y="332" width="3.08" height="16" fill="#007965" rx="3"/>
+<text x="1028" y="345" font-size="15" font-weight="400" fill="#143446" text-anchor="end">+1.03°</text>
+<path d="M30 426 H1050" stroke="#d8e1e6"/>
+<text x="30" y="459" font-size="16" font-weight="400" fill="#486677" text-anchor="start">Signed labels indicate direction. The first plan moves J1 three times. The new endpoint lets each joint move once.</text>
+</g></svg>

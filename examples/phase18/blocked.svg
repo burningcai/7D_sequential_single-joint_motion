@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 545" role="img">
+<title>Phase 18. Budget sensitivity and paired travel savings on blocked scenes</title>
+<rect width="1100" height="545" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#172f44">
+<text x="37" y="38" font-size="23" font-weight="650" text-anchor="start" fill="#172f44">Blocked scenes   /   72 fixed joint targets</text>
+<text x="37" y="67" font-size="16" font-weight="400" text-anchor="start" fill="#172f44">Panda, iiwa and UR5e   ·   24 scenes per robot   ·   native collision geometry</text>
+<path d="M37 87 L1060 87" stroke="#dbe4ec" stroke-width="1"/>
+<text x="37" y="122" font-size="18" font-weight="650" text-anchor="start" fill="#172f44">A    Verified plans by time budget</text>
+<text x="564" y="122" font-size="18" font-weight="650" text-anchor="start" fill="#172f44">B    Travel saved versus RRT-Connect</text>
+<text x="564" y="148" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">Paired difference in degrees with 95% bootstrap interval</text>
+<path d="M42 151 L59 151" stroke="#8c470f" stroke-width="4"/>
+<text x="65" y="156" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">Continuous, cold</text>
+<path d="M224 151 L241 151" stroke="#116c9a" stroke-width="4"/>
+<text x="247" y="156" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">RRT-Connect</text>
+<path d="M365 151 L382 151" stroke="#00755b" stroke-width="4"/>
+<text x="388" y="156" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">Continuous, warm</text>
+<path d="M73 430.0 L507 430.0" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="435.0" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">0</text>
+<path d="M73 389.56 L507 389.56" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="394.56" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">12</text>
+<path d="M73 349.12 L507 349.12" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="354.12" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">24</text>
+<path d="M73 308.68 L507 308.68" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="313.68" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">36</text>
+<path d="M73 268.24 L507 268.24" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="273.24" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">48</text>
+<path d="M73 227.79999999999998 L507 227.79999999999998" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="232.79999999999998" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">60</text>
+<path d="M73 187.35999999999999 L507 187.35999999999999" stroke="#dbe4ec" stroke-width="1"/>
+<text x="62" y="192.35999999999999" font-size="14" font-weight="400" text-anchor="end" fill="#172f44">72</text>
+<text x="145" y="455" font-size="15" font-weight="600" text-anchor="middle" fill="#172f44">50 ms</text>
+<rect x="90" y="362.6" width="32" height="67.4" fill="#8c470f"><title>Continuous, cold at 50 ms: [20]</title></rect>
+<text x="106" y="354.6" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">20</text>
+<rect x="129" y="237.91" width="32" height="192.09" fill="#116c9a"><title>RRT-Connect at 50 ms: [57]</title></rect>
+<text x="145" y="229.91" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">57</text>
+<rect x="168" y="274.98" width="32" height="155.02" fill="#00755b"><title>Continuous, warm at 50 ms: [46]</title></rect>
+<text x="184" y="266.98" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">46</text>
+<text x="290" y="455" font-size="15" font-weight="600" text-anchor="middle" fill="#172f44">200 ms</text>
+<rect x="235" y="270.4866666666667" width="32" height="159.51333333333335" fill="#8c470f"><title>Continuous, cold at 200 ms: [47, 48, 47]</title></rect>
+<text x="251" y="262.4866666666667" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">47.3</text>
+<rect x="274" y="227.79999999999998" width="32" height="202.20000000000002" fill="#116c9a"><title>RRT-Connect at 200 ms: [60, 60, 60]</title></rect>
+<text x="290" y="219.79999999999998" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">60</text>
+<rect x="313" y="217.69" width="32" height="212.31" fill="#00755b"><title>Continuous, warm at 200 ms: [63, 63, 63]</title></rect>
+<text x="329" y="209.69" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">63</text>
+<text x="435" y="455" font-size="15" font-weight="600" text-anchor="middle" fill="#172f44">500 ms</text>
+<rect x="380" y="244.65" width="32" height="185.35" fill="#8c470f"><title>Continuous, cold at 500 ms: [55]</title></rect>
+<text x="396" y="236.65" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">55</text>
+<rect x="419" y="217.69" width="32" height="212.31" fill="#116c9a"><title>RRT-Connect at 500 ms: [63]</title></rect>
+<text x="435" y="209.69" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">63</text>
+<rect x="458" y="217.69" width="32" height="212.31" fill="#00755b"><title>Continuous, warm at 500 ms: [63]</title></rect>
+<text x="474" y="209.69" font-size="14" font-weight="600" text-anchor="middle" fill="#172f44">63</text>
+<path d="M674.0 185 L674.0 430" stroke="#dbe4ec" stroke-width="1"/>
+<text x="674.0" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#172f44">0°</text>
+<path d="M768.0 185 L768.0 430" stroke="#dbe4ec" stroke-width="1"/>
+<text x="768.0" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#172f44">50°</text>
+<path d="M862.0 185 L862.0 430" stroke="#dbe4ec" stroke-width="1"/>
+<text x="862.0" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#172f44">100°</text>
+<path d="M956.0 185 L956.0 430" stroke="#dbe4ec" stroke-width="1"/>
+<text x="956.0" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#172f44">150°</text>
+<path d="M1050.0 185 L1050.0 430" stroke="#dbe4ec" stroke-width="1"/>
+<text x="1050.0" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#172f44">200°</text>
+<text x="564" y="222" font-size="16" font-weight="600" text-anchor="start" fill="#172f44">50 ms</text>
+<text x="564" y="242" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">n = 44</text>
+<path d="M832.3790159317737 225 L950.4233359357818 225" stroke="#00755b" stroke-width="3"/>
+<circle cx="888.4204767936396" cy="225" r="6" fill="#00755b"/>
+<text x="888.4204767936396" y="211" font-size="16" font-weight="600" text-anchor="middle" fill="#00755b">114.1°</text>
+<text x="564" y="302" font-size="16" font-weight="600" text-anchor="start" fill="#172f44">200 ms</text>
+<text x="564" y="322" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">n = 59</text>
+<path d="M872.5951748791831 305 L975.316853541246 305" stroke="#00755b" stroke-width="3"/>
+<circle cx="921.3478890759989" cy="305" r="6" fill="#00755b"/>
+<text x="921.3478890759989" y="291" font-size="16" font-weight="600" text-anchor="middle" fill="#00755b">131.6°</text>
+<text x="564" y="382" font-size="16" font-weight="600" text-anchor="start" fill="#172f44">500 ms</text>
+<text x="564" y="402" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">n = 61</text>
+<path d="M888.786798529371 385 L995.1156833943223 385" stroke="#00755b" stroke-width="3"/>
+<circle cx="940.5803769500666" cy="385" r="6" fill="#00755b"/>
+<text x="940.5803769500666" y="371" font-size="16" font-weight="600" text-anchor="middle" fill="#00755b">141.8°</text>
+<path d="M37 477 L1060 477" stroke="#dbe4ec" stroke-width="1"/>
+<text x="37" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">A   Mean count across three runs at 200 ms. Other budgets use one run each.</text>
+<text x="37" y="525" font-size="14" font-weight="400" text-anchor="start" fill="#172f44">B   Warm search and RRT must both succeed in every run at that budget. The paired cases vary by budget.</text>
+</g></svg>

@@ -18,17 +18,19 @@ class Collision(RuntimeError):
 class Arm:
     """Ideal position controller. Inactive joint coordinates are held exactly."""
 
-    def __init__(self, speed: float = 90.0, *, model=None):
+    def __init__(self, speed: float = 90.0, *, model=None, home=None):
         if not np.isfinite(speed) or not 0 < speed <= 100:
             raise ValueError("speed must be in (0, 100] deg/s")
         self.model = mj.MjModel.from_xml_path(str(MODEL)) if model is None else model
         self.data = mj.MjData(self.model)
         self._probe = mj.MjData(self.model)
+        self.meter = None
         self.speed = speed
         self.limits = np.rad2deg(self.model.jnt_range)
         self._tcp = self.model.site("tcp").id
         self._goal = int(self.model.body("goal").mocapid[0])
         self._ball = int(self.model.body("obstacle").mocapid[0])
+        self.home = np.zeros(self.model.nq) if home is None else np.array(home, float)
         self.reset()
 
     @property
@@ -47,16 +49,21 @@ class Arm:
     def goal(self):
         return self.data.mocap_pos[self._goal].copy()
 
+    def _validate_joint(self, joint):
+        if isinstance(joint, bool) or not isinstance(joint, Integral) or not 1 <= joint <= self.model.nq:
+            raise ValueError(f"Joint index must be 1..{self.model.nq}, got {joint}")
+
     def _validate(self, joint, target):
-        if isinstance(joint, bool) or not isinstance(joint, Integral) or not 1 <= joint <= 7:
-            raise ValueError(f"Joint index must be 1..7, got {joint}")
+        self._validate_joint(joint)
         lo, hi = self.limits[joint - 1]
         if not np.isfinite(target) or not lo <= target <= hi:
             raise ValueError(f"J{joint}: {target} outside [{lo:g}, {hi:g}] degrees")
 
-    def reset(self, angles=(0,) * 7, goal=(0, 0, -2), obstacle=(0, 0, -3)):
-        if np.shape(angles) != (7,):
-            raise ValueError("Expected seven joint angles")
+    def reset(self, angles=None, goal=(0, 0, -2), obstacle=(0, 0, -3)):
+        if angles is None:
+            angles = self.home
+        if np.shape(angles) != (self.model.nq,):
+            raise ValueError(f"Expected {self.model.nq} joint angles")
         for joint, value in enumerate(angles, 1):
             self._validate(joint, value)
         for xyz in (goal, obstacle):
@@ -74,6 +81,12 @@ class Arm:
         start = self.data.qpos[joint - 1]
         end = np.deg2rad(target)
         return start, end, self._count(start, end)
+
+    def check_position(self, data):
+        """Run a contact query, optionally charging the active planner's budget."""
+        if self.meter is not None:
+            self.meter.check()
+        mj.mj_fwdPosition(self.model, data)
 
     def _count(self, start, end):
         step = np.deg2rad(self.speed * self.model.opt.timestep)
@@ -98,7 +111,7 @@ class Arm:
         start, end = qpos[joint-1], np.deg2rad(target)
         for angle in self._samples(start, end, self._count(start, end)):
             probe.qpos[joint - 1] = angle
-            mj.mj_fwdPosition(self.model, probe)
+            self.check_position(probe)
             if probe.ncon:
                 return False
         return True
@@ -120,7 +133,7 @@ class Arm:
                 for angle in self._samples(start, end, count):
                     previous = d.qpos[i]
                     d.qpos[i] = angle
-                    mj.mj_fwdPosition(m, d)
+                    self.check_position(d)
                     if d.ncon:
                         a, b = d.contact[0].geom
                         message = f"J{joint}: {m.geom(a).name} touches {m.geom(b).name}"

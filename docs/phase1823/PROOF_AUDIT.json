@@ -1,0 +1,61 @@
+{
+  "audit_skill": "proof-checker",
+  "verdict": "WARN",
+  "reason_code": "same_family_provisional",
+  "summary": "Conditional real-arithmetic result supported. Numerical implementation outside formal assurance.",
+  "audited_input_hashes": {
+    "docs/phase1823.md": "sha256:7597c8802f7b9b2d84789762e9ea1fd3ea2f83b8e5f0a78b91a18cc6b911cc75",
+    "docs/phase1822.md": "sha256:0bbdb25c9729447132440e0f31f4a1ee21e9cc389ff75de1e78eb434402c6182",
+    "arm7/triples1812.py": "sha256:8ba5d7e338e80aa9992ad7f5a0537ce99b8c80deddd17c709bdd0483aa5ce50b",
+    "arm7/boxes187.py": "sha256:592fc00e301d82cf24deaa42b3b9bc0895ec6aeff76c2bae27fe515a61e4a471",
+    "arm7/sparse1811.py": "sha256:9b558658eb4e3a310c28b1ff5ce0ed4c4e586460d2373641346de0523e4d36b0",
+    "arm7/native_arc175.py": "sha256:fb912cd4d44b38d662db33a719f538a9449b670ed52a4c50f7dd972a81454ab5",
+    "arm7/intervals.py": "sha256:6b0bd7c821dbb02b654aac031647d6968cc96bc33e8a688a0ea71f9a09d2b6f6",
+    "arm7/witness15.py": "sha256:a3e634de3bc8d43e4a7333daecff32a0fb43b9cd9acf1022e787db015c0b5c43",
+    "arm7/native17.py": "sha256:f13325851db1919eae0431f1dda0b69c026f43efbf274af643b405d5013c2b66",
+    "arm7/phase175.py": "sha256:0b113a7deb86d02d07cbe8d06f331e9047aaf4f4c0539c668abbc15e51e77985",
+    "arm7/audit1822.py": "sha256:57184342cdbc37170e576eab956bf629ec684cac7321c96025436ce2b8f2a07d",
+    "arm7/phase1823.py": "sha256:e3627d7b2bb425002ab565f67013847f57657b6ba6f7d1ffba21a7d0fdfe11f8",
+    "examples/phase1823/summary.json": "sha256:1dcf83ec8389007027748406f496d679fbbb309e1cc4ee343b2d36fb4364d0e1"
+  },
+  "trace_path": "docs/phase1823/reviews.md",
+  "thread_id": "/root/proof23c",
+  "executor_model": "GPT-6 Codex",
+  "executor_family": "openai",
+  "reviewer_model": "native Codex (exact variant unconfirmed)",
+  "reviewer_family": "openai",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "reviewer_reasoning": "ultra",
+  "generated_at": "2026-12-27T16:58:18.213659+00:00",
+  "details": {
+    "theorems_audited": 1,
+    "lemmas_audited": 4,
+    "issues": [
+      {
+        "id": "L3-H1",
+        "severity": "MAJOR",
+        "category": "domain",
+        "location": "docs/phase1823.md H1",
+        "note": "Bound the angular width by one turn.",
+        "status": "resolved"
+      },
+      {
+        "id": "L4-H3",
+        "severity": "MAJOR",
+        "category": "assumption",
+        "location": "docs/phase1823.md H3",
+        "note": "Specify trusted predicates for singleton and invariant contacts.",
+        "status": "resolved"
+      },
+      {
+        "id": "T1-FP",
+        "severity": "MINOR",
+        "category": "scope",
+        "location": "docs/phase1823.md section 7",
+        "note": "No directed rounding or standalone proof trees.",
+        "status": "scope limitation"
+      }
+    ]
+  }
+}

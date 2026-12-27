@@ -1,0 +1,816 @@
+[
+  {
+    "seed": 12000397,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 73.9154938716762
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 115.94241655533274
+    }
+  },
+  {
+    "seed": 11000294,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 124.63839636972997
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 129.75802481289503
+    }
+  },
+  {
+    "seed": 11000336,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 135.55567960764532
+    },
+    "rrt": {
+      "commands": 8,
+      "rotation_deg": 135.55567960764535
+    }
+  },
+  {
+    "seed": 11000355,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 134.70228523872743
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 170.70228523872746
+    }
+  },
+  {
+    "seed": 12000306,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 158.16019351004482
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 171.32247736008844
+    }
+  },
+  {
+    "seed": 11000081,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 119.21344131502303
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 171.6824975033636
+    }
+  },
+  {
+    "seed": 11000121,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 104.72481867507732
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 192.31086645123867
+    }
+  },
+  {
+    "seed": 11000385,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 174.15256485039052
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 193.71752981949712
+    }
+  },
+  {
+    "seed": 12000094,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 94.42634564312529
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 193.80134564312527
+    }
+  },
+  {
+    "seed": 12000203,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 180.49156347100563
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 194.05550252504756
+    }
+  },
+  {
+    "seed": 11000251,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 150.27810719713895
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 197.81463766030583
+    }
+  },
+  {
+    "seed": 11000266,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 174.39683157548365
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 206.21086427106326
+    }
+  },
+  {
+    "seed": 12000135,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 113.33837196251629
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 214.2133719625163
+    }
+  },
+  {
+    "seed": 12000327,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 128.67630004671446
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 219.14505004671443
+    }
+  },
+  {
+    "seed": 11000326,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 168.2374972713719
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 219.3312472713719
+    }
+  },
+  {
+    "seed": 12000163,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 175.3981659339439
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 221.63511712481312
+    }
+  },
+  {
+    "seed": 11000034,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 212.60789766534006
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 224.23704188911555
+    }
+  },
+  {
+    "seed": 11000218,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 188.89804081090216
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 229.3980408109021
+    }
+  },
+  {
+    "seed": 12000319,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 132.79749125054704
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 229.69801844860459
+    }
+  },
+  {
+    "seed": 12000309,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 83.79372469091841
+    },
+    "rrt": {
+      "commands": 13,
+      "rotation_deg": 231.16841979806026
+    }
+  },
+  {
+    "seed": 11000372,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 133.43816309641204
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 234.313163096412
+    }
+  },
+  {
+    "seed": 12000029,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 210.7204053239844
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 234.46942404119267
+    }
+  },
+  {
+    "seed": 12000081,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 126.13401760130984
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 236.62410317854685
+    }
+  },
+  {
+    "seed": 12000112,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 146.34957652030437
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 238.06808156542624
+    }
+  },
+  {
+    "seed": 12000268,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 205.27093780719525
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 240.1146878071952
+    }
+  },
+  {
+    "seed": 11000297,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 229.39646958686652
+    },
+    "rrt": {
+      "commands": 9,
+      "rotation_deg": 243.45896958686654
+    }
+  },
+  {
+    "seed": 12000129,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 137.43454889204457
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 256.0645587770591
+    }
+  },
+  {
+    "seed": 12000074,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 105.91046337679823
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 260.86326380961884
+    }
+  },
+  {
+    "seed": 11000022,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 151.02558064368756
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 261.6505806436876
+    }
+  },
+  {
+    "seed": 12000241,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 111.84408866939194
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 268.30413111547296
+    }
+  },
+  {
+    "seed": 12000208,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 119.78042936749398
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 269.3942491538635
+    }
+  },
+  {
+    "seed": 12000032,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 124.78802286292625
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 270.7814299790258
+    }
+  },
+  {
+    "seed": 12000287,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 112.79158295890119
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 271.79158295890124
+    }
+  },
+  {
+    "seed": 11000110,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 216.64991736522583
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 276.6499173652258
+    }
+  },
+  {
+    "seed": 11000044,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 221.46132518790043
+    },
+    "rrt": {
+      "commands": 10,
+      "rotation_deg": 281.4613251879004
+    }
+  },
+  {
+    "seed": 11000191,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 173.67578890117315
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 284.49711680800004
+    }
+  },
+  {
+    "seed": 12000131,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 124.03726797043294
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 284.53726797043294
+    }
+  },
+  {
+    "seed": 12000230,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 135.81913650903496
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 295.037886509035
+    }
+  },
+  {
+    "seed": 11000186,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 186.3754645855486
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 295.5894228311788
+    }
+  },
+  {
+    "seed": 11000112,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 128.4389951744604
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 299.5746300363527
+    }
+  },
+  {
+    "seed": 12000371,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 137.89145260226488
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 300.64145260226485
+    }
+  },
+  {
+    "seed": 11000032,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 102.35107475107895
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 301.22392018014074
+    }
+  },
+  {
+    "seed": 12000048,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 133.70253216801768
+    },
+    "rrt": {
+      "commands": 12,
+      "rotation_deg": 306.1700354378947
+    }
+  },
+  {
+    "seed": 11000346,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 153.0499969928694
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 311.9038794930553
+    }
+  },
+  {
+    "seed": 12000126,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 91.15970424831478
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 318.40960944736497
+    }
+  },
+  {
+    "seed": 11000229,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 148.9994673174239
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 319.30246853972085
+    }
+  },
+  {
+    "seed": 12000310,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 163.07058956371424
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 324.32058956371424
+    }
+  },
+  {
+    "seed": 12000104,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 87.72906526750474
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 324.40855320442597
+    }
+  },
+  {
+    "seed": 11000005,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 91.39176519589785
+    },
+    "rrt": {
+      "commands": 11,
+      "rotation_deg": 326.6452030474661
+    }
+  },
+  {
+    "seed": 11000074,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 133.77716567989475
+    },
+    "rrt": {
+      "commands": 16,
+      "rotation_deg": 330.0424896555424
+    }
+  },
+  {
+    "seed": 11000278,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 143.51247473461808
+    },
+    "rrt": {
+      "commands": 15,
+      "rotation_deg": 343.2377564827304
+    }
+  },
+  {
+    "seed": 11000127,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 127.89069918382799
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 345.8956082216074
+    }
+  },
+  {
+    "seed": 12000098,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 121.20717875642904
+    },
+    "rrt": {
+      "commands": 15,
+      "rotation_deg": 347.4368497972604
+    }
+  },
+  {
+    "seed": 12000390,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 80.40000518144731
+    },
+    "rrt": {
+      "commands": 15,
+      "rotation_deg": 356.7750051814474
+    }
+  },
+  {
+    "seed": 12000072,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 131.73624707113902
+    },
+    "rrt": {
+      "commands": 17,
+      "rotation_deg": 357.486247071139
+    }
+  },
+  {
+    "seed": 11000054,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 150.56587193939572
+    },
+    "rrt": {
+      "commands": 15,
+      "rotation_deg": 362.73279569402325
+    }
+  },
+  {
+    "seed": 12000192,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 99.22776742140226
+    },
+    "rrt": {
+      "commands": 14,
+      "rotation_deg": 364.3377653862873
+    }
+  },
+  {
+    "seed": 12000356,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 168.1816656997002
+    },
+    "rrt": {
+      "commands": 17,
+      "rotation_deg": 388.1785019566255
+    }
+  },
+  {
+    "seed": 12000059,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 185.92832894842905
+    },
+    "rrt": {
+      "commands": 17,
+      "rotation_deg": 425.17832894842905
+    }
+  },
+  {
+    "seed": 12000286,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 133.03548685934274
+    },
+    "rrt": {
+      "commands": 18,
+      "rotation_deg": 430.8666515882823
+    }
+  },
+  {
+    "seed": 12000373,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 98.63045743037074
+    },
+    "rrt": {
+      "commands": 16,
+      "rotation_deg": 430.9402471101383
+    }
+  },
+  {
+    "seed": 12000344,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 170.45818328802775
+    },
+    "rrt": {
+      "commands": 16,
+      "rotation_deg": 454.9353392518989
+    }
+  },
+  {
+    "seed": 12000132,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 204.27437752585146
+    },
+    "rrt": {
+      "commands": 15,
+      "rotation_deg": 467.08687752585143
+    }
+  },
+  {
+    "seed": 11000274,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 187.07147418658855
+    },
+    "rrt": {
+      "commands": 13,
+      "rotation_deg": 473.70295160037693
+    }
+  },
+  {
+    "seed": 11000082,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 197.92993313128292
+    },
+    "rrt": {
+      "commands": 20,
+      "rotation_deg": 484.8049331312829
+    }
+  },
+  {
+    "seed": 11000230,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 179.3835052812883
+    },
+    "rrt": {
+      "commands": 23,
+      "rotation_deg": 530.9082115594424
+    }
+  },
+  {
+    "seed": 11000306,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 207.78583735363446
+    },
+    "rrt": {
+      "commands": 18,
+      "rotation_deg": 532.6831038594696
+    }
+  },
+  {
+    "seed": 12000055,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 139.8292893280012
+    },
+    "rrt": {
+      "commands": 21,
+      "rotation_deg": 558.1032648059997
+    }
+  },
+  {
+    "seed": 11000060,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 174.59283234498213
+    },
+    "rrt": {
+      "commands": 21,
+      "rotation_deg": 587.8428323449822
+    }
+  },
+  {
+    "seed": 11000147,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 157.40735636108812
+    },
+    "rrt": {
+      "commands": 20,
+      "rotation_deg": 600.704583996586
+    }
+  },
+  {
+    "seed": 11000163,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 129.93641480413373
+    },
+    "rrt": {
+      "commands": 21,
+      "rotation_deg": 630.1744065646614
+    }
+  },
+  {
+    "seed": 11000146,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 191.00300755666086
+    },
+    "rrt": {
+      "commands": 24,
+      "rotation_deg": 682.6470638301968
+    }
+  },
+  {
+    "seed": 12000190,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 180.1359159858349
+    },
+    "rrt": {
+      "commands": 22,
+      "rotation_deg": 704.760915985835
+    }
+  },
+  {
+    "seed": 11000371,
+    "any": {
+      "commands": 8,
+      "rotation_deg": 202.460566185117
+    },
+    "rrt": {
+      "commands": 27,
+      "rotation_deg": 781.8077597513665
+    }
+  }
+]

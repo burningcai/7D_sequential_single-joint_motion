@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "speed": 90.0,
+    "acceleration": 360.0,
+    "delay": 0.05
+  },
+  "workers": 4,
+  "inputs": {
+    "config.json": "ba5b94a5a6ac0f6da3cfc6521661908d7c360a3676350fd154d373079b008835",
+    "travel.jsonl": "931728d8564815f7e55fa1176727ee89dc0f653452e82d4ffd99c20f606be112"
+  },
+  "code": {
+    "timing1813": "6d268600fa69bafd24b890bcb9d0f8b92b43a23f42d6d46bc47fd793a496d6c7",
+    "pareto1813": "19fbf3264250a5920dd5a6e4b364420eb112d8e1ba73d4fd899b9799c85ed979",
+    "phase1813": "ff9199784ed7d67554bb68a45f10c0440fc9afa166afbf22a609b4ba82fde96e",
+    "audit1812": "25dd0c86a9c3d45f04f90435595881ebe49f184aa99dbdaac1ffecdc0900ec24",
+    "ik": "298cb604ab60f921aa7360e3096be8664d1550a09e3263dc0675723796c76a7f",
+    "anytime189": "2b350760bd89b54448a39ea321a378b64c3d76ce28696ed6d4176e50e4f61a9c",
+    "controller": "ed96e27c23b736f17caa95c7cf9a427ee81915e66df66aecc86bab128c070ac9",
+    "compare13": "7bbf08c60d11a0fc63844deb664329b889730cfdd9faab40190e84d0ca02a619",
+    "sets175": "f2e2624937aedea57cfd290cf195ac1434c3f93775d31e16990b61d6403dd8aa",
+    "audit175": "118aa4fe3bcecedca3922209dc50f79b817054139a34b4f0e32020727eef72e0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "results": {
+    "cases": 11,
+    "k2": 10,
+    "allocations": 206,
+    "bounded": 11,
+    "changed": 7,
+    "mean_saved_deg": 21.112646762044665,
+    "median_saved_deg": 6.284789506214935,
+    "strict_improvements": 7,
+    "median_search_ms": 4351.461800000038,
+    "max_error_mm": 0.9569184919881337,
+    "cells": 18764,
+    "checks": 2005069
+  },
+  "ms": 90000,
+  "audit_ms": 30000,
+  "workers": 4,
+  "max_cells": 50000,
+  "width_deg": 0.002,
+  "epsilon_deg": 0.5,
+  "inputs": {
+    "examples/phase175/dev.jsonl": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+    "examples/phase186/summary.json": "721cfaee7867a2ee1d24109cc39d37ce5e8feec1cc8ddc7f09a8ef0a6291f202",
+    "examples/phase186/audit.json": "09182930dbe61453c7df0011148957f541d956b0a5307c9c2acf3c1916abce3d",
+    "examples/phase187/episodes.jsonl": "5f8c811f334ca64a355388652a139dbdd3535260cb2b2fd8bd5fb2edb56aa63d",
+    "examples/phase187/summary.json": "3fa46ee48eaae235e7f583daa4514edf71f5801a9dac804af427cfbda125f50b"
+  },
+  "log_sha256": "35f5acd4e7c552c05f4b3e250d199878c4be0a92f7c1512f4318079c3c6c291d",
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5",
+  "deep_probes": true
+}

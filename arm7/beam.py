@@ -50,9 +50,10 @@ def candidates(arm, logits, means, step):
     best = np.clip(best, np.deg2rad(np.maximum(lo-q, -55)), np.deg2rad(np.minimum(hi-q, 55)))
     error = offset-goal + radial*(np.cos(best)-1)[:, None] + tangent*np.sin(best)[:, None]
     order = np.argsort((error*error).sum(1))
-    rank = np.argsort(-logits)
-    policy = lo + (means.astype(float)+1)*.5*(hi-lo)
-    proposals = [(j, policy[j]) for j in rank[:3]]
+    rank = np.argsort(-logits) if logits is not None else order
+    policy = (lo + (means.astype(float)+1)*.5*(hi-lo)
+              if means is not None else q + np.rad2deg(best))
+    proposals = [(j, policy[j]) for j in rank[:3]] if means is not None else []
     proposals += [(j, q[j]+np.rad2deg(best[j])) for j in order[:2]]
     proposals.append((rank[0], (q[rank[0]] + policy[rank[0]])*.5))
     # Reverse or turn a different axis even when immediate distance increases.
@@ -78,7 +79,7 @@ class BeamPolicy:
     def __init__(self, env, model, depth=3, width=8, gamma=.97):
         if not env.arc or depth not in range(1, 6) or width < 1:
             raise ValueError("Use an arc policy, depth 1..5 and positive width")
-        self.env, self.model = env, model.eval()
+        self.env, self.model = env, model.eval() if model is not None else None
         self.depth, self.width, self.gamma = depth, width, gamma
         self.costs = MotionCosts()
         self.pending = []
@@ -98,14 +99,21 @@ class BeamPolicy:
         rejected = 0
         remaining = env.horizon - env.steps
         for level in range(min(remaining, self.depth)):
-            batch = torch.from_numpy(np.stack([n.obs for n in live]))
-            logits, mu, _, _ = self.model(batch)
-            joints = torch.arange(7).expand(len(live), -1)
-            means = torch.stack([self.model.bounded(batch, joints[:, i], mu[:, i])
-                                 for i in range(7)], dim=1).numpy()
+            if self.model is None:
+                logits = [None] * len(live)
+                means = [None] * len(live)
+            else:
+                batch = torch.from_numpy(np.stack([n.obs for n in live]))
+                logits, mu, _, _ = self.model(batch)
+                logits = logits.numpy()
+                joints = torch.arange(7).expand(len(live), -1)
+                means = torch.stack([self.model.bounded(batch, joints[:, i], mu[:, i])
+                                     for i in range(7)], dim=1).numpy()
             children, wins = [], []
             seen = set()
-            for parent, scores, angles in zip(live, logits.numpy(), means):
+            for parent, scores, angles in zip(live, logits, means):
+                if a.meter is not None:
+                    a.meter.expand()
                 d.qpos[:] = parent.q
                 mj.mj_fwdPosition(a.model, d)
                 actions = list(candidates(a, scores, angles, env.steps+level))
@@ -143,7 +151,8 @@ class BeamPolicy:
                 return max(wins, key=lambda n: n.reward).path, rejected
             if not children:
                 return live[0].path, rejected
-            values = self.model.value(torch.from_numpy(np.stack([n.obs for n in children]))).numpy()
+            values = (self.model.value(torch.from_numpy(np.stack([n.obs for n in children]))).numpy()
+                      if self.model is not None else np.zeros(len(children)))
             for child, value in zip(children, values):
                 child.score = child.reward + (self.gamma**(level+1)*float(value)
                                               if level+1 < remaining else 0.)

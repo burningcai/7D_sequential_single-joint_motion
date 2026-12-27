@@ -1,0 +1,382 @@
+{
+  "ms": 200.0,
+  "workers": 4,
+  "step_deg": 0.009,
+  "mujoco": "3.17.0",
+  "sha256": "0e275a02215dd96aa9ab4a2d68a4439346156d7cfc0ec515e1d2eb3b1ff7482e",
+  "results": {
+    "panda": {
+      "position": {
+        "count": 64,
+        "invalid": {
+          "start": 13
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "pass": 22,
+              "no_plan": 24,
+              "no_endpoint": 5
+            },
+            "ms": 5.744496078415406,
+            "checks": 1200.7843137254902
+          },
+          "rrt": {
+            "status": {
+              "pass": 45,
+              "no_endpoint": 5,
+              "time": 1
+            },
+            "ms": 12.054786274499444,
+            "checks": 1985.3921568627452
+          },
+          "fixed_any": {
+            "status": {
+              "pass": 41,
+              "time": 5,
+              "no_endpoint": 5
+            },
+            "ms": 75.02763529408399,
+            "checks": 17048.78431372549
+          }
+        },
+        "both": 41,
+        "paired": {
+          "rrt": {
+            "commands": 10.658536585365853,
+            "rotation_deg": 250.34683555469502
+          },
+          "fixed_any": {
+            "commands": 6.682926829268292,
+            "rotation_deg": 173.56800528769685
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "invalid": {
+          "start": 8,
+          "end": 5
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 10,
+              "pass": 1
+            },
+            "ms": 17.3539272727794,
+            "checks": 4284.090909090909
+          },
+          "rrt": {
+            "status": {
+              "time": 1,
+              "pass": 10
+            },
+            "ms": 39.480499999916155,
+            "checks": 6296.363636363636
+          },
+          "fixed_any": {
+            "status": {
+              "time": 2,
+              "pass": 9
+            },
+            "ms": 174.21528181818178,
+            "checks": 40840.0
+          }
+        },
+        "both": 9,
+        "paired": {
+          "rrt": {
+            "commands": 13.444444444444445,
+            "rotation_deg": 319.5516103035255
+          },
+          "fixed_any": {
+            "commands": 7.888888888888889,
+            "rotation_deg": 268.5238120148929
+          }
+        }
+      }
+    },
+    "iiwa": {
+      "position": {
+        "count": 64,
+        "invalid": {
+          "start": 21
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "pass": 25,
+              "no_plan": 17,
+              "no_endpoint": 1
+            },
+            "ms": 4.396132558149686,
+            "checks": 882.6976744186046
+          },
+          "rrt": {
+            "status": {
+              "pass": 42,
+              "no_endpoint": 1
+            },
+            "ms": 4.252806976722262,
+            "checks": 754.6046511627907
+          },
+          "fixed_any": {
+            "status": {
+              "pass": 39,
+              "time": 3,
+              "no_endpoint": 1
+            },
+            "ms": 62.33163488377613,
+            "checks": 14029.93023255814
+          }
+        },
+        "both": 39,
+        "paired": {
+          "rrt": {
+            "commands": 9.23076923076923,
+            "rotation_deg": 172.32170423102107
+          },
+          "fixed_any": {
+            "commands": 6.512820512820513,
+            "rotation_deg": 134.91674528420967
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "invalid": {
+          "start": 8,
+          "end": 3
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 13
+            },
+            "ms": 19.243107692301027,
+            "checks": 4426.461538461538
+          },
+          "rrt": {
+            "status": {
+              "pass": 11,
+              "time": 2
+            },
+            "ms": 44.79590769226259,
+            "checks": 6725.692307692308
+          },
+          "fixed_any": {
+            "status": {
+              "pass": 10,
+              "time": 3
+            },
+            "ms": 171.96156153841002,
+            "checks": 38547.53846153846
+          }
+        },
+        "both": 9,
+        "paired": {
+          "rrt": {
+            "commands": 16.666666666666668,
+            "rotation_deg": 445.0102099409979
+          },
+          "fixed_any": {
+            "commands": 8.0,
+            "rotation_deg": 262.4453323074617
+          }
+        }
+      }
+    },
+    "ur5e": {
+      "position": {
+        "count": 64,
+        "invalid": {
+          "start": 10
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 25,
+              "pass": 23,
+              "no_endpoint": 5,
+              "sweep": 1
+            },
+            "ms": 2.5472055555618915,
+            "checks": 554.8333333333334
+          },
+          "rrt": {
+            "status": {
+              "time": 4,
+              "pass": 45,
+              "no_endpoint": 5
+            },
+            "ms": 20.797746296247404,
+            "checks": 3717.722222222222
+          },
+          "fixed_any": {
+            "status": {
+              "time": 3,
+              "enumerated": 4,
+              "pass": 41,
+              "no_endpoint": 5,
+              "sweep": 1
+            },
+            "ms": 45.80713148149058,
+            "checks": 12769.796296296296
+          }
+        },
+        "both": 40,
+        "paired": {
+          "rrt": {
+            "commands": 8.5,
+            "rotation_deg": 193.83407465420828
+          },
+          "fixed_any": {
+            "commands": 5.6,
+            "rotation_deg": 145.38414264526696
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "invalid": {
+          "start": 7,
+          "end": 1
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 16
+            },
+            "ms": 7.7894499999899836,
+            "checks": 2177.625
+          },
+          "rrt": {
+            "status": {
+              "time": 5,
+              "pass": 10,
+              "sweep": 1
+            },
+            "ms": 80.2483999999879,
+            "checks": 13133.1875
+          },
+          "fixed_any": {
+            "status": {
+              "time": 5,
+              "pass": 11
+            },
+            "ms": 187.52628125000115,
+            "checks": 52551.0625
+          }
+        },
+        "both": 9,
+        "paired": {
+          "rrt": {
+            "commands": 15.777777777777779,
+            "rotation_deg": 480.31071221420564
+          },
+          "fixed_any": {
+            "commands": 7.0,
+            "rotation_deg": 267.3524318119471
+          }
+        }
+      }
+    },
+    "all": {
+      "position": {
+        "count": 192,
+        "invalid": {
+          "start": 44
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "pass": 70,
+              "no_plan": 66,
+              "no_endpoint": 11,
+              "sweep": 1
+            },
+            "ms": 4.186162837837597,
+            "checks": 872.6824324324324
+          },
+          "rrt": {
+            "status": {
+              "pass": 132,
+              "no_endpoint": 11,
+              "time": 5
+            },
+            "ms": 12.97799391889114,
+            "checks": 2259.864864864865
+          },
+          "fixed_any": {
+            "status": {
+              "pass": 121,
+              "time": 11,
+              "no_endpoint": 11,
+              "enumerated": 4,
+              "sweep": 1
+            },
+            "ms": 60.677397297305056,
+            "checks": 14610.432432432432
+          }
+        },
+        "both": 120,
+        "paired": {
+          "rrt": {
+            "commands": 9.475,
+            "rotation_deg": 206.15108090767208
+          },
+          "fixed_any": {
+            "commands": 6.266666666666667,
+            "rotation_deg": 151.6117249057535
+          }
+        }
+      },
+      "blocked": {
+        "count": 72,
+        "invalid": {
+          "start": 23,
+          "end": 9
+        },
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 39,
+              "pass": 1
+            },
+            "ms": 14.142120000008163,
+            "checks": 3487.775
+          },
+          "rrt": {
+            "status": {
+              "time": 8,
+              "pass": 31,
+              "sweep": 1
+            },
+            "ms": 57.51516749995744,
+            "checks": 9170.625
+          },
+          "fixed_any": {
+            "status": {
+              "time": 10,
+              "pass": 30
+            },
+            "ms": 178.8072224999837,
+            "checks": 44779.375
+          }
+        },
+        "both": 27,
+        "paired": {
+          "rrt": {
+            "commands": 15.296296296296296,
+            "rotation_deg": 414.9575108195763
+          },
+          "fixed_any": {
+            "commands": 7.62962962962963,
+            "rotation_deg": 266.1071920447672
+          }
+        }
+      }
+    }
+  }
+}

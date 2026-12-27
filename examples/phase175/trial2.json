@@ -1,0 +1,1004 @@
+{
+  "ms": 200.0,
+  "repeat": 2,
+  "workers": 4,
+  "step_deg": 0.009,
+  "resolution_deg": 1e-05,
+  "epsilon_deg": 0.5,
+  "sha256": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5",
+  "results": {
+    "panda": {
+      "position": {
+        "count": 64,
+        "methods": {
+          "fixed_any": {
+            "status": {
+              "verified": 57,
+              "no_endpoint": 4,
+              "time": 3
+            },
+            "stop": {
+              "enumerated": 9,
+              "direct": 32,
+              "time": 19,
+              "no_endpoint": 4
+            },
+            "verified": 57,
+            "mean_ms": 77.4359421874351,
+            "first_solution_ms": 16.071954385871212,
+            "mean_checks": 1267.125,
+            "mean_distance_queries": 2740.375,
+            "mean_commands": 6.578947368421052,
+            "mean_deg": 167.4475411955627,
+            "moves": 25,
+            "mid": 23,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 57,
+              "no_endpoint": 4,
+              "excluded": 2,
+              "time": 1
+            },
+            "stop": {
+              "bounded": 7,
+              "direct": 32,
+              "time": 19,
+              "no_endpoint": 4,
+              "excluded": 2
+            },
+            "verified": 57,
+            "mean_ms": 76.44959218751524,
+            "first_solution_ms": 17.206956140334864,
+            "mean_checks": 1183.03125,
+            "mean_distance_queries": 2045.390625,
+            "mean_commands": 6.578947368421052,
+            "mean_deg": 161.3533767859145,
+            "moves": 25,
+            "mid": 23,
+            "splits": 3,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 58,
+              "no_endpoint": 4,
+              "time": 2
+            },
+            "stop": {
+              "returned": 58,
+              "no_endpoint": 4,
+              "time": 2
+            },
+            "verified": 58,
+            "mean_ms": 19.206317187524746,
+            "first_solution_ms": 14.178143103467375,
+            "mean_checks": 256.703125,
+            "mean_distance_queries": 502.890625,
+            "mean_commands": 11.310344827586206,
+            "mean_deg": 266.83806233722004,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 28,
+              "verified": 32,
+              "no_endpoint": 4
+            },
+            "stop": {
+              "no_plan": 28,
+              "returned": 32,
+              "no_endpoint": 4
+            },
+            "verified": 32,
+            "mean_ms": 5.175203125048711,
+            "first_solution_ms": 2.779225000040242,
+            "mean_checks": 72.25,
+            "mean_distance_queries": 158.109375,
+            "mean_commands": 6.21875,
+            "mean_deg": 166.03133987316025,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 56,
+            "means": {
+              "rrt": {
+                "commands": 11.089285714285714,
+                "rotation_deg": 259.5151107692805
+              },
+              "warm": {
+                "commands": 6.571428571428571,
+                "rotation_deg": 160.30539833695295
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 57,
+            "means": {
+              "fixed_any": {
+                "commands": 6.578947368421052,
+                "rotation_deg": 167.4475411955627
+              },
+              "warm": {
+                "commands": 6.578947368421052,
+                "rotation_deg": 161.3533767859145
+              }
+            }
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "methods": {
+          "warm": {
+            "status": {
+              "verified": 21,
+              "time": 3
+            },
+            "stop": {
+              "time": 14,
+              "bounded": 10
+            },
+            "verified": 21,
+            "mean_ms": 149.3625583333369,
+            "first_solution_ms": 45.077842857132225,
+            "mean_checks": 2217.1666666666665,
+            "mean_distance_queries": 3763.5416666666665,
+            "mean_commands": 8.0,
+            "mean_deg": 245.60204832503695,
+            "moves": 21,
+            "mid": 21,
+            "splits": 6,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 24
+            },
+            "stop": {
+              "no_plan": 24
+            },
+            "verified": 0,
+            "mean_ms": 16.774304166801812,
+            "first_solution_ms": null,
+            "mean_checks": 200.83333333333334,
+            "mean_distance_queries": 584.5833333333334,
+            "mean_commands": null,
+            "mean_deg": null,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 22,
+              "time": 2
+            },
+            "stop": {
+              "returned": 22,
+              "time": 2
+            },
+            "verified": 22,
+            "mean_ms": 38.29064583339914,
+            "first_solution_ms": 23.57655454538458,
+            "mean_checks": 477.5833333333333,
+            "mean_distance_queries": 1170.75,
+            "mean_commands": 13.727272727272727,
+            "mean_deg": 353.5227162241493,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "fixed_any": {
+            "status": {
+              "verified": 21,
+              "time": 3
+            },
+            "stop": {
+              "time": 18,
+              "enumerated": 1,
+              "monotone_split": 5
+            },
+            "verified": 21,
+            "mean_ms": 169.9895583334031,
+            "first_solution_ms": 46.08537142857607,
+            "mean_checks": 2826.5,
+            "mean_distance_queries": 5834.875,
+            "mean_commands": 8.0,
+            "mean_deg": 254.37365419965084,
+            "moves": 21,
+            "mid": 21,
+            "splits": 5,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 21,
+            "means": {
+              "rrt": {
+                "commands": 13.619047619047619,
+                "rotation_deg": 350.1552142390745
+              },
+              "warm": {
+                "commands": 8.0,
+                "rotation_deg": 245.60204832503695
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 21,
+            "means": {
+              "fixed_any": {
+                "commands": 8.0,
+                "rotation_deg": 254.37365419965084
+              },
+              "warm": {
+                "commands": 8.0,
+                "rotation_deg": 245.60204832503695
+              }
+            }
+          }
+        }
+      }
+    },
+    "iiwa": {
+      "position": {
+        "count": 64,
+        "methods": {
+          "fixed_any": {
+            "status": {
+              "verified": 55,
+              "time": 3,
+              "no_endpoint": 5,
+              "enumerated": 1
+            },
+            "stop": {
+              "time": 13,
+              "enumerated": 9,
+              "direct": 35,
+              "no_endpoint": 5,
+              "monotone_split": 2
+            },
+            "verified": 55,
+            "mean_ms": 55.722581250023495,
+            "first_solution_ms": 8.796181818136326,
+            "mean_checks": 1157.421875,
+            "mean_distance_queries": 3819.8125,
+            "mean_commands": 6.490909090909091,
+            "mean_deg": 138.77005206402941,
+            "moves": 20,
+            "mid": 20,
+            "splits": 2,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 58,
+              "no_endpoint": 5,
+              "time": 1
+            },
+            "stop": {
+              "returned": 58,
+              "no_endpoint": 5,
+              "time": 1
+            },
+            "verified": 58,
+            "mean_ms": 11.020326562515947,
+            "first_solution_ms": 8.494920689639097,
+            "mean_checks": 190.796875,
+            "mean_distance_queries": 439.859375,
+            "mean_commands": 9.758620689655173,
+            "mean_deg": 196.3597591324924,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 56,
+              "excluded": 2,
+              "no_endpoint": 5,
+              "time": 1
+            },
+            "stop": {
+              "bounded": 20,
+              "direct": 35,
+              "excluded": 2,
+              "no_endpoint": 5,
+              "time": 2
+            },
+            "verified": 56,
+            "mean_ms": 39.88757187498493,
+            "first_solution_ms": 9.540800000016654,
+            "mean_checks": 755.4375,
+            "mean_distance_queries": 2176.03125,
+            "mean_commands": 6.5,
+            "mean_deg": 130.44879637391745,
+            "moves": 21,
+            "mid": 21,
+            "splits": 6,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 24,
+              "verified": 35,
+              "no_endpoint": 5
+            },
+            "stop": {
+              "no_plan": 24,
+              "returned": 35,
+              "no_endpoint": 5
+            },
+            "verified": 35,
+            "mean_ms": 4.601454687517048,
+            "first_solution_ms": 2.0953485714146933,
+            "mean_checks": 84.640625,
+            "mean_distance_queries": 257.3125,
+            "mean_commands": 6.085714285714285,
+            "mean_deg": 127.62430001150611,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 56,
+            "means": {
+              "rrt": {
+                "commands": 9.767857142857142,
+                "rotation_deg": 195.72839965006452
+              },
+              "warm": {
+                "commands": 6.5,
+                "rotation_deg": 130.44879637391745
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 55,
+            "means": {
+              "fixed_any": {
+                "commands": 6.490909090909091,
+                "rotation_deg": 138.77005206402941
+              },
+              "warm": {
+                "commands": 6.490909090909091,
+                "rotation_deg": 131.22316838049596
+              }
+            }
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "methods": {
+          "fixed_any": {
+            "status": {
+              "verified": 24
+            },
+            "stop": {
+              "time": 21,
+              "monotone_split": 3
+            },
+            "verified": 24,
+            "mean_ms": 179.12389166667708,
+            "first_solution_ms": 34.843629166554514,
+            "mean_checks": 3927.9166666666665,
+            "mean_distance_queries": 11254.041666666666,
+            "mean_commands": 8.0,
+            "mean_deg": 276.7698353804976,
+            "moves": 24,
+            "mid": 24,
+            "splits": 3,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 24
+            },
+            "stop": {
+              "returned": 24
+            },
+            "verified": 24,
+            "mean_ms": 8.15268750003876,
+            "first_solution_ms": 8.152583333450517,
+            "mean_checks": 155.70833333333334,
+            "mean_distance_queries": 352.25,
+            "mean_commands": 14.875,
+            "mean_deg": 381.5602298061144,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 24
+            },
+            "stop": {
+              "no_plan": 24
+            },
+            "verified": 0,
+            "mean_ms": 13.663916666738865,
+            "first_solution_ms": null,
+            "mean_checks": 242.66666666666666,
+            "mean_distance_queries": 866.6666666666666,
+            "mean_commands": null,
+            "mean_deg": null,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 24
+            },
+            "stop": {
+              "bounded": 19,
+              "time": 5
+            },
+            "verified": 24,
+            "mean_ms": 113.85101249993568,
+            "first_solution_ms": 35.988466666632725,
+            "mean_checks": 1955.5416666666667,
+            "mean_distance_queries": 5762.375,
+            "mean_commands": 8.0,
+            "mean_deg": 261.5345349617622,
+            "moves": 24,
+            "mid": 24,
+            "splits": 5,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 24,
+            "means": {
+              "rrt": {
+                "commands": 14.875,
+                "rotation_deg": 381.5602298061144
+              },
+              "warm": {
+                "commands": 8.0,
+                "rotation_deg": 261.5345349617622
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 24,
+            "means": {
+              "fixed_any": {
+                "commands": 8.0,
+                "rotation_deg": 276.7698353804976
+              },
+              "warm": {
+                "commands": 8.0,
+                "rotation_deg": 261.5345349617622
+              }
+            }
+          }
+        }
+      }
+    },
+    "ur5e": {
+      "position": {
+        "count": 64,
+        "methods": {
+          "fixed_any": {
+            "status": {
+              "verified": 55,
+              "enumerated": 3,
+              "no_endpoint": 4,
+              "time": 2
+            },
+            "stop": {
+              "direct": 33,
+              "enumerated": 16,
+              "monotone_split": 2,
+              "time": 9,
+              "no_endpoint": 4
+            },
+            "verified": 55,
+            "mean_ms": 55.218628125047076,
+            "first_solution_ms": 8.048205454592376,
+            "mean_checks": 1087.125,
+            "mean_distance_queries": 3710.25,
+            "mean_commands": 5.654545454545454,
+            "mean_deg": 164.1924237416355,
+            "moves": 22,
+            "mid": 22,
+            "splits": 2,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 55,
+              "excluded": 5,
+              "no_endpoint": 4
+            },
+            "stop": {
+              "direct": 33,
+              "time": 1,
+              "bounded": 21,
+              "excluded": 5,
+              "no_endpoint": 4
+            },
+            "verified": 55,
+            "mean_ms": 25.918157812483855,
+            "first_solution_ms": 8.742812727243951,
+            "mean_checks": 578.40625,
+            "mean_distance_queries": 1343.515625,
+            "mean_commands": 5.654545454545454,
+            "mean_deg": 154.48065825648425,
+            "moves": 22,
+            "mid": 22,
+            "splits": 4,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 55,
+              "time": 5,
+              "no_endpoint": 4
+            },
+            "stop": {
+              "returned": 55,
+              "time": 5,
+              "no_endpoint": 4
+            },
+            "verified": 55,
+            "mean_ms": 22.16369062497847,
+            "first_solution_ms": 7.450785454453911,
+            "mean_checks": 372.984375,
+            "mean_distance_queries": 962.96875,
+            "mean_commands": 9.745454545454546,
+            "mean_deg": 253.11001977605196,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "verified": 33,
+              "no_plan": 27,
+              "no_endpoint": 4
+            },
+            "stop": {
+              "returned": 33,
+              "no_plan": 27,
+              "no_endpoint": 4
+            },
+            "verified": 33,
+            "mean_ms": 3.569584375014756,
+            "first_solution_ms": 2.180442424298345,
+            "mean_checks": 70.40625,
+            "mean_distance_queries": 178.515625,
+            "mean_commands": 5.242424242424242,
+            "mean_deg": 145.16841911957286,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 52,
+            "means": {
+              "rrt": {
+                "commands": 9.576923076923077,
+                "rotation_deg": 248.1829378910947
+              },
+              "warm": {
+                "commands": 5.596153846153846,
+                "rotation_deg": 148.7342781828204
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 55,
+            "means": {
+              "fixed_any": {
+                "commands": 5.654545454545454,
+                "rotation_deg": 164.1924237416355
+              },
+              "warm": {
+                "commands": 5.654545454545454,
+                "rotation_deg": 154.48065825648425
+              }
+            }
+          }
+        }
+      },
+      "blocked": {
+        "count": 24,
+        "methods": {
+          "dfs": {
+            "status": {
+              "no_plan": 24
+            },
+            "stop": {
+              "no_plan": 24
+            },
+            "verified": 0,
+            "mean_ms": 8.338849999972808,
+            "first_solution_ms": null,
+            "mean_checks": 139.58333333333334,
+            "mean_distance_queries": 530.2916666666666,
+            "mean_commands": null,
+            "mean_deg": null,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 18,
+              "excluded": 6
+            },
+            "stop": {
+              "time": 2,
+              "excluded": 6,
+              "bounded": 16
+            },
+            "verified": 18,
+            "mean_ms": 78.57500416669912,
+            "first_solution_ms": 33.7538833335,
+            "mean_checks": 1856.0,
+            "mean_distance_queries": 4365.125,
+            "mean_commands": 7.0,
+            "mean_deg": 225.94963312098935,
+            "moves": 18,
+            "mid": 18,
+            "splits": 4,
+            "unknown_edges": 0
+          },
+          "fixed_any": {
+            "status": {
+              "verified": 16,
+              "time": 8
+            },
+            "stop": {
+              "time": 20,
+              "enumerated": 1,
+              "monotone_split": 3
+            },
+            "verified": 16,
+            "mean_ms": 175.38894166655913,
+            "first_solution_ms": 26.83151874998657,
+            "mean_checks": 3678.125,
+            "mean_distance_queries": 11553.041666666666,
+            "mean_commands": 7.0,
+            "mean_deg": 233.2560953445551,
+            "moves": 16,
+            "mid": 16,
+            "splits": 3,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 14,
+              "time": 10
+            },
+            "stop": {
+              "returned": 14,
+              "time": 10
+            },
+            "verified": 14,
+            "mean_ms": 93.59604583350271,
+            "first_solution_ms": 17.49054285729861,
+            "mean_checks": 1373.8333333333333,
+            "mean_distance_queries": 4284.833333333333,
+            "mean_commands": 14.214285714285714,
+            "mean_deg": 410.52343304986886,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 14,
+            "means": {
+              "rrt": {
+                "commands": 14.214285714285714,
+                "rotation_deg": 410.52343304986886
+              },
+              "warm": {
+                "commands": 7.0,
+                "rotation_deg": 219.6491237828573
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 16,
+            "means": {
+              "fixed_any": {
+                "commands": 7.0,
+                "rotation_deg": 233.2560953445551
+              },
+              "warm": {
+                "commands": 7.0,
+                "rotation_deg": 219.90216897749377
+              }
+            }
+          }
+        }
+      }
+    },
+    "all": {
+      "position": {
+        "count": 192,
+        "methods": {
+          "fixed_any": {
+            "status": {
+              "verified": 167,
+              "no_endpoint": 13,
+              "time": 8,
+              "enumerated": 4
+            },
+            "stop": {
+              "enumerated": 34,
+              "direct": 100,
+              "time": 41,
+              "no_endpoint": 13,
+              "monotone_split": 4
+            },
+            "verified": 167,
+            "mean_ms": 62.792383854168556,
+            "first_solution_ms": 11.03318982032777,
+            "mean_checks": 1170.5572916666667,
+            "mean_distance_queries": 3423.4791666666665,
+            "mean_commands": 6.245508982035928,
+            "mean_deg": 156.93081447580028,
+            "moves": 67,
+            "mid": 65,
+            "splits": 4,
+            "unknown_edges": 0
+          },
+          "warm": {
+            "status": {
+              "verified": 168,
+              "no_endpoint": 13,
+              "excluded": 9,
+              "time": 2
+            },
+            "stop": {
+              "bounded": 48,
+              "direct": 100,
+              "time": 22,
+              "no_endpoint": 13,
+              "excluded": 9
+            },
+            "verified": 168,
+            "mean_ms": 47.41844062499467,
+            "first_solution_ms": 11.880571428562126,
+            "mean_checks": 838.9583333333334,
+            "mean_distance_queries": 1854.9791666666667,
+            "mean_commands": 6.25,
+            "mean_deg": 148.8018528443044,
+            "moves": 68,
+            "mid": 66,
+            "splits": 13,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 171,
+              "no_endpoint": 13,
+              "time": 8
+            },
+            "stop": {
+              "returned": 171,
+              "no_endpoint": 13,
+              "time": 8
+            },
+            "verified": 171,
+            "mean_ms": 17.463444791673055,
+            "first_solution_ms": 10.086730409328307,
+            "mean_checks": 273.4947916666667,
+            "mean_distance_queries": 635.2395833333334,
+            "mean_commands": 10.280701754385966,
+            "mean_deg": 238.5176884966443,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 79,
+              "verified": 100,
+              "no_endpoint": 13
+            },
+            "stop": {
+              "no_plan": 79,
+              "returned": 100,
+              "no_endpoint": 13
+            },
+            "verified": 100,
+            "mean_ms": 4.448747395860171,
+            "first_solution_ms": 2.342270000026474,
+            "mean_checks": 75.765625,
+            "mean_distance_queries": 197.97916666666666,
+            "mean_commands": 5.85,
+            "mean_deg": 145.70411207289746,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 164,
+            "means": {
+              "rrt": {
+                "commands": 10.158536585365853,
+                "rotation_deg": 234.14115459646493
+              },
+              "warm": {
+                "commands": 6.237804878048781,
+                "rotation_deg": 146.4415693250939
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 167,
+            "means": {
+              "fixed_any": {
+                "commands": 6.245508982035928,
+                "rotation_deg": 156.93081447580028
+              },
+              "warm": {
+                "commands": 6.245508982035928,
+                "rotation_deg": 149.16678408282058
+              }
+            }
+          }
+        }
+      },
+      "blocked": {
+        "count": 72,
+        "methods": {
+          "warm": {
+            "status": {
+              "verified": 63,
+              "time": 3,
+              "excluded": 6
+            },
+            "stop": {
+              "time": 21,
+              "bounded": 45,
+              "excluded": 6
+            },
+            "verified": 63,
+            "mean_ms": 113.92952499999056,
+            "first_solution_ms": 38.3798063492375,
+            "mean_checks": 2009.5694444444443,
+            "mean_distance_queries": 4630.347222222223,
+            "mean_commands": 7.714285714285714,
+            "mean_deg": 246.05659127120438,
+            "moves": 63,
+            "mid": 63,
+            "splits": 15,
+            "unknown_edges": 0
+          },
+          "dfs": {
+            "status": {
+              "no_plan": 72
+            },
+            "stop": {
+              "no_plan": 72
+            },
+            "verified": 0,
+            "mean_ms": 12.925690277837829,
+            "first_solution_ms": null,
+            "mean_checks": 194.36111111111111,
+            "mean_distance_queries": 660.5138888888889,
+            "mean_commands": null,
+            "mean_deg": null,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "rrt": {
+            "status": {
+              "verified": 60,
+              "time": 12
+            },
+            "stop": {
+              "returned": 60,
+              "time": 12
+            },
+            "verified": 60,
+            "mean_ms": 46.67979305564687,
+            "first_solution_ms": 15.98689666672423,
+            "mean_checks": 669.0416666666666,
+            "mean_distance_queries": 1935.9444444444443,
+            "mean_commands": 14.3,
+            "mean_deg": 378.0378889162699,
+            "moves": 0,
+            "mid": 0,
+            "splits": 0,
+            "unknown_edges": 0
+          },
+          "fixed_any": {
+            "status": {
+              "verified": 61,
+              "time": 11
+            },
+            "stop": {
+              "time": 59,
+              "enumerated": 2,
+              "monotone_split": 11
+            },
+            "verified": 61,
+            "mean_ms": 174.83413055554644,
+            "first_solution_ms": 36.61219999995395,
+            "mean_checks": 3477.5138888888887,
+            "mean_distance_queries": 9547.319444444445,
+            "mean_commands": 7.737704918032787,
+            "mean_deg": 257.6462346366802,
+            "moves": 61,
+            "mid": 61,
+            "splits": 11,
+            "unknown_edges": 0
+          }
+        },
+        "paired_with_warm": {
+          "rrt": {
+            "both": 59,
+            "means": {
+              "rrt": {
+                "commands": 14.271186440677965,
+                "rotation_deg": 377.2547979163639
+              },
+              "warm": {
+                "commands": 7.762711864406779,
+                "rotation_deg": 245.9247387604758
+              }
+            }
+          },
+          "fixed_any": {
+            "both": 61,
+            "means": {
+              "fixed_any": {
+                "commands": 7.737704918032787,
+                "rotation_deg": 257.6462346366802
+              },
+              "warm": {
+                "commands": 7.737704918032787,
+                "rotation_deg": 245.1296156975077
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

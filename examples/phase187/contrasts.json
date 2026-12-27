@@ -1,0 +1,233 @@
+[
+  {
+    "seed": 22000020,
+    "robot": "panda",
+    "axes": [
+      4,
+      1
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 143.9887231686187,
+    "fixed_deg": [
+      143.49361554282524,
+      143.57429229792083
+    ],
+    "reorder_deg": [
+      136.37861837863898,
+      136.86922752082367
+    ],
+    "guaranteed_saving_deg": 6.624388022001568,
+    "possible_saving_deg": 7.195673919281859
+  },
+  {
+    "seed": 22000048,
+    "robot": "panda",
+    "axes": [
+      4,
+      1
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 235.8389752006646,
+    "fixed_deg": [
+      233.60145344815544,
+      234.064630125004
+    ],
+    "reorder_deg": [
+      222.98910756744652,
+      223.48489692307717
+    ],
+    "guaranteed_saving_deg": 10.116556525078266,
+    "possible_saving_deg": 11.075522557557463
+  },
+  {
+    "seed": 22050053,
+    "robot": "panda",
+    "axes": [
+      1,
+      4
+    ],
+    "commands": 9,
+    "fewer_excluded": true,
+    "original_deg": 293.3027579107202,
+    "fixed_deg": [
+      292.4923702716642,
+      292.9078368359548
+    ],
+    "reorder_deg": [
+      253.15903636438182,
+      253.62182180165635
+    ],
+    "guaranteed_saving_deg": 38.87054847000783,
+    "possible_saving_deg": 39.74880047157299
+  },
+  {
+    "seed": 22100014,
+    "robot": "iiwa",
+    "axes": [
+      1,
+      2
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 99.04767672348324,
+    "fixed_deg": [
+      98.57365254687622,
+      98.79019528277215
+    ],
+    "reorder_deg": [
+      82.74515114651308,
+      83.20601321781135
+    ],
+    "guaranteed_saving_deg": 15.367639329064872,
+    "possible_saving_deg": 16.045044136259065
+  },
+  {
+    "seed": 22100029,
+    "robot": "iiwa",
+    "axes": [
+      4,
+      1
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 205.98593715860594,
+    "fixed_deg": [
+      204.98436891151778,
+      205.4152223245682
+    ],
+    "reorder_deg": [
+      204.98436891151778,
+      205.4152223245682
+    ],
+    "guaranteed_saving_deg": 0.0,
+    "possible_saving_deg": 0.43085341305041425
+  },
+  {
+    "seed": 22100037,
+    "robot": "iiwa",
+    "axes": [
+      1,
+      1
+    ],
+    "commands": 9,
+    "fewer_excluded": false,
+    "original_deg": 234.50514261640132,
+    "fixed_deg": [
+      225.25280385466027,
+      225.71094474457243
+    ],
+    "reorder_deg": [
+      223.3529630520227,
+      223.52920126992234
+    ],
+    "guaranteed_saving_deg": 1.7236025847379324,
+    "possible_saving_deg": 2.3579816925497425
+  },
+  {
+    "seed": 22200013,
+    "robot": "ur5e",
+    "axes": [
+      1,
+      2
+    ],
+    "commands": 7,
+    "fewer_excluded": true,
+    "original_deg": 98.75881798088784,
+    "fixed_deg": [
+      98.11734851097535,
+      98.36771375662713
+    ],
+    "reorder_deg": [
+      95.71993512251086,
+      96.21744429607853
+    ],
+    "guaranteed_saving_deg": 1.8999042148968215,
+    "possible_saving_deg": 2.647778634116264
+  },
+  {
+    "seed": 22200048,
+    "robot": "ur5e",
+    "axes": [
+      1,
+      1
+    ],
+    "commands": 7,
+    "fewer_excluded": true,
+    "original_deg": 205.72559521759885,
+    "fixed_deg": [
+      205.24993200641438,
+      205.46728006916433
+    ],
+    "reorder_deg": [
+      205.24993200641438,
+      205.72559521759885
+    ],
+    "guaranteed_saving_deg": 0.0,
+    "possible_saving_deg": 0.21734806274994867
+  },
+  {
+    "seed": 22200055,
+    "robot": "ur5e",
+    "axes": [
+      2,
+      1
+    ],
+    "commands": 7,
+    "fewer_excluded": true,
+    "original_deg": 141.87365202121936,
+    "fixed_deg": [
+      140.62207811889263,
+      141.0551451884313
+    ],
+    "reorder_deg": [
+      139.05067336119808,
+      139.54502816372826
+    ],
+    "guaranteed_saving_deg": 1.0770499551643695,
+    "possible_saving_deg": 2.004471827233232
+  },
+  {
+    "seed": 22250001,
+    "robot": "ur5e",
+    "axes": [
+      1,
+      3
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 254.52181400230168,
+    "fixed_deg": [
+      252.42027883200467,
+      252.4364444871762
+    ],
+    "reorder_deg": [
+      252.42027883200467,
+      252.4364444871762
+    ],
+    "guaranteed_saving_deg": 0.0,
+    "possible_saving_deg": 0.0161656551715339
+  },
+  {
+    "seed": 22250013,
+    "robot": "ur5e",
+    "axes": [
+      1,
+      3
+    ],
+    "commands": 8,
+    "fewer_excluded": true,
+    "original_deg": 234.75141898005364,
+    "fixed_deg": [
+      234.0255623596168,
+      234.42963254485267
+    ],
+    "reorder_deg": [
+      231.02939931778587,
+      231.50397788659032
+    ],
+    "guaranteed_saving_deg": 2.521584473026479,
+    "possible_saving_deg": 3.400233227066792
+  }
+]

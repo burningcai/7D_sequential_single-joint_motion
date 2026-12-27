@@ -1,0 +1,131 @@
+{
+  "lock": "0b8a198e319fa916d30a84690b5afd0dc8984300c8c6ce315e0756a63b82b7cc",
+  "development": [
+    {
+      "seed": 22000000,
+      "robot": "panda",
+      "group": "position",
+      "rounds": 3,
+      "verified": {
+        "first64": 3,
+        "guard64": 3,
+        "sparse_direct": 3,
+        "sparse": 3
+      },
+      "bounds": {
+        "geometric": 2,
+        "continuous": 3,
+        "lower": 3,
+        "upper": 3,
+        "online": 3,
+        "offline": 3,
+        "geometric_tight": false,
+        "tight": true,
+        "online_tight": true
+      },
+      "audit": {
+        "seed": 22000000,
+        "positions": 4863,
+        "contacts": 16,
+        "blocked": 226,
+        "permutations": 1340
+      }
+    },
+    {
+      "seed": 22050013,
+      "robot": "panda",
+      "group": "blocked",
+      "rounds": 1,
+      "verified": {
+        "anytime": 1,
+        "order": 1,
+        "refined": 0,
+        "rrt_opt": 0
+      }
+    },
+    {
+      "seed": 22100000,
+      "robot": "iiwa",
+      "group": "position",
+      "rounds": 3,
+      "verified": {
+        "first64": 3,
+        "guard64": 3,
+        "sparse_direct": 3,
+        "sparse": 3
+      },
+      "bounds": {
+        "geometric": 3,
+        "continuous": 3,
+        "lower": 3,
+        "upper": 3,
+        "online": 4,
+        "offline": 3,
+        "geometric_tight": true,
+        "tight": true,
+        "online_tight": false
+      },
+      "audit": {
+        "seed": 22100000,
+        "positions": 3418,
+        "contacts": 15,
+        "blocked": 8,
+        "permutations": 48
+      }
+    },
+    {
+      "seed": 22150003,
+      "robot": "iiwa",
+      "group": "blocked",
+      "rounds": 1,
+      "verified": {
+        "anytime": 1,
+        "order": 1,
+        "refined": 1,
+        "rrt_opt": 1
+      }
+    },
+    {
+      "seed": 22200000,
+      "robot": "ur5e",
+      "group": "position",
+      "rounds": 3,
+      "verified": {
+        "first64": 3,
+        "guard64": 3,
+        "sparse_direct": 3,
+        "sparse": 3
+      },
+      "bounds": {
+        "geometric": 3,
+        "continuous": 4,
+        "lower": 4,
+        "upper": 4,
+        "online": 4,
+        "offline": null,
+        "geometric_tight": false,
+        "tight": true,
+        "online_tight": true
+      },
+      "audit": {
+        "seed": 22200000,
+        "positions": 3449,
+        "contacts": 25,
+        "blocked": 17,
+        "permutations": 102
+      }
+    },
+    {
+      "seed": 22250000,
+      "robot": "ur5e",
+      "group": "blocked",
+      "rounds": 1,
+      "verified": {
+        "anytime": 1,
+        "order": 1,
+        "refined": 1,
+        "rrt_opt": 1
+      }
+    }
+  ]
+}

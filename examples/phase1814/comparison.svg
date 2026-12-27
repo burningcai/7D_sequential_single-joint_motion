@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" role="img">
+<title>Online planning time and combined time by stopping rule</title>
+<rect width="1100" height="610" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="32" y="40" font-size="26" font-weight="650" fill="#153245" text-anchor="start">When should the planner stop?</text>
+<text x="32" y="69" font-size="15" font-weight="400" fill="#476173" text-anchor="start">Three runs per scene   /   200 ms soft cap   /   execution estimated at 90°/s, 360°/s² and 50 ms per command</text>
+<rect x="32" y="88" width="1036" height="1" fill="#d9e4eb"/>
+<text x="32" y="119" font-size="16" font-weight="650" fill="#153245" text-anchor="start">Policy</text>
+<text x="240" y="119" font-size="16" font-weight="650" fill="#396db1" text-anchor="start">Planning (ms)</text>
+<text x="540" y="119" font-size="16" font-weight="650" fill="#476173" text-anchor="start">Execution (s)</text>
+<text x="764" y="119" font-size="16" font-weight="650" fill="#007568" text-anchor="start">Planning + execution (s)</text>
+<text x="32" y="151" font-size="17" font-weight="650" fill="#153245" text-anchor="start">A    Main comparison</text>
+<text x="1068" y="151" font-size="14" font-weight="400" fill="#476173" text-anchor="end">380 of 384 scenes solved by all methods in all runs</text>
+<text x="32" y="182" font-size="15" font-weight="400" fill="#153245" text-anchor="start">First path</text>
+<rect x="240" y="171" width="20.086937434214697" height="10" fill="#396db1"/>
+<text x="484" y="182" font-size="15" font-weight="400" fill="#153245" text-anchor="end">13.0</text>
+<text x="634" y="182" font-size="15" font-weight="400" fill="#476173" text-anchor="end">3.658</text>
+<rect x="718" y="171" width="264.3065275099822" height="10" fill="#96b6b7"/>
+<text x="1068" y="182" font-size="15" font-weight="650" fill="#153245" text-anchor="end">3.671</text>
+<text x="32" y="213" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Fixed 20 ms</text>
+<rect x="240" y="202" width="50.10602442106325" height="10" fill="#396db1"/>
+<text x="484" y="213" font-size="15" font-weight="400" fill="#153245" text-anchor="end">32.3</text>
+<text x="634" y="213" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.890</text>
+<rect x="718" y="202" width="210.43252394368065" height="10" fill="#96b6b7"/>
+<text x="1068" y="213" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.923</text>
+<text x="32" y="244" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Adaptive</text>
+<rect x="240" y="233" width="73.71851870612646" height="10" fill="#396db1"/>
+<text x="484" y="244" font-size="15" font-weight="400" fill="#153245" text-anchor="end">47.6</text>
+<text x="634" y="244" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.661</text>
+<rect x="718" y="233" width="194.98377010297625" height="10" fill="#96b6b7"/>
+<text x="1068" y="244" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.708</text>
+<text x="32" y="275" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Without ranking</text>
+<rect x="240" y="264" width="73.85425710087883" height="10" fill="#396db1"/>
+<text x="484" y="275" font-size="15" font-weight="400" fill="#153245" text-anchor="end">47.6</text>
+<text x="634" y="275" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.652</text>
+<rect x="718" y="264" width="194.3876451186187" height="10" fill="#96b6b7"/>
+<text x="1068" y="275" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.700</text>
+<text x="32" y="306" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Full search</text>
+<rect x="240" y="295" width="168.8728812456173" height="10" fill="#396db1"/>
+<text x="484" y="306" font-size="15" font-weight="400" fill="#153245" text-anchor="end">109.0</text>
+<text x="634" y="306" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.573</text>
+<rect x="718" y="295" width="193.12078327212876" height="10" fill="#96b6b7"/>
+<text x="1068" y="306" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.682</text>
+<text x="32" y="337" font-size="15" font-weight="650" fill="#153245" text-anchor="start">Sparse IK</text>
+<rect x="240" y="326" width="110.84146154385401" height="10" fill="#396db1"/>
+<text x="484" y="337" font-size="15" font-weight="400" fill="#153245" text-anchor="end">71.5</text>
+<text x="634" y="337" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.600</text>
+<rect x="718" y="326" width="192.31924424518218" height="10" fill="#007568"/>
+<text x="1068" y="337" font-size="15" font-weight="650" fill="#007568" text-anchor="end">2.671</text>
+<text x="32" y="388" font-size="17" font-weight="650" fill="#153245" text-anchor="start">B    New development scenes</text>
+<text x="1068" y="388" font-size="14" font-weight="400" fill="#476173" text-anchor="end">185 of 192 scenes solved by all methods in all runs</text>
+<text x="32" y="419" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Adaptive</text>
+<rect x="240" y="408" width="77.51288175674246" height="10" fill="#396db1"/>
+<text x="484" y="419" font-size="15" font-weight="400" fill="#153245" text-anchor="end">50.0</text>
+<text x="634" y="419" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.676</text>
+<rect x="718" y="408" width="196.27533340400686" height="10" fill="#96b6b7"/>
+<text x="1068" y="419" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.726</text>
+<text x="32" y="450" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Pending detours</text>
+<rect x="240" y="439" width="115.90924045946274" height="10" fill="#396db1"/>
+<text x="484" y="450" font-size="15" font-weight="400" fill="#153245" text-anchor="end">74.8</text>
+<text x="634" y="450" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.626</text>
+<rect x="718" y="439" width="194.46999674578728" height="10" fill="#96b6b7"/>
+<text x="1068" y="450" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.701</text>
+<text x="32" y="481" font-size="15" font-weight="400" fill="#153245" text-anchor="start">Full search</text>
+<rect x="240" y="470" width="170.50957872071749" height="10" fill="#396db1"/>
+<text x="484" y="481" font-size="15" font-weight="400" fill="#153245" text-anchor="end">110.0</text>
+<text x="634" y="481" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.584</text>
+<rect x="718" y="470" width="193.9468117275777" height="10" fill="#96b6b7"/>
+<text x="1068" y="481" font-size="15" font-weight="650" fill="#153245" text-anchor="end">2.694</text>
+<text x="32" y="512" font-size="15" font-weight="650" fill="#153245" text-anchor="start">Sparse IK</text>
+<rect x="240" y="501" width="115.8808989189294" height="10" fill="#396db1"/>
+<text x="484" y="512" font-size="15" font-weight="400" fill="#153245" text-anchor="end">74.8</text>
+<text x="634" y="512" font-size="15" font-weight="400" fill="#476173" text-anchor="end">2.569</text>
+<rect x="718" y="501" width="190.38160520637047" height="10" fill="#007568"/>
+<text x="1068" y="512" font-size="15" font-weight="650" fill="#007568" text-anchor="end">2.644</text>
+<rect x="32" y="355" width="1036" height="1" fill="#d9e4eb"/>
+<rect x="32" y="536" width="1036" height="1" fill="#d9e4eb"/>
+<text x="32" y="565" font-size="15" font-weight="600" fill="#007568" text-anchor="start">Bars start at zero. Green marks the lowest mean combined time in each cohort.</text>
+<text x="32" y="589" font-size="15" font-weight="400" fill="#476173" text-anchor="start">Timing excludes model setup and offline verification. Execution times are simulated, without hardware calibration.</text>
+</g></svg>

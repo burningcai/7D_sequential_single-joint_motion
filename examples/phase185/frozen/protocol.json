@@ -1,0 +1,67 @@
+{
+  "base": 26000000,
+  "counts": {
+    "position": 128,
+    "blocked": 64
+  },
+  "methods": [
+    "rrt_opt",
+    "grid_any",
+    "warm"
+  ],
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "ms": 200,
+  "workers": 4,
+  "robots": [
+    "panda",
+    "iiwa",
+    "ur5e"
+  ],
+  "source_hashes": {
+    "arm7/audit12.py": "57650cf47c50c4fee398ef36541def7ce6c91bd8cc8175b0cfbc68cbeeabd2d7",
+    "arm7/audit175.py": "118aa4fe3bcecedca3922209dc50f79b817054139a34b4f0e32020727eef72e0",
+    "arm7/baselines.py": "652c99a22666421c274582c8f592a5c8e5b84c7cffec602d3d41b264e80118eb",
+    "arm7/compare13.py": "7bbf08c60d11a0fc63844deb664329b889730cfdd9faab40190e84d0ca02a619",
+    "arm7/controller.py": "ed96e27c23b736f17caa95c7cf9a427ee81915e66df66aecc86bab128c070ac9",
+    "arm7/ik.py": "298cb604ab60f921aa7360e3096be8664d1550a09e3263dc0675723796c76a7f",
+    "arm7/intervals.py": "6b0bd7c821dbb02b654aac031647d6968cc96bc33e8a688a0ea71f9a09d2b6f6",
+    "arm7/native17.py": "f13325851db1919eae0431f1dda0b69c026f43efbf274af643b405d5013c2b66",
+    "arm7/native_arc175.py": "fb912cd4d44b38d662db33a719f538a9449b670ed52a4c50f7dd972a81454ab5",
+    "arm7/optimize185.py": "f51917dde39567819f7897be4c2f6cb29fa3c7de0047296643cd782831e14389",
+    "arm7/phase14.py": "d58a8229fb2cf8b739c384cd9b71db1b224c352dca5d4b13057d8c5fc3e6bbb3",
+    "arm7/phase175.py": "0b113a7deb86d02d07cbe8d06f331e9047aaf4f4c0539c668abbc15e51e77985",
+    "arm7/phase18.py": "7ac165445726f40e8f13fcc23a021da1de47a3be094920e11021411e7c3bdf10",
+    "arm7/phase185.py": "b0f38a488d0a138cbc30336e87ba816c5142559a3741696983630d7052fa3c6f",
+    "arm7/propagate15.py": "0ca1984cf4233284b5b54bc37f3ecfa9d7509b164346682978bb99a0b04e0ef5",
+    "arm7/report18.py": "8f3864e0ee9daee33358e44229a8b56b5db96eb5996b5abf30154cc66f31ba22",
+    "arm7/robots17.py": "d6420f8dce74d55aa345c3919ed1052d593144cbfcb8da25227762b18d0c21a7",
+    "arm7/scene.py": "658f2770263fae1365fa97bbaabb372ec378830c7620c01aaf1ffbf0ef3faff0",
+    "arm7/sets17.py": "1193f8b80f2eb0352bca05dcb5dfc52125bc03d482b14d13395d01dc5bfdcf65",
+    "arm7/sets175.py": "f2e2624937aedea57cfd290cf195ac1434c3f93775d31e16990b61d6403dd8aa",
+    "arm7/sets185.py": "7cf1d7e5b4d19aff8762a086cd4b15eb801c37ca67fc250004e987c7951bd6a1",
+    "arm7/witness15.py": "a3e634de3bc8d43e4a7333daecff32a0fb43b9cd9acf1022e787db015c0b5c43",
+    "arm7/yield14.py": "5e77d5927cd1a4ccd21f9893eb50f7e353f19003ade52b3ee8f469885985848a",
+    "docs/phase185/protocol.md": "328c62230c1d3755d9ce817eb76c0f067fba028a50013e1b09d5299a1917143c",
+    "uv.lock": "d7ffe88659b85286cad04f3900a1dec30f2f3cc0f57595b622b5fc50160c4918",
+    "arm7/models17/franka_emika_panda/assets/link0.stl": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+    "arm7/models17/franka_emika_panda/assets/link1.stl": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2",
+    "arm7/models17/franka_emika_panda/assets/link2.stl": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+    "arm7/models17/franka_emika_panda/assets/link3.stl": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+    "arm7/models17/franka_emika_panda/assets/link4.stl": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+    "arm7/models17/franka_emika_panda/assets/link5_collision_0.obj": "3e5aa75fb13f193555c3dfb999df91d81df25006a5c3af5338297d78137c129b",
+    "arm7/models17/franka_emika_panda/assets/link5_collision_1.obj": "87cd8f621071df010f774cbde789282b8463840dfe704f8bdfa2e29be0142e15",
+    "arm7/models17/franka_emika_panda/assets/link5_collision_2.obj": "823ab6c8f7b1d79e0844fa071d82a03499ff68e34fddb1ba3451032c22736040",
+    "arm7/models17/franka_emika_panda/assets/link6.stl": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+    "arm7/models17/franka_emika_panda/assets/link7.stl": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+    "arm7/models17/franka_emika_panda/panda_nohand.xml": "f05c9674dbc6081c8f096133d8537bdd977f87ec8eeb6264a77a9295ae88af09",
+    "arm7/models17/kuka_iiwa_14/iiwa14.xml": "14f76300c04ebb55765f47819a68b1243c0122903727b3de6de2317c2f62b517",
+    "arm7/models17/universal_robots_ur5e/ur5e.xml": "2311486b7d013caa5db76d0abe46b5b235642c7baf3b91fbb7dbd93048774fa5"
+  },
+  "development": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+  "mujoco": "3.17.0",
+  "numpy": "2.5.5"
+}

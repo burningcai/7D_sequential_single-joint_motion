@@ -1,0 +1,489 @@
+{
+  "config": {
+    "oracle": false,
+    "output": "runs\\phase16\\trial1",
+    "seed": 11000074,
+    "weights": "examples\\phase16\\joint.npz",
+    "methods": [
+      "baseline",
+      "frequency",
+      "mlp",
+      "distribution",
+      "schedule"
+    ],
+    "groups": [
+      "hard",
+      "fresh"
+    ],
+    "ms": 200.0,
+    "epsilon": 0.5,
+    "repeat": 1,
+    "workers": 4
+  },
+  "report": {
+    "hard": {
+      "sha256": "8d403c99f73ba4a642555184170eb0cb1672e794f45846fd5aaf186ef11ccd28",
+      "count": 82,
+      "methods": {
+        "schedule": {
+          "status": {
+            "verified": 75,
+            "time": 2,
+            "no_endpoint": 4,
+            "excluded": 1
+          },
+          "stop": {
+            "bounded": 64,
+            "time": 13,
+            "no_endpoint": 4,
+            "excluded": 1
+          },
+          "verified": 75,
+          "mean_ms": 104.17188414633684,
+          "first_solution_ms": 31.221197333337233,
+          "mean_checks": 2119.1341463414633,
+          "mean_distance_queries": 3697.7804878048782,
+          "mean_commands": 8.0,
+          "mean_deg": 144.5496434409487,
+          "moves": 75,
+          "mid": 74,
+          "splits": 78,
+          "count_optimal": 75,
+          "bounded": 64,
+          "gaps": 4.013522433511724,
+          "max_gap": 96.7027723645021,
+          "skips": 0,
+          "nodes": 469.4878048780488,
+          "mean_to_bound_ms": 91.83036562499325,
+          "entry_ms": 17.991341025628152,
+          "initial_ms": 18.799160256426497,
+          "predict_ms": 0.3110576923203413,
+          "propagation_ms": 72.63404358973975,
+          "probes": 197.65384615384616,
+          "paired": {
+            "count": 75,
+            "schedule": {
+              "first_ms": 31.221197333337233,
+              "rotation_deg": 144.5496434409487
+            },
+            "baseline": {
+              "first_ms": 36.97057199999108,
+              "rotation_deg": 145.23640174558145
+            }
+          }
+        },
+        "distribution": {
+          "status": {
+            "verified": 75,
+            "excluded": 2,
+            "no_endpoint": 4,
+            "time": 1
+          },
+          "stop": {
+            "bounded": 64,
+            "time": 12,
+            "excluded": 2,
+            "no_endpoint": 4
+          },
+          "verified": 75,
+          "mean_ms": 104.87188902435797,
+          "first_solution_ms": 32.06709333329248,
+          "mean_checks": 2117.048780487805,
+          "mean_distance_queries": 3694.878048780488,
+          "mean_commands": 8.0,
+          "mean_deg": 144.59057793561274,
+          "moves": 75,
+          "mid": 74,
+          "splits": 78,
+          "count_optimal": 75,
+          "bounded": 64,
+          "gaps": 4.031719594624021,
+          "max_gap": 96.7027723645021,
+          "skips": 0,
+          "nodes": 468.7926829268293,
+          "mean_to_bound_ms": 92.7490187499771,
+          "entry_ms": 18.203808974354054,
+          "initial_ms": 18.995276923049413,
+          "predict_ms": 0.31129230769576494,
+          "propagation_ms": 72.96586153847201,
+          "probes": 197.85897435897436,
+          "paired": {
+            "count": 75,
+            "distribution": {
+              "first_ms": 32.06709333329248,
+              "rotation_deg": 144.59057793561274
+            },
+            "baseline": {
+              "first_ms": 36.97057199999108,
+              "rotation_deg": 145.23640174558145
+            }
+          }
+        },
+        "mlp": {
+          "status": {
+            "verified": 75,
+            "time": 2,
+            "no_endpoint": 4,
+            "excluded": 1
+          },
+          "stop": {
+            "bounded": 66,
+            "time": 11,
+            "no_endpoint": 4,
+            "excluded": 1
+          },
+          "verified": 75,
+          "mean_ms": 102.31665609753358,
+          "first_solution_ms": 28.881418666660466,
+          "mean_checks": 2008.1951219512196,
+          "mean_distance_queries": 3588.2926829268295,
+          "mean_commands": 8.0,
+          "mean_deg": 144.41061638961307,
+          "moves": 75,
+          "mid": 74,
+          "splits": 78,
+          "count_optimal": 75,
+          "bounded": 66,
+          "gaps": 3.770211586104099,
+          "max_gap": 96.7027723645021,
+          "skips": 0,
+          "nodes": 432.8292682926829,
+          "mean_to_bound_ms": 92.82929848481989,
+          "entry_ms": 17.85093974360909,
+          "initial_ms": 16.28263589740387,
+          "predict_ms": 0.30958717944975855,
+          "propagation_ms": 73.33742564101041,
+          "probes": 198.34615384615384,
+          "paired": {
+            "count": 75,
+            "mlp": {
+              "first_ms": 28.881418666660466,
+              "rotation_deg": 144.41061638961307
+            },
+            "baseline": {
+              "first_ms": 36.97057199999108,
+              "rotation_deg": 145.23640174558145
+            }
+          }
+        },
+        "baseline": {
+          "status": {
+            "verified": 75,
+            "excluded": 2,
+            "no_endpoint": 4,
+            "time": 1
+          },
+          "stop": {
+            "bounded": 64,
+            "time": 12,
+            "excluded": 2,
+            "no_endpoint": 4
+          },
+          "verified": 75,
+          "mean_ms": 109.15390365851347,
+          "first_solution_ms": 36.97057199999108,
+          "mean_checks": 2275.256097560976,
+          "mean_distance_queries": 4031.5,
+          "mean_commands": 8.0,
+          "mean_deg": 145.23640174558145,
+          "moves": 75,
+          "mid": 74,
+          "splits": 78,
+          "count_optimal": 75,
+          "bounded": 64,
+          "gaps": 4.788693843922998,
+          "max_gap": 96.7027723645021,
+          "skips": 0,
+          "nodes": 502.3170731707317,
+          "mean_to_bound_ms": 98.26981874997642,
+          "entry_ms": 17.933129487165644,
+          "initial_ms": 23.864211538448917,
+          "predict_ms": 0.0,
+          "propagation_ms": 72.86934871795216,
+          "probes": 196.96153846153845,
+          "paired": {
+            "count": 75,
+            "baseline": {
+              "first_ms": 36.97057199999108,
+              "rotation_deg": 145.23640174558145
+            }
+          }
+        },
+        "frequency": {
+          "status": {
+            "verified": 75,
+            "excluded": 2,
+            "no_endpoint": 4,
+            "time": 1
+          },
+          "stop": {
+            "bounded": 64,
+            "time": 12,
+            "excluded": 2,
+            "no_endpoint": 4
+          },
+          "verified": 75,
+          "mean_ms": 104.02483170732589,
+          "first_solution_ms": 30.66386133334163,
+          "mean_checks": 2096.878048780488,
+          "mean_distance_queries": 3670.6585365853657,
+          "mean_commands": 8.0,
+          "mean_deg": 144.49509529415258,
+          "moves": 75,
+          "mid": 74,
+          "splits": 78,
+          "count_optimal": 75,
+          "bounded": 64,
+          "gaps": 3.824712781104647,
+          "max_gap": 96.7027723645021,
+          "skips": 0,
+          "nodes": 453.8048780487805,
+          "mean_to_bound_ms": 91.69035937502201,
+          "entry_ms": 17.939724359003332,
+          "initial_ms": 17.795565384578648,
+          "predict_ms": 0.0045743589709719605,
+          "propagation_ms": 73.53688205130427,
+          "probes": 199.4102564102564,
+          "paired": {
+            "count": 75,
+            "frequency": {
+              "first_ms": 30.66386133334163,
+              "rotation_deg": 144.49509529415258
+            },
+            "baseline": {
+              "first_ms": 36.97057199999108,
+              "rotation_deg": 145.23640174558145
+            }
+          }
+        }
+      }
+    },
+    "fresh": {
+      "sha256": "77ba0faee267643ef2d94a2430c737e60e8170acbf1a8dcabf3a93eefb370190",
+      "count": 256,
+      "methods": {
+        "distribution": {
+          "status": {
+            "verified": 253,
+            "no_endpoint": 3
+          },
+          "stop": {
+            "direct": 163,
+            "bounded": 85,
+            "time": 5,
+            "no_endpoint": 3
+          },
+          "verified": 253,
+          "mean_ms": 36.780423437484444,
+          "first_solution_ms": 12.652451778640279,
+          "mean_checks": 674.4609375,
+          "mean_distance_queries": 1193.45703125,
+          "mean_commands": 7.355731225296442,
+          "mean_deg": 122.06785954015265,
+          "moves": 90,
+          "mid": 90,
+          "splits": 90,
+          "count_optimal": 253,
+          "bounded": 248,
+          "gaps": 0.8659407985319332,
+          "max_gap": 110.625,
+          "skips": 0,
+          "nodes": 149.921875,
+          "mean_to_bound_ms": 33.91731935482217,
+          "entry_ms": 18.558878888880926,
+          "initial_ms": 14.128342222203274,
+          "predict_ms": 0.3078866666530505,
+          "propagation_ms": 66.55666555556208,
+          "probes": 179.75555555555556,
+          "paired": {
+            "count": 253,
+            "distribution": {
+              "first_ms": 12.652451778640279,
+              "rotation_deg": 122.06785954015265
+            },
+            "baseline": {
+              "first_ms": 14.347809486156866,
+              "rotation_deg": 122.17627295718154
+            }
+          }
+        },
+        "frequency": {
+          "status": {
+            "verified": 253,
+            "no_endpoint": 3
+          },
+          "stop": {
+            "direct": 163,
+            "bounded": 83,
+            "time": 7,
+            "no_endpoint": 3
+          },
+          "verified": 253,
+          "mean_ms": 37.04437773436986,
+          "first_solution_ms": 12.814142687742924,
+          "mean_checks": 680.78515625,
+          "mean_distance_queries": 1209.18359375,
+          "mean_commands": 7.355731225296442,
+          "mean_deg": 122.0830357384606,
+          "moves": 90,
+          "mid": 90,
+          "splits": 90,
+          "count_optimal": 253,
+          "bounded": 246,
+          "gaps": 0.8729612158561744,
+          "max_gap": 110.625,
+          "skips": 0,
+          "nodes": 148.484375,
+          "mean_to_bound_ms": 32.840340650398325,
+          "entry_ms": 18.739411111083527,
+          "initial_ms": 14.37390222224369,
+          "predict_ms": 0.00459555558336433,
+          "propagation_ms": 66.88096888888646,
+          "probes": 180.73333333333332,
+          "paired": {
+            "count": 253,
+            "frequency": {
+              "first_ms": 12.814142687742924,
+              "rotation_deg": 122.0830357384606
+            },
+            "baseline": {
+              "first_ms": 14.347809486156866,
+              "rotation_deg": 122.17627295718154
+            }
+          }
+        },
+        "schedule": {
+          "status": {
+            "verified": 253,
+            "no_endpoint": 3
+          },
+          "stop": {
+            "direct": 163,
+            "bounded": 85,
+            "time": 5,
+            "no_endpoint": 3
+          },
+          "verified": 253,
+          "mean_ms": 36.61435624998077,
+          "first_solution_ms": 12.258084189724908,
+          "mean_checks": 669.47265625,
+          "mean_distance_queries": 1199.40625,
+          "mean_commands": 7.355731225296442,
+          "mean_deg": 122.05211658378364,
+          "moves": 90,
+          "mid": 90,
+          "splits": 90,
+          "count_optimal": 253,
+          "bounded": 248,
+          "gaps": 0.8366603456036972,
+          "max_gap": 110.625,
+          "skips": 0,
+          "nodes": 148.01953125,
+          "mean_to_bound_ms": 33.74620766126943,
+          "entry_ms": 18.823176666657876,
+          "initial_ms": 12.863638888908705,
+          "predict_ms": 0.3169988889011519,
+          "propagation_ms": 66.98250555551668,
+          "probes": 180.6,
+          "paired": {
+            "count": 253,
+            "schedule": {
+              "first_ms": 12.258084189724908,
+              "rotation_deg": 122.05211658378364
+            },
+            "baseline": {
+              "first_ms": 14.347809486156866,
+              "rotation_deg": 122.17627295718154
+            }
+          }
+        },
+        "baseline": {
+          "status": {
+            "verified": 253,
+            "no_endpoint": 3
+          },
+          "stop": {
+            "direct": 163,
+            "bounded": 83,
+            "time": 7,
+            "no_endpoint": 3
+          },
+          "verified": 253,
+          "mean_ms": 38.18180312498676,
+          "first_solution_ms": 14.347809486156866,
+          "mean_checks": 704.26171875,
+          "mean_distance_queries": 1292.41015625,
+          "mean_commands": 7.355731225296442,
+          "mean_deg": 122.17627295718154,
+          "moves": 90,
+          "mid": 90,
+          "splits": 90,
+          "count_optimal": 253,
+          "bounded": 246,
+          "gaps": 1.0111603123924,
+          "max_gap": 110.625,
+          "skips": 0,
+          "nodes": 148.96875,
+          "mean_to_bound_ms": 34.025152439010235,
+          "entry_ms": 18.679812222186836,
+          "initial_ms": 18.497616666693123,
+          "predict_ms": 0.0,
+          "propagation_ms": 66.00472111108502,
+          "probes": 178.07777777777778,
+          "paired": {
+            "count": 253,
+            "baseline": {
+              "first_ms": 14.347809486156866,
+              "rotation_deg": 122.17627295718154
+            }
+          }
+        },
+        "mlp": {
+          "status": {
+            "verified": 253,
+            "no_endpoint": 3
+          },
+          "stop": {
+            "direct": 163,
+            "bounded": 85,
+            "time": 5,
+            "no_endpoint": 3
+          },
+          "verified": 253,
+          "mean_ms": 36.1343730468473,
+          "first_solution_ms": 11.820273517759029,
+          "mean_checks": 638.875,
+          "mean_distance_queries": 1163.82421875,
+          "mean_commands": 7.355731225296442,
+          "mean_deg": 122.07068670521467,
+          "moves": 90,
+          "mid": 90,
+          "splits": 90,
+          "count_optimal": 253,
+          "bounded": 248,
+          "gaps": 0.8628361823857627,
+          "max_gap": 110.625,
+          "skips": 0,
+          "nodes": 137.4296875,
+          "mean_to_bound_ms": 33.24975645158695,
+          "entry_ms": 18.681737777802077,
+          "initial_ms": 11.530645555522925,
+          "predict_ms": 0.2954233333033092,
+          "propagation_ms": 67.10955666664329,
+          "probes": 180.54444444444445,
+          "paired": {
+            "count": 253,
+            "mlp": {
+              "first_ms": 11.820273517759029,
+              "rotation_deg": 122.07068670521467
+            },
+            "baseline": {
+              "first_ms": 14.347809486156866,
+              "rotation_deg": 122.17627295718154
+            }
+          }
+        }
+      }
+    }
+  }
+}

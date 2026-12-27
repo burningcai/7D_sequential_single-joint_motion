@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "base": 31000000,
+    "per_robot": 32,
+    "robots": [
+      "panda",
+      "iiwa",
+      "ur5e"
+    ],
+    "methods": [
+      "multi",
+      "rrt_opt",
+      "anytime"
+    ],
+    "repeats": [
+      1,
+      2,
+      3
+    ],
+    "ms": 200,
+    "workers": 4,
+    "code": {
+      "anytime189": "2b350760bd89b54448a39ea321a378b64c3d76ce28696ed6d4176e50e4f61a9c",
+      "phase189": "b9a3c63f6319afd3630af1750b313acec83e4086d5d773e041b8d0b44eab64f8",
+      "multisplit186": "9748355ce59f5fd4df053fcb75295c3cd17723ea2b67f7c58f3286284fdcf612",
+      "allpairs188": "372684cd22491da7c4756de9dac05511c3d7bd7ed5ff7cb88aa117726966fdd4",
+      "boxes187": "592fc00e301d82cf24deaa42b3b9bc0895ec6aeff76c2bae27fe515a61e4a471",
+      "propagate15": "0ca1984cf4233284b5b54bc37f3ecfa9d7509b164346682978bb99a0b04e0ef5",
+      "optimize185": "f51917dde39567819f7897be4c2f6cb29fa3c7de0047296643cd782831e14389",
+      "native_arc175": "fb912cd4d44b38d662db33a719f538a9449b670ed52a4c50f7dd972a81454ab5",
+      "phase185": "b0f38a488d0a138cbc30336e87ba816c5142559a3741696983630d7052fa3c6f",
+      "phase186": "d4d933bc891a94a4b3607187beb7238548b33050c89f737b0b439adfbd01cac7"
+    }
+  },
+  "logs": {
+    "settings.json": "d8cf4c380f3831a42f9eb7163dd912c0b69af855d84b134d3745fe4e21777dbb",
+    "scenes.jsonl": "772366e4b6a0e1d57e285368bf6bf20202fd873e7d3c902c23624b48dfff8bb6",
+    "r1.jsonl": "ad552fded8103e6fd9a9c0d01bc7b84b267e89800e60a22c97673dd0d13e3290",
+    "r2.jsonl": "5ef0ba3d87d607ffcf6423f76f4a31d6179552ec2f4d89e19212177cb06da4ed",
+    "r3.jsonl": "fd3ea43cf8462d585baa941003b10fe1d119e44739026093c8d0e798f9dfdfef"
+  }
+}

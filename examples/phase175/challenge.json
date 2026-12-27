@@ -1,0 +1,20 @@
+{
+  "proxy/pass": {
+    "free": 174
+  },
+  "sampled/pass": {
+    "free": 385
+  },
+  "proxy/start": {
+    "start": 126
+  },
+  "proxy/end": {
+    "contact": 81
+  },
+  "proxy/sweep": {
+    "contact": 191
+  },
+  "sampled/sweep": {
+    "contact": 3
+  }
+}

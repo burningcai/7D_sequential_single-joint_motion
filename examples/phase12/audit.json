@@ -1,0 +1,120 @@
+{
+  "sha256": "ea8d4447335ecf38389aa3ae9039a1a7dc8d4c05de7098e60f696a2a19749dc1",
+  "count": 800,
+  "mujoco": "3.17.0",
+  "mismatch": [],
+  "0.9": {
+    "success": 799,
+    "hits": {}
+  },
+  "0.09": {
+    "success": 794,
+    "hits": {
+      "11000170": {
+        "command": 6,
+        "joint": 1,
+        "angle_deg": 18.83410929058318,
+        "pair": [
+          "g7",
+          "object_2_box"
+        ],
+        "depth_mm": 0.05008062914836284
+      },
+      "12000108": {
+        "command": 4,
+        "joint": 2,
+        "angle_deg": 54.18260746333648,
+        "pair": [
+          "g7",
+          "object_0_box"
+        ],
+        "depth_mm": 0.005847599724769642
+      },
+      "12000234": {
+        "command": 4,
+        "joint": 1,
+        "angle_deg": -35.51895751318284,
+        "pair": [
+          "object_3_sphere",
+          "g6"
+        ],
+        "depth_mm": 0.004963887956326712
+      },
+      "12000238": {
+        "command": 3,
+        "joint": 1,
+        "angle_deg": 34.71289795913468,
+        "pair": [
+          "g7",
+          "object_3_box"
+        ],
+        "depth_mm": 0.016117832006827537
+      },
+      "12000275": {
+        "command": 5,
+        "joint": 4,
+        "angle_deg": -57.65413824273041,
+        "pair": [
+          "object_3_sphere",
+          "g6"
+        ],
+        "depth_mm": 0.011478354838754395
+      }
+    }
+  },
+  "0.009": {
+    "success": 794,
+    "hits": {
+      "11000170": {
+        "command": 6,
+        "joint": 1,
+        "angle_deg": 18.79036263159783,
+        "pair": [
+          "g7",
+          "object_2_box"
+        ],
+        "depth_mm": 0.003496983859308661
+      },
+      "12000108": {
+        "command": 4,
+        "joint": 2,
+        "angle_deg": 54.17630130653991,
+        "pair": [
+          "g7",
+          "object_0_box"
+        ],
+        "depth_mm": 0.0017037176016920785
+      },
+      "12000234": {
+        "command": 4,
+        "joint": 1,
+        "angle_deg": -35.514469154809746,
+        "pair": [
+          "object_3_sphere",
+          "g6"
+        ],
+        "depth_mm": 0.00311902029327335
+      },
+      "12000238": {
+        "command": 3,
+        "joint": 1,
+        "angle_deg": 34.68724888770114,
+        "pair": [
+          "g7",
+          "object_3_box"
+        ],
+        "depth_mm": 0.0015006657087292263
+      },
+      "12000275": {
+        "command": 5,
+        "joint": 4,
+        "angle_deg": -57.73752002742118,
+        "pair": [
+          "object_3_sphere",
+          "g6"
+        ],
+        "depth_mm": 0.000902220359606104
+      }
+    }
+  }
+}

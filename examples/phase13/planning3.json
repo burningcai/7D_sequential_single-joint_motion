@@ -1,0 +1,439 @@
+{
+  "config": {
+    "mode": "planning",
+    "seed": 11000170,
+    "command": 6,
+    "resolution": 0.005,
+    "margin_mm": 0.0,
+    "ms": 200.0,
+    "workers": 4,
+    "output": "runs\\phase13\\dev\\planning3",
+    "mujoco": "3.17.0",
+    "numpy": "2.5.5"
+  },
+  "report": {
+    "standard": {
+      "count": 64,
+      "sha256": "65ceec8d249b6274f9400b9eea74285987fd9a1eb7e0688da51c86d2a175a50f",
+      "results": {
+        "ik8": {
+          "interval": {
+            "status": {
+              "verified": 58,
+              "no_plan": 6
+            },
+            "mean_ms": 18.633679687518168,
+            "median_ms": 1.8276499999956286,
+            "p95_ms": 89.51277999969975,
+            "checks": 23833,
+            "distance_queries": 53160,
+            "nodes": 22469,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 58
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 48,
+              "timeout": 15,
+              "no_plan": 1
+            },
+            "mean_ms": 62.86983281248126,
+            "median_ms": 7.8363999998600775,
+            "p95_ms": 200.02290000002176,
+            "checks": 997642,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 48
+            }
+          }
+        },
+        "rrt": {
+          "interval": {
+            "status": {
+              "verified": 63,
+              "no_plan": 1
+            },
+            "mean_ms": 4.27034531247017,
+            "median_ms": 1.873800000112169,
+            "p95_ms": 14.962024999749689,
+            "checks": 4965,
+            "distance_queries": 8211,
+            "nodes": 4314,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 63
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 61,
+              "no_plan": 1,
+              "timeout": 2
+            },
+            "mean_ms": 21.929154687498453,
+            "median_ms": 8.595949999971708,
+            "p95_ms": 107.34905500028152,
+            "checks": 324168,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 61
+            }
+          }
+        },
+        "detour": {
+          "interval": {
+            "status": {
+              "verified": 57,
+              "timeout": 6,
+              "no_plan": 1
+            },
+            "mean_ms": 35.42977031248995,
+            "median_ms": 1.809350000030463,
+            "p95_ms": 200.0398599996288,
+            "checks": 44543,
+            "distance_queries": 96250,
+            "nodes": 43892,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 57
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 47,
+              "timeout": 16,
+              "no_plan": 1
+            },
+            "mean_ms": 63.03714531250648,
+            "median_ms": 8.335999999872001,
+            "p95_ms": 200.0380050001013,
+            "checks": 1021495,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 47
+            }
+          }
+        }
+      }
+    },
+    "hard": {
+      "count": 82,
+      "sha256": "8d403c99f73ba4a642555184170eb0cb1672e794f45846fd5aaf186ef11ccd28",
+      "results": {
+        "ik8": {
+          "interval": {
+            "status": {
+              "no_plan": 82
+            },
+            "mean_ms": 82.14579268294473,
+            "median_ms": 90.95239999987825,
+            "p95_ms": 136.68406000003873,
+            "checks": 137297,
+            "distance_queries": 310635,
+            "nodes": 131059,
+            "unknown_edges": 0,
+            "arc_replay": {}
+          },
+          "sample": {
+            "status": {
+              "timeout": 73,
+              "no_plan": 9
+            },
+            "mean_ms": 185.92714634147762,
+            "median_ms": 200.01935000004778,
+            "p95_ms": 200.02721500029566,
+            "checks": 3755288,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {}
+          }
+        },
+        "rrt": {
+          "interval": {
+            "status": {
+              "verified": 76,
+              "no_plan": 4,
+              "timeout": 2
+            },
+            "mean_ms": 19.868558536600396,
+            "median_ms": 8.460450000029596,
+            "p95_ms": 80.2426399999377,
+            "checks": 29265,
+            "distance_queries": 54668,
+            "nodes": 27755,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 76
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 66,
+              "timeout": 12,
+              "no_plan": 4
+            },
+            "mean_ms": 83.02862682925723,
+            "median_ms": 57.191500000271844,
+            "p95_ms": 200.18538499987244,
+            "checks": 1611046,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 66
+            }
+          }
+        },
+        "detour": {
+          "interval": {
+            "status": {
+              "verified": 55,
+              "timeout": 21,
+              "no_plan": 6
+            },
+            "mean_ms": 113.27073170731104,
+            "median_ms": 128.56540000007044,
+            "p95_ms": 200.0783900000215,
+            "checks": 185050,
+            "distance_queries": 437167,
+            "nodes": 183540,
+            "unknown_edges": 1,
+            "arc_replay": {
+              "free": 55
+            }
+          },
+          "sample": {
+            "status": {
+              "timeout": 68,
+              "verified": 10,
+              "no_plan": 4
+            },
+            "mean_ms": 179.7417841463224,
+            "median_ms": 200.027000000091,
+            "p95_ms": 200.03927499983547,
+            "checks": 3710479,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 10
+            }
+          }
+        }
+      }
+    },
+    "narrow": {
+      "count": 16,
+      "sha256": "f47990f86be885cdc60e880d9773a84850d9582411ed00c6b4030d63ec44d312",
+      "results": {
+        "ik8": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 3.232268749997047,
+            "median_ms": 1.4766500000860106,
+            "p95_ms": 12.399849999951584,
+            "checks": 936,
+            "distance_queries": 1762,
+            "nodes": 789,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 17.082724999994525,
+            "median_ms": 5.98889999992025,
+            "p95_ms": 81.90327500005878,
+            "checks": 69833,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        },
+        "rrt": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 2.148243750070833,
+            "median_ms": 1.7883500001971697,
+            "p95_ms": 3.6538250000148764,
+            "checks": 528,
+            "distance_queries": 756,
+            "nodes": 394,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 9.292518749958845,
+            "median_ms": 6.401749999895401,
+            "p95_ms": 24.062250000042695,
+            "checks": 35259,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        },
+        "detour": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 3.1870874999526677,
+            "median_ms": 1.432299999805764,
+            "p95_ms": 12.22614999983307,
+            "checks": 934,
+            "distance_queries": 1776,
+            "nodes": 800,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 16.821337499976607,
+            "median_ms": 6.020649999982197,
+            "p95_ms": 81.24335000002247,
+            "checks": 68650,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        }
+      }
+    },
+    "dense": {
+      "count": 16,
+      "sha256": "247109f38a91ad8e0e74b94c8a7a5405ac23a49e1c41376e259dc6ccc0410e98",
+      "results": {
+        "ik8": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 3.165562500072383,
+            "median_ms": 1.363050000009025,
+            "p95_ms": 10.587800000280367,
+            "checks": 1030,
+            "distance_queries": 2002,
+            "nodes": 896,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 16.087537500027338,
+            "median_ms": 4.844750000074782,
+            "p95_ms": 72.32172500016532,
+            "checks": 70375,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        },
+        "rrt": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 1.729462499923784,
+            "median_ms": 1.553799999783223,
+            "p95_ms": 3.1645749998006067,
+            "checks": 453,
+            "distance_queries": 472,
+            "nodes": 319,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 6.58030624992989,
+            "median_ms": 5.0187999997888255,
+            "p95_ms": 16.589650000014444,
+            "checks": 25657,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        },
+        "detour": {
+          "interval": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 3.326662500086286,
+            "median_ms": 1.2952499998846179,
+            "p95_ms": 11.722150000196052,
+            "checks": 1030,
+            "distance_queries": 2002,
+            "nodes": 896,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          },
+          "sample": {
+            "status": {
+              "verified": 16
+            },
+            "mean_ms": 16.290231249996623,
+            "median_ms": 4.965750000110347,
+            "p95_ms": 73.09722499996951,
+            "checks": 70375,
+            "distance_queries": 0,
+            "nodes": 0,
+            "unknown_edges": 0,
+            "arc_replay": {
+              "free": 16
+            }
+          }
+        }
+      }
+    }
+  }
+}

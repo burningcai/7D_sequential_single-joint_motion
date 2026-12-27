@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最少单关节指令数 · 证明审查</title>
+
+<meta name="generator" content="ARIS render-html (dashboard, v1)">
+<meta name="aris:source-path" content="docs\phase1823\PROOF_AUDIT.md">
+<meta name="aris:source-sha256" content="7988cd4a49ea3fad0be502ae49f8b7af21fa7984526425a9bbb9a554c9c78329">
+<meta name="aris:generated-at" content="2026-12-27 16:59 UTC">
+
+<!-- offline mode: MathJax + highlight.js skipped; math and code blocks render as plain text -->
+
+<style>
+:root {
+  --bg: #fdfcf7;
+  --bg-soft: #f4f1ea;
+  --bg-card: #ffffff;
+  --bg-code: #f8f5ec;
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-muted: #6b6b6b;
+  --primary: #1a4a8c;
+  --primary-soft: #2d6cb8;
+  --accent: #b8390e;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --info-bg: #dbeafe;
+  --good-bg: #d1fae5;
+  --good: #065f46;
+  --bad-bg: #fee2e2;
+  --bad: #991b1b;
+  --border: #d6d0c0;
+  --border-soft: #e8e3d5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", "Crimson Pro", "Georgia", "Songti SC", "STSong", serif;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+}
+
+.shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 32px 48px;
+}
+
+header.hero {
+  border-bottom: 3px double var(--primary);
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+header.hero .eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+header.hero h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+header.hero .subtitle {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0 0 6px;
+  font-style: italic;
+}
+header.hero .byline {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0 0 16px;
+}
+header.hero .byline strong { color: var(--ink); font-weight: 600; }
+header.hero .meta {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border-soft);
+  padding-top: 12px;
+}
+header.hero .meta span strong { color: var(--ink-soft); }
+header.hero .meta code {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 11px;
+  background: var(--bg-soft);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 16px 0 28px;
+}
+.grid.metrics { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+.card .card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.card .card-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.1;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  letter-spacing: -0.01em;
+}
+.card .card-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 6px;
+}
+.card.accent .card-value { color: var(--accent); }
+.card.good .card-value { color: var(--good); }
+.card.warn .card-value { color: var(--warn); }
+.card.bad .card-value { color: var(--bad); }
+
+h2 {
+  font-size: 20px;
+  margin: 32px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-weight: 700;
+}
+h3 { font-size: 16px; margin: 22px 0 8px; color: var(--primary); font-weight: 600; }
+h4 { font-size: 14px; margin: 16px 0 6px; color: var(--ink); font-weight: 600; }
+
+p { margin: 8px 0; }
+ul, ol { padding-left: 20px; margin: 8px 0; }
+ul li, ol li { margin: 3px 0; }
+ul li::marker { color: var(--primary); }
+
+strong { color: var(--accent); font-weight: 600; }
+em { color: var(--ink-soft); }
+
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+code:not(.hljs) {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 0.86em;
+  background: var(--bg-code);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+  color: var(--accent);
+}
+
+pre {
+  background: #fafaf6;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  padding: 0;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+pre code, pre code.hljs {
+  background: transparent !important;
+  display: block;
+  padding: 12px 16px !important;
+  font-size: 12.5px;
+  line-height: 1.5;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  color: var(--ink);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+thead { background: var(--primary); color: white; }
+th, td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+th { font-weight: 600; font-size: 12px; }
+tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: var(--bg-soft); }
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: "JetBrains Mono", "SF Mono", monospace;
+  letter-spacing: 0.02em;
+}
+.badge-good { background: var(--good-bg); color: var(--good); }
+.badge-warn { background: var(--warn-bg); color: var(--warn); }
+.badge-bad { background: var(--bad-bg); color: var(--bad); }
+.badge-info { background: var(--info-bg); color: var(--primary); }
+
+.callout {
+  margin: 14px 0;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border-left: 4px solid;
+  font-size: 14px;
+}
+.callout-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.callout-info { background: var(--info-bg); border-left-color: var(--primary); }
+.callout-info .callout-title { color: var(--primary); }
+.callout-warn { background: var(--warn-bg); border-left-color: var(--warn); }
+.callout-warn .callout-title { color: var(--warn); }
+.callout-good { background: var(--good-bg); border-left-color: var(--good); }
+.callout-good .callout-title { color: var(--good); }
+.callout-bad { background: var(--bad-bg); border-left-color: var(--bad); }
+.callout-bad .callout-title { color: var(--bad); }
+
+details {
+  background: white;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+details summary {
+  cursor: pointer;
+  padding: 9px 13px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--primary);
+  list-style: none;
+  user-select: none;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::before {
+  content: "▸ ";
+  margin-right: 4px;
+  display: inline-block;
+  transition: transform 0.15s;
+}
+details[open] summary::before { transform: rotate(90deg); }
+details[open] summary { border-bottom: 1px solid var(--border-soft); }
+details > :not(summary) { padding: 8px 13px; }
+
+footer.aris-footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+footer.aris-footer a { color: var(--ink-muted); border-bottom: 1px dotted var(--border); }
+
+@media (max-width: 600px) {
+  .shell { padding: 20px 16px; }
+  header.hero h1 { font-size: 22px; }
+  .card .card-value { font-size: 24px; }
+}
+@media print {
+  .shell { padding: 0; }
+  body { background: white; }
+  .card { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+<header class="hero">
+  <div class="eyebrow">Phase 18.23</div>
+  <h1>最少单关节指令数 · 证明审查</h1>
+  
+  
+  <div class="meta">
+    <span><strong>Source:</strong> <code>docs\phase1823\PROOF_AUDIT.md</code></span>
+    <span><strong>SHA256:</strong> <code>7988cd4a49ea</code></span>
+    <span><strong>Rendered:</strong> 2026-12-27 16:59 UTC</span>
+    
+  </div>
+</header>
+
+<h1 id="384-个位置任务的证明与数值复核">384 个位置任务的证明与数值复核</h1>
+<p><strong>344 例最少指令数得到数值判定，40 例未决。</strong> 本轮换一种几何算法复核了所有被初筛排除的单轴、双轴组合，重新验证了 377 例各自的一条最佳已知路径。没有改变正式评测数据、训练权重、方法或预算。</p>
+<p><a href="../phase1823.md">条件证明</a> · <a href="PROOF_SKELETON.md">证明依赖</a> · <a href="novelty.md">文献比较</a> · <a href="../../arm7/phase1823.py">复算程序</a> · <a href="../../examples/phase1823/summary.json">机器可读结果</a> · <a href="../phase1822.md">正式评测</a></p>
+<h2 id="1-结论与适用条件">1. 结论与适用条件</h2>
+<p>四条引理和一个定理由两次同系列模型复核，未发现能推翻条件定理的反例。第二次只读证明文本。结论限于文中规定的关节限位、静态接触模型、可靠几何判据与实数运算。没有跨模型系列的独立审定。实际程序使用双精度，未提供逐运算向外舍入和逐叶证明树。</p>
+<table><thead><tr><th>最少指令数的数值范围</th><th style="text-align:right">场景数</th><th>如何解释</th></tr></thead><tbody><tr><td>恰为 3</td><td style="text-align:right">279</td><td>已排除 1、2 条，存在 3 条路径</td></tr><tr><td>恰为 4</td><td style="text-align:right">65</td><td>已排除 1 至 3 条，存在 4 条路径</td></tr><tr><td>下界 4，上界 5 至 8</td><td style="text-align:right">32</td><td>更短的可行路径仍可能存在</td></tr><tr><td>下界 3，上界 4</td><td style="text-align:right">1</td><td>iiwa 37100081 还有 616 个三条指令单元未决</td></tr><tr><td>没有已验证上界</td><td style="text-align:right">7</td><td>未找到路径，无法断言无解</td></tr></tbody></table>
+<h2 id="2-换方向复核几何排除">2. 换方向复核几何排除</h2>
+<p>正式程序对双轴组合先让远轴带动末端，再考察近轴的整圆。复核将目标绕近轴反向转动，测量每个目标点到远轴末端整圆的距离。刚体变换保距，近轴角遍历整圈时取负不改变集合。算法从 16 等分开始，用目标点的转动半径乘区间半宽作为最大移动量，逐层二分。单轴距离用叉积求半径。未决或非有限值不能算作已核实。</p>
+<table><thead><tr><th>检查项</th><th style="text-align:right">结果</th></tr></thead><tbody><tr><td>6 轴与 7 轴的非空约简序列数，最多 3 条</td><td style="text-align:right">186 与 301</td></tr><tr><td>单轴排除重新确认</td><td style="text-align:right">2,560 / 2,560</td></tr><tr><td>双轴排除重新确认</td><td style="text-align:right">7,287 / 7,287</td></tr><tr><td>初筛保留的组合</td><td style="text-align:right">9</td></tr><tr><td>连续覆盖下界低于基础下界</td><td style="text-align:right">0 / 384</td></tr><tr><td>见证复验通过</td><td style="text-align:right">377 / 377</td></tr></tbody></table>
+<p>三台机型共有 9,856 个单轴及双轴组合。保留的 9 个组合可能不可行。复核与原方法共享 MuJoCo 起点、轴及目标。见证按指令数、累计转角、来源顺序择一，再用原逐弧检查器和另建模型最大步长 0.009° 回放。两种方法的独立程度不同。这里没有重新求解全部三轴盒，也没有独立重写碰撞引擎。</p>
+<h2 id="3-多判定的-70-例用了哪些判据">3. 多判定的 70 例用了哪些判据</h2>
+<p>同一见证池下，基础下界可判定 274 例，合并下界可判定 344 例。新增的 5 例最少为 3 条，65 例最少为 4 条。以下按已排除的所有较短层记账，只要出现顺序受阻就归入第一行。</p>
+<table><thead><tr><th>归档中的排除类型</th><th style="text-align:right">新增判定</th></tr></thead><tbody><tr><td>用过顺序受阻，可能还用过终点接触</td><td style="text-align:right">62</td></tr><tr><td>用过终点接触，未用顺序受阻</td><td style="text-align:right">1</td></tr><tr><td>仅用终点位置几何排除</td><td style="text-align:right">7</td></tr></tbody></table>
+<p>这些是事后分组，无法替代关闭某项判据的独立消融。全部 384 例中仅 UR5e 37200038 在三条层实际展开重复轴原始盒，该例区间仍为 4 至 6。新增判定中没有一例展开了这个分支。覆盖重复轴对一般定理不可省，数据不支持将新增 70 例归功于重复轴分支。</p>
+<h2 id="4-同一任务两种三条指令路径">4. 同一任务，两种三条指令路径</h2>
+<p>iiwa 37100059 的单轴及两条指令路径都已排除。以下为同一目标球内两个不同终点，角度是绝对目标值，显示值四舍五入，回放使用原始精度。</p>
+<table><thead><tr><th>来源</th><th>顺序与目标角</th><th style="text-align:right">不同轴数</th><th style="text-align:right">累计转角</th></tr></thead><tbody><tr><td>sparse 第一轮</td><td>J4 −57.80° → J1 67.40° → J4 −60.34°</td><td style="text-align:right">2</td><td style="text-align:right">114.15°</td></tr><tr><td>离线见证</td><td>J4 −57.67° → J1 67.07° → J5 −140.74°</td><td style="text-align:right">3</td><td style="text-align:right">236.81°</td></tr></tbody></table>
+<p>在 344 条选中见证中，46 条重复使用关节，包含 1 条三指令和 45 条四指令路径。它们说明可用少于最少指令数的不同关节到达目标。在其中 10 例，归档的各方法最终返回路径和离线见证里还存在同条数、各轴互异的解。余下 36 例也不能据此断言所有最短路径都必须重复关节。</p>
+<h2 id="5-已修订的论证">5. 已修订的论证</h2>
+<table><thead><tr><th>原有风险</th><th>修订后的约束或推导</th></tr></thead><tbody><tr><td>半宽大于半圈时弦长上界可能失效</td><td>明列每轴限位宽度至多一圈，给出半宽两倍圆周率的反例</td></tr><tr><td>将角差读成绝对角，或把零运动也算入约简序列</td><td>明确相对起始角的变量，合并后再次删除零运动</td></tr><tr><td>把无变量接触和相对静止的接触归入球心推导</td><td>单独列明这两条分支对接触可靠性的依赖</td></tr><tr><td>共同扫掠角可能被误解为穷举</td><td>仅试取至多 31 个内点，整盒碰撞成立才可删边</td></tr><tr><td>将不存在见证等同于无解，将转角下确界当成可达</td><td>上界缺失单列，最优性仅涉及指令条数</td></tr></tbody></table>
+<h2 id="6-在仓库根目录复算">6. 在仓库根目录复算</h2>
+<pre><code class="language-powershell">uv run --locked python -m arm7.phase1823
+uv run --locked python -m pytest -q tests/test_phase1823.py
+uv run --locked python -m arm7.audit1822 --seed 37100059 --method sparse --repeat 1
+uv run --locked python -m arm7.audit1822 --seed 37100059 --method offline</code></pre>
+<p>第一条命令检查冻结清单与日志，并输出汇总。测试会逐项比较归档结果。后两条命令可直接复验上表路径。</p>
+
+<footer class="aris-footer">
+  Generated by <a href="https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/render-html/SKILL.md">ARIS <code>/render-html</code></a> ·
+  source <code>docs\phase1823\PROOF_AUDIT.md</code> ·
+  SHA256 <code>7988cd4a49ea</code> ·
+  generated at 2026-12-27 16:59 UTC.
+  Edit the source Markdown / JSON, then re-render.
+</footer>
+
+</div>
+</body>
+</html>

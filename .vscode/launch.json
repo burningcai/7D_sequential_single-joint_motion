@@ -2,6 +2,217 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "MuJoCo | Phase 18.22 sparse (3 commands)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.audit1822",
+            "args": ["--seed", "37000006", "--method", "sparse", "--repeat", "1", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.22 guard64 (6 commands)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.audit1822",
+            "args": ["--seed", "37000006", "--method", "guard64", "--repeat", "1", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.14 Online planning",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.replay1814",
+            "args": ["--seed", "35000031", "--method", "guard", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.13 Timed Pareto",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.replay1813",
+            "args": ["--seed", "22200044", "--delay-ms", "20", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.12 Three commands",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.report1812",
+            "args": ["--seed", "34200023", "--at", "best", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.11 Sparse IK",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.replay1811",
+            "args": ["--seed", "34000016", "--method", "sparse", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.10 Multi-IK",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.replay1810",
+            "args": ["--seed", "33000016", "--at", "best", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.9 Anytime 200 ms",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.replay189",
+            "args": ["--seed", "22100037", "--at", "200", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.8 All Joint Allocations",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.report188",
+            "args": ["--seed", "22200048", "--view", "all"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.7 Panda Reordered",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.compare187",
+            "args": ["--seed", "22050053", "--view", "reorder"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 18.6 Multi-Split",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase186",
+            "args": ["--seed", "22200048", "--view"],
+            "noDebug": true,
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 18.5 Optimized RRT",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase185",
+            "args": ["--seed", "22050014"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 18 Ablations",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase18",
+            "args": ["--seed", "22250041", "--ms", "2000"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 17.5 Panda Native Detour",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase175",
+            "args": ["--seed", "22050014", "--ms", "2000", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 17 UR5e Detour",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase17",
+            "args": ["--seed", "21350011", "--ms", "2000", "--view"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 16 MLP Guidance",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase16",
+            "args": ["--methods", "baseline", "mlp", "--seed", "11000074", "--ms", "2000"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 15 Travel Bounds",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase15",
+            "args": ["--seed", "11000074", "--ms", "2000", "--epsilon", "0.1"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "MuJoCo | Phase 14 Mid-sequence Detour",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase14",
+            "args": ["--seed", "11000074", "--view", "--ms", "1000"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 13 Joint Intervals",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.phase13",
+            "args": ["--seed", "11000170", "--command", "6"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate | Phase 12 Collision Audit",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "arm7.audit12",
+            "args": ["--seed", "11000170"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
             "name": "MuJoCo | Phase 11 Combined",
             "type": "debugpy",
             "request": "launch",

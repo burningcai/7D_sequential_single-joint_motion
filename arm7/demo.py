@@ -36,7 +36,7 @@ def snapshot(arm, trace, path, azimuth):
 
 
 @contextmanager
-def playback(arm, show):
+def playback(arm, show, *, mark_goal=False):
     if not show:
         yield None
         return
@@ -49,6 +49,15 @@ def playback(arm, show):
         trace = viewer.user_scn
         color = np.array([1., .68, .05, 1.], dtype=np.float32)
         rotation = np.eye(3).flatten()
+        if mark_goal:
+            with viewer.lock():
+                viewer.cam.lookat[:] = .5*(arm.tcp+arm.goal)
+                viewer.cam.distance = 2.
+                marker = trace.geoms[trace.ngeom]
+                trace.ngeom += 1
+                mujoco.mjv_initGeom(marker, mujoco.mjtGeom.mjGEOM_SPHERE,
+                                   np.full(3, .025), arm.goal, rotation,
+                                   np.array([.14, .94, .53, .65], dtype=np.float32))
         viewer.sync()
 
         def frame(joint, data):

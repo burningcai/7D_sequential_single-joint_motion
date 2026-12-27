@@ -1,0 +1,21 @@
+{
+  "phase": "18.23",
+  "status": "provisional",
+  "proof": "docs/phase1823.md",
+  "reviews": [
+    "/root/proof23b",
+    "/root/proof23c"
+  ],
+  "resolved": [
+    "angle domain",
+    "collision assumptions",
+    "zero turns",
+    "relative angles",
+    "probe count",
+    "goal set"
+  ],
+  "remaining": [
+    "external review",
+    "formal floating-point validation outside scope"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "step_deg": 0.009,
+  "log_sha256": "fbbe07c3af5e87e5d97b2747fbea7c41073b0929b8a78fa184f86df9f5384512",
+  "counts": {
+    "panda": {
+      "dfs": {
+        "pass": 11,
+        "start": 5,
+        "sweep": 9,
+        "end": 6
+      },
+      "rrt": {
+        "pass": 17,
+        "start": 20,
+        "end": 15,
+        "sweep": 31
+      },
+      "warm": {
+        "pass": 15,
+        "start": 17,
+        "end": 15,
+        "sweep": 32
+      }
+    },
+    "iiwa": {
+      "dfs": {
+        "pass": 14,
+        "sweep": 8,
+        "start": 3,
+        "end": 4
+      },
+      "rrt": {
+        "pass": 17,
+        "start": 28,
+        "end": 11,
+        "sweep": 30
+      },
+      "warm": {
+        "pass": 15,
+        "sweep": 32,
+        "start": 25,
+        "end": 11
+      }
+    },
+    "ur5e": {
+      "dfs": {
+        "end": 3,
+        "pass": 21,
+        "sweep": 5,
+        "start": 3
+      },
+      "rrt": {
+        "start": 13,
+        "end": 8,
+        "pass": 35,
+        "sweep": 18
+      },
+      "warm": {
+        "start": 12,
+        "end": 8,
+        "pass": 29,
+        "sweep": 26
+      }
+    }
+  }
+}

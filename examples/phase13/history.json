@@ -1,0 +1,165 @@
+{
+  "config": {
+    "mode": "history",
+    "seed": 11000170,
+    "command": 6,
+    "resolution": 0.005,
+    "margin_mm": 0.0,
+    "ms": 200.0,
+    "workers": 4,
+    "output": "runs\\phase13\\dev\\history",
+    "mujoco": "3.17.0",
+    "numpy": "2.5.5"
+  },
+  "report": {
+    "dev": {
+      "count": 800,
+      "sha256": "ea8d4447335ecf38389aa3ae9039a1a7dc8d4c05de7098e60f696a2a19749dc1",
+      "results": {
+        "interval": {
+          "status": {
+            "free": 795,
+            "contact": 5
+          },
+          "mean_ms": 0.6971108750047961,
+          "median_ms": 0.6313500000487693,
+          "p95_ms": 1.2257850002924897,
+          "checks": 10630,
+          "distance_queries": 25403,
+          "nodes": 10630,
+          "rejected": {
+            "11000170": {
+              "command": 6,
+              "joint": 1,
+              "status": "contact",
+              "angle": 18.973033769770677,
+              "pair": [
+                "g7",
+                "object_2_box"
+              ],
+              "ms": 0.6353000003400666,
+              "checks": 16,
+              "nodes": 16,
+              "distance_queries": 23
+            },
+            "12000108": {
+              "command": 4,
+              "joint": 2,
+              "status": "contact",
+              "angle": 54.233105430998904,
+              "pair": [
+                "g7",
+                "object_0_box"
+              ],
+              "ms": 0.6111000002420042,
+              "checks": 15,
+              "nodes": 15,
+              "distance_queries": 42
+            },
+            "12000234": {
+              "command": 4,
+              "joint": 1,
+              "status": "contact",
+              "angle": -35.76983997273449,
+              "pair": [
+                "object_3_sphere",
+                "g6"
+              ],
+              "ms": 0.9372999998049636,
+              "checks": 22,
+              "nodes": 22,
+              "distance_queries": 39
+            },
+            "12000238": {
+              "command": 3,
+              "joint": 1,
+              "status": "contact",
+              "angle": 34.80139584343914,
+              "pair": [
+                "g7",
+                "object_3_box"
+              ],
+              "ms": 1.030599999921833,
+              "checks": 16,
+              "nodes": 16,
+              "distance_queries": 34
+            },
+            "12000275": {
+              "command": 5,
+              "joint": 4,
+              "status": "contact",
+              "angle": -57.485871862113186,
+              "pair": [
+                "object_3_sphere",
+                "g6"
+              ],
+              "ms": 0.5602000001090346,
+              "checks": 18,
+              "nodes": 18,
+              "distance_queries": 32
+            }
+          }
+        },
+        "sample": {
+          "status": {
+            "free": 795,
+            "contact": 5
+          },
+          "mean_ms": 5.962424625010385,
+          "median_ms": 5.608899999742789,
+          "p95_ms": 10.567114999935256,
+          "checks": 1259913,
+          "distance_queries": 0,
+          "nodes": 0,
+          "rejected": {
+            "11000170": {
+              "status": "contact",
+              "command": 6,
+              "joint": 1,
+              "ms": 1.3149999999768625,
+              "checks": 338,
+              "nodes": 0,
+              "distance_queries": 0
+            },
+            "12000108": {
+              "status": "contact",
+              "command": 4,
+              "joint": 2,
+              "ms": 4.522799999904237,
+              "checks": 997,
+              "nodes": 0,
+              "distance_queries": 0
+            },
+            "12000234": {
+              "status": "contact",
+              "command": 4,
+              "joint": 1,
+              "ms": 3.7338000001909677,
+              "checks": 965,
+              "nodes": 0,
+              "distance_queries": 0
+            },
+            "12000238": {
+              "status": "contact",
+              "command": 3,
+              "joint": 1,
+              "ms": 3.0857000001560664,
+              "checks": 681,
+              "nodes": 0,
+              "distance_queries": 0
+            },
+            "12000275": {
+              "status": "contact",
+              "command": 5,
+              "joint": 4,
+              "ms": 1.3910000002397283,
+              "checks": 362,
+              "nodes": 0,
+              "distance_queries": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1704 @@
+{
+  "n": 9,
+  "distinct_paths": 40,
+  "per_scene": [
+    {
+      "seed": 31150039,
+      "robot": "iiwa",
+      "k": 1,
+      "effects": {
+        "fixed": {
+          "saved_deg": 0.77402266380534,
+          "min_deg": 0.77402266380534,
+          "max_deg": 1.2414250528379966
+        },
+        "reorder": {
+          "saved_deg": 57.334497629316104,
+          "min_deg": 56.86709524028345,
+          "max_deg": 57.765207389598174
+        },
+        "all": {
+          "saved_deg": 113.17086129765357,
+          "min_deg": 112.7401515373715,
+          "max_deg": 113.64395673365482
+        }
+      },
+      "reference_deg": 475.778561681965,
+      "refined_deg": 338.5969787091746,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 475.778561681965,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 475.778561681965,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 475.778561681965,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "1000": [
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "2000": [
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "5000": [
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "10000": [
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 313.26769469336875,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 474.537136629127,
+          "upper_deg": 475.0045390181597,
+          "gap_deg": 0.46740238903265663
+        },
+        "reorder": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 417.2393316285615,
+          "upper_deg": 417.6700413888436,
+          "gap_deg": 0.4307097602820704
+        },
+        "all": {
+          "axes": [
+            2,
+            4
+          ],
+          "lower_deg": 304.02608465518875,
+          "upper_deg": 304.49918009119,
+          "gap_deg": 0.4730954360012447
+        }
+      },
+      "first_shorter_ms": [
+        369.63380000088364,
+        349.46750000017346,
+        349.2677000003823
+      ]
+    },
+    {
+      "seed": 31250017,
+      "robot": "ur5e",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 1.1516886097604129,
+          "min_deg": 1.1516886097604129,
+          "max_deg": 1.6428587672767208
+        },
+        "reorder": {
+          "saved_deg": 113.00165857700827,
+          "min_deg": 112.51048841949196,
+          "max_deg": 113.49360640494805
+        },
+        "all": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.4919478279397822
+        }
+      },
+      "reference_deg": 277.4783584051362,
+      "refined_deg": 167.670660225364,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 277.4783584051362,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 164.53504181143327,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 164.53504181143327,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 164.53504181143327,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 164.4423676771103,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 164.4423676771103,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 164.4423676771103,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 275.83549963785947,
+          "upper_deg": 276.3266697953758,
+          "gap_deg": 0.4911701575163079
+        },
+        "reorder": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 162.83306339042772,
+          "upper_deg": 163.3250112183675,
+          "gap_deg": 0.4919478279397822
+        },
+        "all": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 162.83306339042772,
+          "upper_deg": 163.3250112183675,
+          "gap_deg": 0.4919478279397822
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 31050010,
+      "robot": "panda",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 0.4901949643110015,
+          "min_deg": 0.4901949643110015,
+          "max_deg": 0.8085132052070776
+        },
+        "reorder": {
+          "saved_deg": 4.872480207787419,
+          "min_deg": 4.554161966891343,
+          "max_deg": 5.368252999075423
+        },
+        "all": {
+          "saved_deg": 100.93754693843607,
+          "min_deg": 100.44177414714807,
+          "max_deg": 101.43555586808273
+        }
+      },
+      "reference_deg": 314.03602285524255,
+      "refined_deg": 217.95259119212935,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 314.03602285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 314.03602285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 314.03602285524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 215.52039785524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 215.52039785524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 215.52039785524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 210.59852285524255,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            2,
+            4
+          ],
+          "lower_deg": 313.2275096500355,
+          "upper_deg": 313.54582789093155,
+          "gap_deg": 0.3183182408960761
+        },
+        "reorder": {
+          "axes": [
+            2,
+            4
+          ],
+          "lower_deg": 308.1775748918561,
+          "upper_deg": 308.67334768314413,
+          "gap_deg": 0.49577279128800456
+        },
+        "all": {
+          "axes": [
+            1,
+            4
+          ],
+          "lower_deg": 207.2377918150614,
+          "upper_deg": 207.73580074470806,
+          "gap_deg": 0.49800892964665877
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 31150030,
+      "robot": "iiwa",
+      "k": 1,
+      "effects": {
+        "fixed": {
+          "saved_deg": 65.55083135291596,
+          "min_deg": 65.55083135291596,
+          "max_deg": 65.84261686997644
+        },
+        "reorder": {
+          "saved_deg": 46.66238450171289,
+          "min_deg": 46.37059898465242,
+          "max_deg": 47.090029562782746
+        },
+        "all": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.3664321126591119
+        }
+      },
+      "reference_deg": 327.4307566126356,
+      "refined_deg": 286.6287227772503,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 327.4307566126357,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 327.4307566126357,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 327.4307566126357,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "1000": [
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "2000": [
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "5000": [
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ],
+        "10000": [
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          },
+          {
+            "k": 1,
+            "deg": 348.60921051127326,
+            "stage": "propagation",
+            "bounded": true
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 261.58813974265917,
+          "upper_deg": 261.87992525971964,
+          "gap_deg": 0.2917855170604753
+        },
+        "reorder": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 214.7898956969369,
+          "upper_deg": 215.21754075800675,
+          "gap_deg": 0.4276450610698532
+        },
+        "all": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 214.85110864534764,
+          "upper_deg": 215.21754075800675,
+          "gap_deg": 0.3664321126591119
+        }
+      },
+      "first_shorter_ms": [
+        240.8344000004945,
+        265.56500000060623,
+        254.35300000026473
+      ]
+    },
+    {
+      "seed": 31150044,
+      "robot": "iiwa",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 0.4280530523104744,
+          "min_deg": 0.4280530523104744,
+          "max_deg": 0.8784809658714039
+        },
+        "reorder": {
+          "saved_deg": 64.89664162052117,
+          "min_deg": 64.44621370696024,
+          "max_deg": 65.35396162942132
+        },
+        "all": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.4984907745296141
+        }
+      },
+      "reference_deg": 294.60042238908136,
+      "refined_deg": 256.2516551462373,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 294.60042238908136,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 294.60042238908136,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 294.60042238908136,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 294.60042238908136,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 231.94417238908142,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 293.72194142320996,
+          "upper_deg": 294.1723693367709,
+          "gap_deg": 0.4504279135609295
+        },
+        "reorder": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 228.81840770734956,
+          "upper_deg": 229.27572771624972,
+          "gap_deg": 0.45732000890015456
+        },
+        "all": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 228.7772369417201,
+          "upper_deg": 229.27572771624972,
+          "gap_deg": 0.4984907745296141
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 31150045,
+      "robot": "iiwa",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 0.568159071595062,
+          "min_deg": 0.568159071595062,
+          "max_deg": 0.754607579853598
+        },
+        "reorder": {
+          "saved_deg": 45.20081577914442,
+          "min_deg": 45.014367270885884,
+          "max_deg": 45.69516286480507
+        },
+        "all": {
+          "saved_deg": 0.10469769929733275,
+          "min_deg": 0.0,
+          "max_deg": 0.6014144886177633
+        }
+      },
+      "reference_deg": 402.55032973757204,
+      "refined_deg": 393.07081299048167,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 402.55032973757204,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 402.55032973757204,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 402.55032973757204,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 402.55032973757204,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 402.55032973757204,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 359.73782973757204,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 401.79572215771844,
+          "upper_deg": 401.982170665977,
+          "gap_deg": 0.1864485082585361
+        },
+        "reorder": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 356.2870078011719,
+          "upper_deg": 356.78135488683256,
+          "gap_deg": 0.49434708566064955
+        },
+        "all": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 356.1799403982148,
+          "upper_deg": 356.6766571875352,
+          "gap_deg": 0.4967167893204305
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 31250013,
+      "robot": "ur5e",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 17.401013804179343,
+          "min_deg": 17.401013804179343,
+          "max_deg": 17.894736836753452
+        },
+        "reorder": {
+          "saved_deg": 2.2151703173834107,
+          "min_deg": 1.721447284809301,
+          "max_deg": 2.7107694792814527
+        },
+        "all": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.495599161898042
+        }
+      },
+      "reference_deg": 300.7131864232307,
+      "refined_deg": 292.54046127529966,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 300.7131864232307,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 282.81844958647724,
+          "upper_deg": 283.31217261905135,
+          "gap_deg": 0.49372303257410977
+        },
+        "reorder": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 280.6014031397699,
+          "upper_deg": 281.09700230166794,
+          "gap_deg": 0.495599161898042
+        },
+        "all": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 280.6014031397699,
+          "upper_deg": 281.09700230166794,
+          "gap_deg": 0.495599161898042
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 31250039,
+      "robot": "ur5e",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.4708355594931959
+        },
+        "reorder": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.4708355594931959
+        },
+        "all": {
+          "saved_deg": 1.5741359469701592,
+          "min_deg": 1.1033003874769634,
+          "max_deg": 2.0238630418397747
+        }
+      },
+      "reference_deg": 247.00295165144576,
+      "refined_deg": 246.6728471521172,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 247.00295165144576,
+            "stage": "candidates",
+            "bounded": false
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": false
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 245.38715281335305,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 246.53211609195256,
+          "upper_deg": 247.00295165144576,
+          "gap_deg": 0.4708355594931959
+        },
+        "reorder": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 246.53211609195256,
+          "upper_deg": 247.00295165144576,
+          "gap_deg": 0.4708355594931959
+        },
+        "all": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 244.97908860960598,
+          "upper_deg": 245.4288157044756,
+          "gap_deg": 0.4497270948696155
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 22250001,
+      "robot": "ur5e",
+      "k": 2,
+      "effects": {
+        "fixed": {
+          "saved_deg": 2.0853695151254783,
+          "min_deg": 2.0853695151254783,
+          "max_deg": 2.101535170297012
+        },
+        "reorder": {
+          "saved_deg": 0.0,
+          "min_deg": 0.0,
+          "max_deg": 0.43838288713263296
+        },
+        "all": {
+          "saved_deg": 17.602130484874493,
+          "min_deg": 17.16374759774186,
+          "max_deg": 17.602130484874493
+        }
+      },
+      "reference_deg": 254.52181400230168,
+      "refined_deg": 278.8592632574262,
+      "checkpoints": {
+        "200": [
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "500": [
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          },
+          {
+            "k": 2,
+            "deg": 254.52181400230168,
+            "stage": "propagation",
+            "bounded": false
+          }
+        ],
+        "1000": [
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ],
+        "2000": [
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ],
+        "5000": [
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ],
+        "10000": [
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          },
+          {
+            "k": 2,
+            "deg": 234.8343140023017,
+            "stage": "intervals",
+            "bounded": true
+          }
+        ]
+      },
+      "bounds": {
+        "fixed": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 252.42027883200467,
+          "upper_deg": 252.4364444871762,
+          "gap_deg": 0.0161656551715339
+        },
+        "reorder": {
+          "axes": [
+            1,
+            3
+          ],
+          "lower_deg": 251.99806160004357,
+          "upper_deg": 252.4364444871762,
+          "gap_deg": 0.43838288713263296
+        },
+        "all": {
+          "axes": [
+            1,
+            2
+          ],
+          "lower_deg": 234.8343140023017,
+          "upper_deg": 234.8343140023017,
+          "gap_deg": 0.0
+        }
+      },
+      "first_shorter_ms": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "times": {
+    "200": {
+      "available": 27,
+      "shorter": 0,
+      "confirmed": 15,
+      "bounded": 0,
+      "k2_queries": 21,
+      "k2_deg": 298.7004407805729,
+      "k2_gap_to_offline_deg": 53.21853665552923
+    },
+    "500": {
+      "available": 27,
+      "shorter": 6,
+      "confirmed": 27,
+      "bounded": 6,
+      "k2_queries": 21,
+      "k2_deg": 276.6208276853348,
+      "k2_gap_to_offline_deg": 31.13892356029113
+    },
+    "1000": {
+      "available": 27,
+      "shorter": 6,
+      "confirmed": 27,
+      "bounded": 9,
+      "k2_queries": 21,
+      "k2_deg": 266.0441907805729,
+      "k2_gap_to_offline_deg": 20.56228665552923
+    },
+    "2000": {
+      "available": 27,
+      "shorter": 6,
+      "confirmed": 27,
+      "bounded": 9,
+      "k2_queries": 21,
+      "k2_deg": 265.8133623751311,
+      "k2_gap_to_offline_deg": 20.331458250087415
+    },
+    "5000": {
+      "available": 27,
+      "shorter": 6,
+      "confirmed": 27,
+      "bounded": 12,
+      "k2_queries": 21,
+      "k2_deg": 249.67860286174496,
+      "k2_gap_to_offline_deg": 4.196698736701284
+    },
+    "10000": {
+      "available": 27,
+      "shorter": 6,
+      "confirmed": 27,
+      "bounded": 12,
+      "k2_queries": 21,
+      "k2_deg": 249.66536369969882,
+      "k2_gap_to_offline_deg": 4.183459574655144
+    }
+  },
+  "k2": 7,
+  "k2_reference_deg": 298.70044078057293,
+  "k2_offline_deg": 245.4819041250437,
+  "k2_refined_deg": 264.71689874843645,
+  "matches_200": 27,
+  "stages": {
+    "fixed": {
+      "mean_saved_deg": 3.1606398596116816,
+      "strict": 6,
+      "bounded": 7
+    },
+    "reorder": {
+      "mean_saved_deg": 32.88382378597781,
+      "strict": 5,
+      "bounded": 7
+    },
+    "all": {
+      "mean_saved_deg": 17.174073009939722,
+      "strict": 3,
+      "bounded": 7
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390">
+<rect width="940" height="390" rx="14" fill="#f7f9fc"/>
+<g font-family="Segoe UI, sans-serif" font-size="15" fill="#213651">
+<text x="35" y="41" font-weight="600" font-size="22">Total joint travel · 11000074</text>
+<text x="63" y="313" text-anchor="end">122°</text>
+<path d="M77 308 H682" stroke="#cfdae6"/>
+<text x="63" y="265" text-anchor="end">125°</text>
+<path d="M77 260 H682" stroke="#cfdae6"/>
+<text x="63" y="217" text-anchor="end">128°</text>
+<path d="M77 212 H682" stroke="#cfdae6"/>
+<text x="63" y="169" text-anchor="end">131°</text>
+<path d="M77 164 H682" stroke="#cfdae6"/>
+<text x="63" y="121" text-anchor="end">134°</text>
+<path d="M77 116 H682" stroke="#cfdae6"/>
+<text x="77.0" y="333" text-anchor="middle">0</text>
+<text x="204.63713080168776" y="333" text-anchor="middle">50</text>
+<text x="332.2742616033755" y="333" text-anchor="middle">100</text>
+<text x="459.9113924050633" y="333" text-anchor="middle">150</text>
+<text x="587.548523206751" y="333" text-anchor="middle">200</text>
+<text x="682.0" y="333" text-anchor="middle">237</text>
+<text x="380" y="367" text-anchor="middle">Optimistic paths checked</text>
+<path d="M77 115.98 H682.00 V119.07 H682" fill="none" stroke="#007973" stroke-width="3"/>
+<text x="733" y="98" fill="#007973">Feasible upper bound</text>
+<text x="733" y="128" font-size="24">133.808°</text>
+<path d="M77 295.80 H505.86 V287.37 H508.41 V284.71 H510.97 V284.32 H513.52 V282.36 H516.07 V281.84 H518.62 V263.35 H521.18 V261.08 H523.73 V255.92 H528.84 V252.07 H533.94 V249.73 H536.49 V248.08 H539.05 V246.58 H541.60 V244.20 H544.15 V238.66 H546.70 V238.23 H549.26 V237.90 H554.36 V229.35 H556.92 V227.65 H559.47 V223.09 H562.02 V220.11 H564.57 V216.36 H567.13 V210.01 H577.34 V207.08 H582.44 V204.12 H585.00 V203.42 H587.55 V196.91 H590.10 V193.33 H592.65 V192.37 H595.21 V189.09 H597.76 V188.65 H600.31 V188.22 H602.86 V186.74 H605.42 V185.50 H607.97 V175.71 H613.08 V172.79 H618.18 V164.53 H620.73 V163.55 H623.29 V161.97 H625.84 V160.78 H628.39 V157.34 H630.95 V156.83 H633.50 V153.85 H636.05 V148.12 H638.60 V147.48 H641.16 V140.26 H643.71 V139.78 H648.81 V139.62 H651.37 V135.32 H653.92 V133.98 H656.47 V133.27 H664.13 V132.87 H669.24 V129.55 H671.79 V127.79 H674.34 V122.59 H676.89 V122.39 H679.45 V120.35 H682" fill="none" stroke="#ae5226" stroke-width="3"/>
+<text x="733" y="181" fill="#ae5226">Travel lower bound</text>
+<text x="733" y="211" font-size="24">133.728°</text>
+<text x="733" y="264">Remaining gap</text>
+<text x="733" y="294" font-size="24" font-weight="600">0.080°</text>
+</g></svg>

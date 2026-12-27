@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "added_3": 5,
+    "added_4": 65,
+    "added_geometry_only": 7,
+    "added_with_contact_only": 1,
+    "added_with_order_cuts": 62,
+    "added_with_repeat_roots": 0,
+    "continuous_below_geometric": 0,
+    "pairs": 7287,
+    "replayed": 377,
+    "retained": 9,
+    "scenes": 384,
+    "scenes_with_repeat_roots": 1,
+    "singles": 2560,
+    "tight": 344,
+    "tight_repeated_3": 1,
+    "tight_repeated_4": 45,
+    "tight_repeated_with_distinct_alternative": 10,
+    "tight_repeated_witness": 46
+  },
+  "lock": "0b8a198e319fa916d30a84690b5afd0dc8984300c8c6ce315e0756a63b82b7cc",
+  "words": {
+    "6": {
+      "direct": 156,
+      "repeated": 30,
+      "total": 186
+    },
+    "7": {
+      "direct": 259,
+      "repeated": 42,
+      "total": 301
+    }
+  }
+}

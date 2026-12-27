@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 555" role="img">
+<title>Fixed-pair search on new blocked scenes at 200 ms</title>
+<rect width="1120" height="555" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="30.00" y="38" text-anchor="start" font-size="25" fill="#13344d" font-weight="650">Does reordering reduce travel on new scenes?</text>
+<text x="30.00" y="66" text-anchor="start" font-size="16" fill="#4d6579" font-weight="400">288 blocked scenes   /   3 runs per scene   /   200 ms per method   /   positive values favor fixed-pair search</text>
+<rect x="30.00" y="84.00" width="1060.00" height="1.00" fill="#dce5eb"/>
+<text x="30.00" y="120" text-anchor="start" font-size="18" fill="#13344d" font-weight="650">A    Mean rotation saved at equal command count</text>
+<text x="30.00" y="146" text-anchor="start" font-size="15" fill="#4d6579" font-weight="400">Paired scene bootstrap, 95% intervals</text>
+<rect x="205.76" y="180.00" width="1.00" height="188.00" fill="#4d6579"/>
+<text x="30.00" y="202" text-anchor="start" font-size="15" fill="#13344d" font-weight="600">All robots (272)</text>
+<rect x="219.86" y="195.00" width="114.95" height="3.00" fill="#00766b"/>
+<rect x="262.19" y="191.00" width="11.00" height="11.00" fill="#00766b"/>
+<text x="605.00" y="202" text-anchor="end" font-size="14" fill="#13344d" font-weight="500">1.09°  [0.25, 2.29]</text>
+<text x="30.00" y="251" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">Panda (92)</text>
+<rect x="190.00" y="244.00" width="135.97" height="3.00" fill="#465fa7"/>
+<rect x="243.54" y="240.00" width="11.00" height="11.00" fill="#465fa7"/>
+<text x="605.00" y="251" text-anchor="end" font-size="14" fill="#13344d" font-weight="500">0.76°  [-0.28, 2.14]</text>
+<text x="30.00" y="300" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">iiwa (94)</text>
+<rect x="199.42" y="293.00" width="235.58" height="3.00" fill="#465fa7"/>
+<rect x="278.12" y="289.00" width="11.00" height="11.00" fill="#465fa7"/>
+<text x="605.00" y="300" text-anchor="end" font-size="14" fill="#13344d" font-weight="500">1.37°  [-0.11, 4.07]</text>
+<text x="30.00" y="349" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">UR5e (86)</text>
+<rect x="204.99" y="342.00" width="155.38" height="3.00" fill="#465fa7"/>
+<rect x="264.73" y="338.00" width="11.00" height="11.00" fill="#465fa7"/>
+<text x="605.00" y="349" text-anchor="end" font-size="14" fill="#13344d" font-weight="500">1.14°  [-0.01, 2.75]</text>
+<text x="205.76" y="388" text-anchor="middle" font-size="14" fill="#4d6579" font-weight="400">0°</text>
+<rect x="630.00" y="105.00" width="1.00" height="384.00" fill="#dce5eb"/>
+<text x="660.00" y="120" text-anchor="start" font-size="18" fill="#13344d" font-weight="650">B    Where does the mean come from?</text>
+<text x="660.00" y="146" text-anchor="start" font-size="15" fill="#4d6579" font-weight="400">Each bar is a scene with a nonzero difference.</text>
+<rect x="660.00" y="337.67" width="422.00" height="1.00" fill="#4d6579"/>
+<rect x="660.00" y="174.00" width="11.06" height="163.67" fill="#00766b"/>
+<rect x="674.55" y="264.70" width="11.06" height="72.97" fill="#00766b"/>
+<rect x="689.10" y="269.75" width="11.06" height="67.92" fill="#00766b"/>
+<rect x="703.66" y="308.09" width="11.06" height="29.58" fill="#00766b"/>
+<rect x="718.21" y="309.90" width="11.06" height="27.78" fill="#00766b"/>
+<rect x="732.76" y="314.16" width="11.06" height="23.52" fill="#00766b"/>
+<rect x="747.31" y="315.35" width="11.06" height="22.32" fill="#00766b"/>
+<rect x="761.86" y="319.73" width="11.06" height="17.94" fill="#00766b"/>
+<rect x="776.41" y="321.42" width="11.06" height="16.25" fill="#00766b"/>
+<rect x="790.97" y="322.61" width="11.06" height="15.07" fill="#00766b"/>
+<rect x="805.52" y="323.06" width="11.06" height="14.62" fill="#00766b"/>
+<rect x="820.07" y="324.64" width="11.06" height="13.03" fill="#00766b"/>
+<rect x="834.62" y="331.70" width="11.06" height="5.98" fill="#00766b"/>
+<rect x="849.17" y="332.33" width="11.06" height="5.35" fill="#00766b"/>
+<rect x="863.72" y="337.06" width="11.06" height="0.61" fill="#00766b"/>
+<rect x="878.28" y="337.67" width="11.06" height="0.14" fill="#b34f22"/>
+<rect x="892.83" y="337.67" width="11.06" height="0.45" fill="#b34f22"/>
+<rect x="907.38" y="337.67" width="11.06" height="0.73" fill="#b34f22"/>
+<rect x="921.93" y="337.67" width="11.06" height="0.80" fill="#b34f22"/>
+<rect x="936.48" y="337.67" width="11.06" height="1.00" fill="#b34f22"/>
+<rect x="951.03" y="337.67" width="11.06" height="1.31" fill="#b34f22"/>
+<rect x="965.59" y="337.67" width="11.06" height="2.89" fill="#b34f22"/>
+<rect x="980.14" y="337.67" width="11.06" height="2.91" fill="#b34f22"/>
+<rect x="994.69" y="337.67" width="11.06" height="6.77" fill="#b34f22"/>
+<rect x="1009.24" y="337.67" width="11.06" height="7.60" fill="#b34f22"/>
+<rect x="1023.79" y="337.67" width="11.06" height="12.22" fill="#b34f22"/>
+<rect x="1038.34" y="337.67" width="11.06" height="13.09" fill="#b34f22"/>
+<rect x="1052.90" y="337.67" width="11.06" height="13.75" fill="#b34f22"/>
+<rect x="1067.45" y="337.67" width="11.06" height="18.33" fill="#b34f22"/>
+<text x="660.00" y="167" text-anchor="start" font-size="14" fill="#4d6579" font-weight="400">+117.2°</text>
+<text x="1083.00" y="376" text-anchor="end" font-size="14" fill="#4d6579" font-weight="400">-13.1°</text>
+<text x="660.00" y="419" text-anchor="start" font-size="16" fill="#00766b" font-weight="650">15 improved</text>
+<text x="807.00" y="419" text-anchor="start" font-size="16" fill="#4d6579" font-weight="650">243 tied</text>
+<text x="945.00" y="419" text-anchor="start" font-size="16" fill="#b34f22" font-weight="650">14 worse</text>
+<text x="660.00" y="461" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">Without the two largest gains, savings average 0.47°.</text>
+<text x="30.00" y="432" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">Both strategies used two extra commands in 34 scenes across all runs.</text>
+<text x="30.00" y="461" text-anchor="start" font-size="15" fill="#13344d" font-weight="400">That subset saved 9.45° on average, with a median of 0.00°.</text>
+<rect x="30.00" y="497.00" width="1060.00" height="1.00" fill="#dce5eb"/>
+<text x="30.00" y="528" text-anchor="start" font-size="15" fill="#4d6579" font-weight="400">Savings = original travel minus fixed-pair travel. Only scenes with paired success and equal counts in every run are included.</text>
+</g></svg>

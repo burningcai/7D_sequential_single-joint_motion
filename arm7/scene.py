@@ -16,8 +16,9 @@ GAP_LIMIT = .35
 LINK_OBS_DIM = OBS_DIM + SLOTS * 7 + 14
 
 
-def make_arm():
-    tree = ET.parse(MODEL)
+def make_arm(*, tree=None, home=None):
+    if tree is None:
+        tree = ET.parse(MODEL)
     world = tree.find("worldbody")
     # Compile conservative bounds once per worker. Only shrink primitives at reset.
     # Inactive mocap bodies (including the original ball) stay below the floor.
@@ -27,7 +28,8 @@ def make_arm():
             body = ET.SubElement(world, "body", name=name, mocap="true", pos="0 0 -4")
             ET.SubElement(body, "geom", name=name, type=shape, rgba=color,
                           size=" ".join(map(str, MAX_SIZE[shape])))
-    return Arm(model=mj.MjModel.from_xml_string(ET.tostring(tree.getroot(), encoding="unicode")))
+    xml = ET.tostring(tree.getroot(), encoding="unicode")
+    return Arm(model=mj.MjModel.from_xml_string(xml), home=home)
 
 
 def random_obstacles(rng, count, start, goal, single_sphere=False):
@@ -67,7 +69,7 @@ class Scene:
         self.tokens = np.zeros((SLOTS, 10), np.float32)
         self.active = []
         self.objects = []
-        self.links = [arm.model.geom(f"g{i}").id for i in range(1, 8)]
+        self.links = [arm.model.geom(f"g{i}").id for i in range(1, arm.model.nq+1)]
 
     def link_features(self):
         """Capped surface distances and signed local approach rates, without rollouts."""
@@ -123,7 +125,7 @@ class Scene:
         self.objects = objects
         self.initial = np.asarray(angles, float).tolist()
 
-    def sample(self, rng, home):
+    def sample(self, rng, home, *, with_rotation=False):
         # Draw count once to avoid bias toward easy, sparsely populated scenes.
         level = self.level
         count = int(rng.integers(1, level + 1)) if level < 4 else 4
@@ -142,8 +144,10 @@ class Scene:
                 if objects is None:
                     continue
                 self.place(goal_q, goal, objects)
+                if with_rotation:
+                    rotation = self.arm.data.site_xmat[self.arm.model.site("tcp").id].copy()
                 self.place(start_q, goal, objects)
-                return
+                return rotation if with_rotation else None
             except Collision:
                 continue
         raise RuntimeError("Could not sample a valid multi-obstacle scene")

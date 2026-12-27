@@ -1,0 +1,96 @@
+{
+  "config": {
+    "mode": "scan",
+    "seed": 11000170,
+    "command": 6,
+    "resolution": 0.005,
+    "margin_mm": 0.0,
+    "ms": 200.0,
+    "workers": 4,
+    "output": "runs\\phase13\\dev\\scan",
+    "mujoco": "3.17.0",
+    "numpy": "2.5.5"
+  },
+  "report": {
+    "standard": {
+      "count": 64,
+      "sha256": "65ceec8d249b6274f9400b9eea74285987fd9a1eb7e0688da51c86d2a175a50f",
+      "results": {
+        "axes": 448,
+        "total_deg": 132800.0,
+        "cells": {
+          "free": 668,
+          "unknown": 693,
+          "blocked": 473
+        },
+        "mean_axis_ms": 1.241655803591511,
+        "checks": 1477275,
+        "misses": 0,
+        "false_blocks": 0,
+        "gap_deg": 2.956695556640625,
+        "nodes": 32840,
+        "distance_queries": 45982
+      }
+    },
+    "hard": {
+      "count": 82,
+      "sha256": "8d403c99f73ba4a642555184170eb0cb1672e794f45846fd5aaf186ef11ccd28",
+      "results": {
+        "axes": 574,
+        "total_deg": 170150.0,
+        "cells": {
+          "free": 918,
+          "unknown": 1025,
+          "blocked": 681
+        },
+        "mean_axis_ms": 1.3902362369360388,
+        "checks": 1892949,
+        "misses": 0,
+        "false_blocks": 0,
+        "gap_deg": 4.211578369140625,
+        "nodes": 46748,
+        "distance_queries": 68479
+      }
+    },
+    "narrow": {
+      "count": 16,
+      "sha256": "f47990f86be885cdc60e880d9773a84850d9582411ed00c6b4030d63ec44d312",
+      "results": {
+        "axes": 112,
+        "total_deg": 33200.0,
+        "cells": {
+          "free": 139,
+          "unknown": 117,
+          "blocked": 90
+        },
+        "mean_axis_ms": 0.9524919642639621,
+        "checks": 369219,
+        "misses": 0,
+        "false_blocks": 0,
+        "gap_deg": 1.5569305419921875,
+        "nodes": 6812,
+        "distance_queries": 8063
+      }
+    },
+    "dense": {
+      "count": 16,
+      "sha256": "247109f38a91ad8e0e74b94c8a7a5405ac23a49e1c41376e259dc6ccc0410e98",
+      "results": {
+        "axes": 112,
+        "total_deg": 33200.0,
+        "cells": {
+          "free": 137,
+          "blocked": 87,
+          "unknown": 112
+        },
+        "mean_axis_ms": 0.8611133928541547,
+        "checks": 369231,
+        "misses": 0,
+        "false_blocks": 0,
+        "gap_deg": 0.453033447265625,
+        "nodes": 5862,
+        "distance_queries": 7342
+      }
+    }
+  }
+}

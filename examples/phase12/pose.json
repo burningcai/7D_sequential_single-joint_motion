@@ -1,0 +1,35 @@
+{
+  "count": 200,
+  "sha256": "616e917f0fbbd90b6939f3ddc3e375f1c764f0abfbbf10ddeba55dee12d9e58f",
+  "angle_deg": 1.0,
+  "planner_deg": 0.09,
+  "verifier_deg": 0.009,
+  "attempts": 8,
+  "detour_checks": 100000,
+  "offsets_deg": [
+    15,
+    -15,
+    35,
+    -35,
+    60,
+    -60
+  ],
+  "position": {
+    "direct": 163,
+    "detour_budget": 17,
+    "detour": 16,
+    "no_endpoint": 4
+  },
+  "pose": {
+    "direct": 155,
+    "detour": 19,
+    "detour_budget": 22,
+    "no_endpoint": 4
+  },
+  "paired_direct": {
+    "True_True": 145,
+    "True_False": 18,
+    "False_False": 27,
+    "False_True": 10
+  }
+}

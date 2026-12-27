@@ -1,0 +1,41 @@
+{
+  "train": {
+    "first_seed": 18000000,
+    "count": 8192,
+    "statuses": {
+      "direct": 5030,
+      "accepted": 3078,
+      "excluded": 25,
+      "no_endpoint": 57,
+      "unresolved": 2
+    },
+    "joints": [
+      895,
+      1861,
+      40,
+      260,
+      2,
+      19,
+      1
+    ]
+  },
+  "valid": {
+    "first_seed": 19000000,
+    "count": 1024,
+    "statuses": {
+      "direct": 641,
+      "accepted": 372,
+      "no_endpoint": 8,
+      "excluded": 3
+    },
+    "joints": [
+      86,
+      258,
+      5,
+      20,
+      1,
+      2,
+      0
+    ]
+  }
+}

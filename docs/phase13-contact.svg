@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350">
+<rect width="960" height="350" rx="14" fill="#f6f8fb"/>
+<g font-family="Segoe UI, sans-serif" font-size="15" fill="#172d41">
+<text x="42.00" y="39" font-weight="650" font-size="23" text-anchor="start">J1   /   13.984°  →  35.269°</text>
+<text x="916.00" y="38" font-weight="400" font-size="15" text-anchor="end">Scene 11000170    ·    Command 6</text>
+<text x="44.00" y="78" font-weight="650" font-size="15" text-anchor="start">Command range</text>
+<rect x="64.000" y="92" width="187.731" height="26" fill="#167d75"/>
+<rect x="251.731" y="92" width="0.492" height="26" fill="#f3b741"/>
+<rect x="252.223" y="92" width="12.794" height="26" fill="#c53936"/>
+<rect x="265.017" y="92" width="0.590" height="26" fill="#f3b741"/>
+<rect x="265.608" y="92" width="630.392" height="26" fill="#167d75"/>
+<circle cx="64.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="98.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="133.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="168.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="202.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="237.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="272.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="306.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="341.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="376.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="410.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="445.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="480.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="514.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="549.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="584.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="618.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="653.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="688.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="722.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="757.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="792.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="826.67" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="861.33" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="896.00" cy="105" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<text x="64.00" y="140" font-weight="400" font-size="14" text-anchor="middle">13.984°</text>
+<text x="272.00" y="140" font-weight="400" font-size="14" text-anchor="middle">19.306°</text>
+<text x="480.00" y="140" font-weight="400" font-size="14" text-anchor="middle">24.627°</text>
+<text x="688.00" y="140" font-weight="400" font-size="14" text-anchor="middle">29.948°</text>
+<text x="896.00" y="140" font-weight="400" font-size="14" text-anchor="middle">35.269°</text>
+<text x="44.00" y="192" font-weight="650" font-size="15" text-anchor="start">Detail around the checked angle</text>
+<rect x="64.000" y="206" width="296.989" height="26" fill="#167d75"/>
+<rect x="360.989" y="206" width="8.057" height="26" fill="#f3b741"/>
+<rect x="369.045" y="206" width="209.473" height="26" fill="#c53936"/>
+<rect x="578.518" y="206" width="9.668" height="26" fill="#f3b741"/>
+<rect x="588.186" y="206" width="307.814" height="26" fill="#167d75"/>
+<circle cx="125.25" cy="219" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<circle cx="692.85" cy="219" r="4" stroke="white" stroke-width="1.4" fill="#152b40"/>
+<text x="64.00" y="254" font-weight="400" font-size="14" text-anchor="middle">18.323°</text>
+<text x="272.00" y="254" font-weight="400" font-size="14" text-anchor="middle">18.648°</text>
+<text x="480.00" y="254" font-weight="400" font-size="14" text-anchor="middle">18.973°</text>
+<text x="688.00" y="254" font-weight="400" font-size="14" text-anchor="middle">19.298°</text>
+<text x="896.00" y="254" font-weight="400" font-size="14" text-anchor="middle">19.623°</text>
+<rect x="54.000" y="299" width="16.000" height="16" fill="#167d75"/>
+<text x="79.00" y="312" font-weight="400" font-size="15" text-anchor="start">Free</text>
+<rect x="232.000" y="299" width="16.000" height="16" fill="#c53936"/>
+<text x="257.00" y="312" font-weight="400" font-size="15" text-anchor="start">Blocked</text>
+<rect x="411.000" y="299" width="16.000" height="16" fill="#f3b741"/>
+<text x="436.00" y="312" font-weight="400" font-size="15" text-anchor="start">Unknown</text>
+<circle cx="607" cy="307" r="5" fill="#152b40"/>
+<text x="623.00" y="312" font-weight="400" font-size="15" text-anchor="start">Original samples (step ≤ 0.9°)</text>
+</g></svg>

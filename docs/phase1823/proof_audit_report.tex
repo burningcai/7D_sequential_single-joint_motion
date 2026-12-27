@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Minimum sequential commands to a position goal\\\large Phase 18.23 proof audit}
+\author{Simulation study}
+\date{28 December 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Scope.} Independent revolute joints in a serial chain have
+closed non-wrapping ranges of width at most $2\pi$. The start is legal
+and outside the 1 mm position ball. The robot moves one axis per command
+along a closed interval in a static scene. Contact is forbidden.
+The result assumes sound geometric predicates and exact real arithmetic.
+
+\paragraph{Claim reviewed.}
+Let $N^*$ count the fewest nonzero commands to any legal goal
+configuration, with value $+\infty$ for infeasibility. Let $U$ count the
+fewest commands among verified paths, with the same convention for an
+empty pool. Full-circle relaxation gives $B_g$. Let $B_c$ be one plus
+the number of consecutively excluded layers starting at one, capped at
+four. Then $\max(B_g,B_c)\le N^*\le U$.
+
+\paragraph{Proof dependencies.}
+Merge adjacent same-axis turns and remove zero moves. Up to three
+commands the remaining words are permutations of distinct axes or
+$ABA$. Extend each original two-axis position box by the full temporary
+range of each possible repeated axis. Preserve all uncertain edges in
+the progress graph. Whole-box obstructions and sound endpoint bounds
+eliminate no feasible word. Induction over the subdivision tree and the
+acyclic progress graph gives the lower bound. A single feasible path
+supplies the upper bound.
+
+\paragraph{Corrections.}
+The chord estimate requires half-width $h\le\pi$. At $h=2\pi$ an
+antipodal point refutes the unmodified estimate. Orbit parameters are
+increments from the initial pose. Fixed and invariant contacts rely on
+the contact predicate. Up to 31 interior probes suggest witnesses.
+Only uniform obstruction permits rejection. Travel has no optimality claim.
+
+\paragraph{Numerical evidence.}
+All 2,560 single and 7,287 pair eliminations were reproduced using
+circle distances and inverse goal rotations. All 377 selected paths
+passed replay. Bounds agreed in 344 of 384 scenes. Among 70 additional
+determinations, 62 used order exclusions. None required expanding
+a repeated-axis root in the excluded layers of this run.
+
+\paragraph{Verdict.}
+Provisional same-family review. The software shares collision primitives
+and uses floating point. No formal numerical certificate is asserted.
+\end{document}
