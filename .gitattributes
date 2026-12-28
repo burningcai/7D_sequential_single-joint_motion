@@ -1,0 +1,4 @@
+# Phase 18.29 tests compare regenerated text artifacts byte for byte.
+examples/phase1829/*.csv text eol=lf
+examples/phase1829/*.json text eol=lf
+examples/phase1829/*.html text eol=lf

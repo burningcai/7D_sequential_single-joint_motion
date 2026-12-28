@@ -1,0 +1,47 @@
+{
+  "original": {
+    "lock1821": "0b8a198e319fa916d30a84690b5afd0dc8984300c8c6ce315e0756a63b82b7cc",
+    "inputs": {
+      "docs/phase1825/protocol.md": "618dc4b831624bb8aaa97c8b191e5a917c8672deb9faa9cf82df23d898158613",
+      "examples/phase175/dev.jsonl": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+      "arm7/finite1824.py": "af084bf293b6515814e256ca24102689b13ad79faf811cf33ec08c8d3047119f",
+      "arm7/orders1825.py": "09306516d391bc2923707240056ba1fb5efed7fcf8956a3668b70c944a83c005",
+      "arm7/cover1825.py": "2911ab34a1f495c6ef179f353d0f2ea99ddb67775a76aeb922524ef9421723c7",
+      "arm7/phase1825.py": "524e5819e03e6cd18e2cfb0a65f87a43b658a8fc9d3e9005f831bec8f9d8a76d"
+    },
+    "base": 38000000,
+    "per_robot": 24,
+    "repeats": 3,
+    "workers": 4,
+    "methods": [
+      "words",
+      "memo",
+      "graph",
+      "lazy"
+    ],
+    "snapshot_ms": 200
+  },
+  "files": {
+    "docs/phase1825/ablation_plan.md": "7a78cb23c1667c8bef26a16542092602c6abe06fffd65f14bfff1db64e0c6ddd",
+    "examples/phase1825/hashes.json": "4eb00bc91655663080999bf63d3c1be904a0e76a9c61733034d646d1f141d681",
+    "arm7/ablate1825.py": "79bbafd892c1ab0c0cce0874acf25724167c8df83c7ab38b83966b3814683380",
+    "arm7/wordbb1825.py": "63d1cefce336caf6f18a0306abd020231d64847a10750e56d43fdcd39c096844",
+    "arm7/study1825.py": "c0fad253aa9d3559ee0d2b92ebcf61f5dbc0e5d5fdf013e30dd2e427a551b0dd",
+    "arm7/report1825.py": "9563c0dff0bde94b32ce280e7865f2280fad5a8fcb153e1d8b01c6e2df3352ee"
+  },
+  "variants": [
+    "full",
+    "no_repeat",
+    "no_chord",
+    "no_projection",
+    "no_box_collision",
+    "generic_bb"
+  ],
+  "snapshots_ms": [
+    200,
+    1000
+  ],
+  "repeats": 3,
+  "workers": 4,
+  "resampling_seed": 18250
+}

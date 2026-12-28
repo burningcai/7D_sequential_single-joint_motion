@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>有限指令规划 · 审查记录</title>
+
+<meta name="generator" content="ARIS render-html (dashboard, v1)">
+<meta name="aris:source-path" content="docs\phase1824\PROOF_AUDIT.md">
+<meta name="aris:source-sha256" content="e74c1100bfb205691c0ef4a677d7df4e290fc38f5174de81dbcde1e310399915">
+<meta name="aris:generated-at" content="2026-12-28 05:30 UTC">
+
+<!-- offline mode: MathJax + highlight.js skipped; math and code blocks render as plain text -->
+
+<style>
+:root {
+  --bg: #fdfcf7;
+  --bg-soft: #f4f1ea;
+  --bg-card: #ffffff;
+  --bg-code: #f8f5ec;
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-muted: #6b6b6b;
+  --primary: #1a4a8c;
+  --primary-soft: #2d6cb8;
+  --accent: #b8390e;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --info-bg: #dbeafe;
+  --good-bg: #d1fae5;
+  --good: #065f46;
+  --bad-bg: #fee2e2;
+  --bad: #991b1b;
+  --border: #d6d0c0;
+  --border-soft: #e8e3d5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", "Crimson Pro", "Georgia", "Songti SC", "STSong", serif;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+}
+
+.shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 32px 48px;
+}
+
+header.hero {
+  border-bottom: 3px double var(--primary);
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+header.hero .eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+header.hero h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+header.hero .subtitle {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0 0 6px;
+  font-style: italic;
+}
+header.hero .byline {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0 0 16px;
+}
+header.hero .byline strong { color: var(--ink); font-weight: 600; }
+header.hero .meta {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border-soft);
+  padding-top: 12px;
+}
+header.hero .meta span strong { color: var(--ink-soft); }
+header.hero .meta code {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 11px;
+  background: var(--bg-soft);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 16px 0 28px;
+}
+.grid.metrics { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+.card .card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.card .card-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.1;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  letter-spacing: -0.01em;
+}
+.card .card-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 6px;
+}
+.card.accent .card-value { color: var(--accent); }
+.card.good .card-value { color: var(--good); }
+.card.warn .card-value { color: var(--warn); }
+.card.bad .card-value { color: var(--bad); }
+
+h2 {
+  font-size: 20px;
+  margin: 32px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-weight: 700;
+}
+h3 { font-size: 16px; margin: 22px 0 8px; color: var(--primary); font-weight: 600; }
+h4 { font-size: 14px; margin: 16px 0 6px; color: var(--ink); font-weight: 600; }
+
+p { margin: 8px 0; }
+ul, ol { padding-left: 20px; margin: 8px 0; }
+ul li, ol li { margin: 3px 0; }
+ul li::marker { color: var(--primary); }
+
+strong { color: var(--accent); font-weight: 600; }
+em { color: var(--ink-soft); }
+
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+code:not(.hljs) {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 0.86em;
+  background: var(--bg-code);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+  color: var(--accent);
+}
+
+pre {
+  background: #fafaf6;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  padding: 0;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+pre code, pre code.hljs {
+  background: transparent !important;
+  display: block;
+  padding: 12px 16px !important;
+  font-size: 12.5px;
+  line-height: 1.5;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  color: var(--ink);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+thead { background: var(--primary); color: white; }
+th, td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+th { font-weight: 600; font-size: 12px; }
+tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: var(--bg-soft); }
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: "JetBrains Mono", "SF Mono", monospace;
+  letter-spacing: 0.02em;
+}
+.badge-good { background: var(--good-bg); color: var(--good); }
+.badge-warn { background: var(--warn-bg); color: var(--warn); }
+.badge-bad { background: var(--bad-bg); color: var(--bad); }
+.badge-info { background: var(--info-bg); color: var(--primary); }
+
+.callout {
+  margin: 14px 0;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border-left: 4px solid;
+  font-size: 14px;
+}
+.callout-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.callout-info { background: var(--info-bg); border-left-color: var(--primary); }
+.callout-info .callout-title { color: var(--primary); }
+.callout-warn { background: var(--warn-bg); border-left-color: var(--warn); }
+.callout-warn .callout-title { color: var(--warn); }
+.callout-good { background: var(--good-bg); border-left-color: var(--good); }
+.callout-good .callout-title { color: var(--good); }
+.callout-bad { background: var(--bad-bg); border-left-color: var(--bad); }
+.callout-bad .callout-title { color: var(--bad); }
+
+details {
+  background: white;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+details summary {
+  cursor: pointer;
+  padding: 9px 13px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--primary);
+  list-style: none;
+  user-select: none;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::before {
+  content: "▸ ";
+  margin-right: 4px;
+  display: inline-block;
+  transition: transform 0.15s;
+}
+details[open] summary::before { transform: rotate(90deg); }
+details[open] summary { border-bottom: 1px solid var(--border-soft); }
+details > :not(summary) { padding: 8px 13px; }
+
+footer.aris-footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+footer.aris-footer a { color: var(--ink-muted); border-bottom: 1px dotted var(--border); }
+
+@media (max-width: 600px) {
+  .shell { padding: 20px 16px; }
+  header.hero h1 { font-size: 22px; }
+  .card .card-value { font-size: 24px; }
+}
+@media print {
+  .shell { padding: 0; }
+  body { background: white; }
+  .card { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+<header class="hero">
+  <div class="eyebrow">Phase 18.24</div>
+  <h1>有限指令规划 · 审查记录</h1>
+
+  <div class="meta">
+    <span><strong>Source:</strong> <code>docs\phase1824\PROOF_AUDIT.md</code></span>
+    <span><strong>SHA256:</strong> <code>e74c1100bfb2</code></span>
+    <span><strong>Rendered:</strong> 2026-12-28 05:30 UTC</span>
+  </div>
+</header>
+
+<h1 id="phase-1824-有限指令规划审查记录">Phase 18.24 有限指令规划审查记录</h1>
+<p><strong>结论为有条件成立。</strong> 在静态逐轴运动、限位内实数角段和可靠的几何判据下，四条引理和两条定理支持任意给定的有限指令预算。三轮审读来自同一模型家族，仍需外部独立复核。</p>
+<p><a href="../phase1824.md">数学正文</a> · <a href="PROOF_SKELETON.md">证明依赖</a> · <a href="proof_audit_report.pdf">英文 PDF</a> · <a href="../../examples/phase1824/summary.json">复算数据</a></p>
+<h2 id="怎样读结果">怎样读结果</h2>
+<p>若起点不在目标集合，且从第一层起连续排除了三层，最少需要四条指令。再给出四条指令的可行路径，就确定了最优值。即使第三层全部排除，只要第二层仍有未决区域，单凭这些信息也只能把下界推到 2。</p>
+<table><thead><tr><th>检查对象</th><th>结果</th><th>适用范围</th></tr></thead><tbody><tr><td>二维门槛例子</td><td>每层最多 5 盒给出 [2,4]，每层最多 5,000 盒给出 [4,4]</td><td>连续角度盒的完整小例子，可独立手算</td></tr><tr><td>冻结机械臂路径</td><td>279 条三指令及 65 条四指令路径通过回放</td><td>固定角度重新找顺序，未重新排除全部更短路径</td></tr><tr><td>旧版对照</td><td>279 条三指令与 Orders 判据一致</td><td>两者共用 NativeArc，几何误差可能相关</td></tr><tr><td>七轴第四层</td><td>1,512 种顺序归入 161 组，合计 2,009 个进度点、3,472 条网格边</td><td>每组一个完整网格，未计连续细分和几何成本，不能据此推断加速比</td></tr></tbody></table>
+<h2 id="逐项核查和修订">逐项核查和修订</h2>
+<table><thead><tr><th>编号</th><th>位置</th><th>风险和处理</th></tr></thead><tbody><tr><td>A1</td><td>引理 4</td><td>末轴集合只编码相邻轴不同的顺序。明确区分离散可达与非零角差，内图另查零步。</td></tr><tr><td>A2</td><td>定理 2</td><td>补全下界例子的第一层排除前提，测试未决层和已排除层交错。</td></tr><tr><td>A3</td><td>收敛条件</td><td>明确每盒判据有限返回、各根及层公平调度和局部可判定。有限预算耗尽时保留未决。</td></tr><tr><td>A4</td><td>复杂度</td><td>分开图规模、可寻址字长、活跃轴遍历、几何调用及参数细分成本。</td></tr><tr><td>A5</td><td>实验解释</td><td>区分精确模型的条件性推导与双精度数值回放。</td></tr><tr><td>B1</td><td>计数程序</td><td>修复空序列的零分母，补测单轴无合法顺序的层。</td></tr><tr><td>C1</td><td>示例终点</td><td>点 (1.4375, 1.5) 落在目标圆周却违反第三道门槛。终点单独检查门槛，测试同时覆盖圆周两端。此前末段已拦截此点，复算结果不变。</td></tr><tr><td>C2</td><td>示例下界</td><td>以第一条跨过严格阈值的指令为依据，避免假设开区间存在最早时刻。</td></tr></tbody></table>
+<h2 id="审查过程">审查过程</h2>
+<ol><li><code>/root/finite24proof</code> 检查推导、反例和计算量，提出 A1 至 A5。</li><li><code>/root/finite24blind</code> 重新检查修订稿及参考实现，发现 B1。对次数向量 (0)、(1)、(1,1)、(2,1)、(2,2) 的 533,713 种三值边标记，以显式枚举顺序核对图传播。此前中断的 <code>/root/finite24check</code> 未计入结论。</li><li><code>/root/finite24final</code> 复查核心引理和定理，提出 C1、C2。最后两项由实现者修订，并补测示例边界。</li></ol>
+<h2 id="复核入口与限制">复核入口与限制</h2>
+<p><a href="../../arm7/finite1824.py">核心实现</a> · <a href="../../arm7/phase1824.py">回放与示例</a> · <a href="../../tests/test_phase1824.py">自动测试</a> · <a href="PROOF_CHECK_STATE.json">审查状态</a> · <a href="PROOF_AUDIT.json">输入摘要与问题记录</a></p>
+<p>在项目根目录执行下列命令。最后一项逐字段比较重新生成的结果与归档摘要。</p>
+<p>~<del>powershell uv run --locked python -m arm7.phase1821 uv run --locked python -m arm7.phase1824 uv run --locked python -m pytest -q tests/test_phase1824.py </del>~</p>
+<p>精确模型中的排除依赖可靠的整盒判据。当前机械臂回放使用双精度，未作全程向外舍入的形式验证。尚未在机械臂上进行大规模第四层连续域排除实验，也未证明任意有限预算下搜索都能消除未决区域。</p>
+
+<footer class="aris-footer">
+  Generated by <a href="https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/render-html/SKILL.md">ARIS <code>/render-html</code></a> ·
+  source <code>docs\phase1824\PROOF_AUDIT.md</code> ·
+  SHA256 <code>e74c1100bfb2</code> ·
+  generated at 2026-12-28 05:30 UTC.
+  Edit the source Markdown / JSON, then re-render.
+</footer>
+
+</div>
+</body>
+</html>

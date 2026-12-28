@@ -1,0 +1,3 @@
+{"seed":22000022,"robot":"panda","peak_bytes":{"words":4393665,"memo":4391324,"graph":4393459,"lazy":4430699}}
+{"seed":22100000,"robot":"iiwa","peak_bytes":{"words":455579,"memo":420344,"graph":423334,"lazy":419783}}
+{"seed":22200000,"robot":"ur5e","peak_bytes":{"words":6020577,"memo":6139520,"graph":6013018,"lazy":6016640}}

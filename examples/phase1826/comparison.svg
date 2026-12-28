@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="560" viewBox="0 0 1090 560">
+<title>Fourth-layer timing and verified five-command witnesses</title>
+<rect width="1090" height="560" fill="#f2f6f9"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="28" y="35" fill="#007565" font-size="14" font-weight="700" text-anchor="start">PHASE 18.26    /    RETROSPECTIVE SEARCH</text>
+<text x="28" y="78" fill="#152f45" font-size="32" font-weight="700" text-anchor="start">Ruling out all paths of four commands or less</text>
+<rect x="24" y="105" width="457" height="400" rx="10" fill="white"/>
+<rect x="499" y="105" width="567" height="400" rx="10" fill="white"/>
+<text x="44" y="143" fill="#152f45" font-size="21" font-weight="600" text-anchor="start">Cost by search depth</text>
+<text x="44" y="169" fill="#475f73" font-size="15" font-weight="400" text-anchor="start">Median cumulative time in ms · log scale</text>
+<path d="M46 196 L75 196" stroke="#255d9f" stroke-width="4"/>
+<text x="84" y="201" fill="#255d9f" font-size="15" font-weight="400" text-anchor="start">18.25 · 17 reaching layer 4</text>
+<path d="M99 453 L437 453" stroke="#dce4eb" stroke-width="1"/>
+<text x="90" y="458" fill="#475f73" font-size="13" font-weight="400" text-anchor="end">0.1</text>
+<path d="M99 403 L437 403" stroke="#dce4eb" stroke-width="1"/>
+<text x="90" y="408" fill="#475f73" font-size="13" font-weight="400" text-anchor="end">1</text>
+<path d="M99 353 L437 353" stroke="#dce4eb" stroke-width="1"/>
+<text x="90" y="358" fill="#475f73" font-size="13" font-weight="400" text-anchor="end">10</text>
+<path d="M99 303 L437 303" stroke="#dce4eb" stroke-width="1"/>
+<text x="90" y="308" fill="#475f73" font-size="13" font-weight="400" text-anchor="end">100</text>
+<path d="M99 253 L437 253" stroke="#dce4eb" stroke-width="1"/>
+<text x="90" y="258" fill="#475f73" font-size="13" font-weight="400" text-anchor="end">1000</text>
+<text x="107" y="484" fill="#475f73" font-size="14" font-weight="400" text-anchor="middle">k = 1</text>
+<text x="202" y="484" fill="#475f73" font-size="14" font-weight="400" text-anchor="middle">k = 2</text>
+<text x="297" y="484" fill="#475f73" font-size="14" font-weight="400" text-anchor="middle">k = 3</text>
+<text x="392" y="484" fill="#475f73" font-size="14" font-weight="400" text-anchor="middle">k = 4</text>
+<path d="M107 418.4105737814809 L202 387.71631271699584" stroke="#255d9f" stroke-width="2"/>
+<path d="M202 387.71631271699584 L297 330.83536390397177" stroke="#255d9f" stroke-width="2"/>
+<path d="M297 330.83536390397177 L392 271.8563682421001" stroke="#255d9f" stroke-width="2"/>
+<circle cx="107" cy="418.4105737814809" r="4.5" fill="#255d9f"/>
+<circle cx="202" cy="387.71631271699584" r="4.5" fill="#255d9f"/>
+<circle cx="297" cy="330.83536390397177" r="4.5" fill="#255d9f"/>
+<circle cx="392" cy="271.8563682421001" r="4.5" fill="#255d9f"/>
+<text x="402" y="276.8563682421001" fill="#255d9f" font-size="14" font-weight="600" text-anchor="start">420</text>
+<path d="M46 220 L75 220" stroke="#007565" stroke-width="4"/>
+<text x="84" y="225" fill="#007565" font-size="15" font-weight="400" text-anchor="start">18.22 · 17 prior [4, 5] cases</text>
+<path d="M107 421.5397171498486 L202 389.62381418421774" stroke="#007565" stroke-width="2"/>
+<path d="M202 389.62381418421774 L297 335.3587600614426" stroke="#007565" stroke-width="2"/>
+<path d="M297 335.3587600614426 L392 256.5323801538585" stroke="#007565" stroke-width="2"/>
+<circle cx="107" cy="421.5397171498486" r="4.5" fill="#007565"/>
+<circle cx="202" cy="389.62381418421774" r="4.5" fill="#007565"/>
+<circle cx="297" cy="335.3587600614426" r="4.5" fill="#007565"/>
+<circle cx="392" cy="256.5323801538585" r="4.5" fill="#007565"/>
+<text x="402" y="261.5323801538585" fill="#007565" font-size="14" font-weight="600" text-anchor="start">850</text>
+<text x="521" y="143" fill="#152f45" font-size="21" font-weight="600" text-anchor="start">Three cases with a minimum of five</text>
+<text x="521" y="169" fill="#475f73" font-size="15" font-weight="400" text-anchor="start">All shorter layers closed · verified archived paths</text>
+<text x="521" y="210" fill="#152f45" font-size="17" font-weight="600" text-anchor="start">Panda   37000015</text>
+<text x="1045" y="210" fill="#475f73" font-size="15" font-weight="400" text-anchor="end">0.7301 mm error</text>
+<rect x="521" y="220" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="570" y="241" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J6</text>
+<text x="570" y="263" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">140.64°</text>
+<rect x="627" y="220" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="676" y="241" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J4</text>
+<text x="676" y="263" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-131.14°</text>
+<rect x="733" y="220" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="782" y="241" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J3</text>
+<text x="782" y="263" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">49.70°</text>
+<rect x="839" y="220" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="888" y="241" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J4</text>
+<text x="888" y="263" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-35.19°</text>
+<rect x="945" y="220" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="994" y="241" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J2</text>
+<text x="994" y="263" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">30.27°</text>
+<text x="521" y="308" fill="#152f45" font-size="17" font-weight="600" text-anchor="start">Panda   37000089</text>
+<text x="1045" y="308" fill="#475f73" font-size="15" font-weight="400" text-anchor="end">0.9412 mm error</text>
+<rect x="521" y="318" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="570" y="339" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J6</text>
+<text x="570" y="361" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">144.38°</text>
+<rect x="627" y="318" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="676" y="339" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J2</text>
+<text x="676" y="361" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">14.09°</text>
+<rect x="733" y="318" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="782" y="339" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J1</text>
+<text x="782" y="361" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">160.52°</text>
+<rect x="839" y="318" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="888" y="339" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J2</text>
+<text x="888" y="361" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">1.71°</text>
+<rect x="945" y="318" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="994" y="339" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J4</text>
+<text x="994" y="361" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-22.74°</text>
+<text x="521" y="406" fill="#152f45" font-size="17" font-weight="600" text-anchor="start">UR5e   37200055</text>
+<text x="1045" y="406" fill="#475f73" font-size="15" font-weight="400" text-anchor="end">0.0325 mm error</text>
+<rect x="521" y="416" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="570" y="437" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J3</text>
+<text x="570" y="459" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">133.04°</text>
+<rect x="627" y="416" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="676" y="437" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J2</text>
+<text x="676" y="459" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-160.31°</text>
+<rect x="733" y="416" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="782" y="437" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J3</text>
+<text x="782" y="459" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">79.02°</text>
+<rect x="839" y="416" width="98" height="53" rx="5" fill="#daf2ea"/>
+<text x="888" y="437" fill="#007565" font-size="15" font-weight="700" text-anchor="middle">J2</text>
+<text x="888" y="459" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-144.52°</text>
+<rect x="945" y="416" width="98" height="53" rx="5" fill="#ebf1f8"/>
+<text x="994" y="437" fill="#152f45" font-size="15" font-weight="700" text-anchor="middle">J5</text>
+<text x="994" y="459" fill="#152f45" font-size="15" font-weight="400" text-anchor="middle">-99.90°</text>
+<text x="28" y="539" fill="#475f73" font-size="15" font-weight="400" text-anchor="start">Green cells mark repeated joints. Angles are absolute and rounded for display. The goal tolerance is 1 mm.</text>
+</g></svg>

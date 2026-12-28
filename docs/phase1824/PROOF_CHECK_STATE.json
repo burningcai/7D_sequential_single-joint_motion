@@ -1,0 +1,30 @@
+{
+  "phase": "18.24",
+  "status": "completed",
+  "acceptance_status": "provisional",
+  "proof": "docs/phase1824.md",
+  "rounds": 3,
+  "reviews": [
+    "/root/finite24proof",
+    "/root/finite24blind",
+    "/root/finite24final"
+  ],
+  "interrupted_reviews": [
+    "/root/finite24check"
+  ],
+  "resolved": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B1",
+    "C1",
+    "C2"
+  ],
+  "remaining": [
+    "external review",
+    "formal floating-point validation outside scope"
+  ],
+  "generated_at": "2026-12-28T05:30:17.678272+00:00"
+}

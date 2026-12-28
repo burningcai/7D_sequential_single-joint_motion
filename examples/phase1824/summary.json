@@ -1,0 +1,772 @@
+{
+  "example": {
+    "commands": [
+      [
+        4,
+        -135.2953218095713
+      ],
+      [
+        1,
+        -99.00735547843891
+      ],
+      [
+        2,
+        -36.913808746954814
+      ],
+      [
+        1,
+        -126.79433896092551
+      ]
+    ],
+    "counts": [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "error_mm": 0.007151256332175947,
+    "parameters_deg": [
+      -126.79433896092551,
+      -36.913808746954814,
+      -135.2953218095713,
+      -99.00735547843891
+    ],
+    "seed": 37000012
+  },
+  "grids": {
+    "6": {
+      "1": {
+        "shapes": {
+          "1": {
+            "edges": 6,
+            "groups": 6,
+            "vertices": 12,
+            "words": 6
+          }
+        },
+        "total": {
+          "edges": 6,
+          "groups": 6,
+          "vertices": 12,
+          "words": 6
+        }
+      },
+      "2": {
+        "shapes": {
+          "1+1": {
+            "edges": 60,
+            "groups": 15,
+            "vertices": 60,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 60,
+          "groups": 15,
+          "vertices": 60,
+          "words": 30
+        }
+      },
+      "3": {
+        "shapes": {
+          "1+1+1": {
+            "edges": 240,
+            "groups": 20,
+            "vertices": 160,
+            "words": 120
+          },
+          "2+1": {
+            "edges": 210,
+            "groups": 30,
+            "vertices": 180,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 450,
+          "groups": 50,
+          "vertices": 340,
+          "words": 150
+        }
+      },
+      "4": {
+        "shapes": {
+          "1+1+1+1": {
+            "edges": 480,
+            "groups": 15,
+            "vertices": 240,
+            "words": 360
+          },
+          "2+1+1": {
+            "edges": 1200,
+            "groups": 60,
+            "vertices": 720,
+            "words": 360
+          },
+          "2+2": {
+            "edges": 180,
+            "groups": 15,
+            "vertices": 135,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 1860,
+          "groups": 90,
+          "vertices": 1095,
+          "words": 750
+        }
+      },
+      "5": {
+        "shapes": {
+          "1+1+1+1+1": {
+            "edges": 480,
+            "groups": 6,
+            "vertices": 192,
+            "words": 720
+          },
+          "2+1+1+1": {
+            "edges": 3120,
+            "groups": 60,
+            "vertices": 1440,
+            "words": 2160
+          },
+          "2+2+1": {
+            "edges": 1980,
+            "groups": 60,
+            "vertices": 1080,
+            "words": 720
+          },
+          "3+1+1": {
+            "edges": 1680,
+            "groups": 60,
+            "vertices": 960,
+            "words": 120
+          },
+          "3+2": {
+            "edges": 510,
+            "groups": 30,
+            "vertices": 360,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 7770,
+          "groups": 216,
+          "vertices": 4032,
+          "words": 3750
+        }
+      },
+      "6": {
+        "shapes": {
+          "1+1+1+1+1+1": {
+            "edges": 192,
+            "groups": 1,
+            "vertices": 64,
+            "words": 720
+          },
+          "2+1+1+1+1": {
+            "edges": 3840,
+            "groups": 30,
+            "vertices": 1440,
+            "words": 7200
+          },
+          "2+2+1+1": {
+            "edges": 7560,
+            "groups": 90,
+            "vertices": 3240,
+            "words": 7560
+          },
+          "2+2+2": {
+            "edges": 1080,
+            "groups": 20,
+            "vertices": 540,
+            "words": 600
+          },
+          "3+1+1+1": {
+            "edges": 4320,
+            "groups": 60,
+            "vertices": 1920,
+            "words": 1440
+          },
+          "3+2+1": {
+            "edges": 5520,
+            "groups": 120,
+            "vertices": 2880,
+            "words": 1200
+          },
+          "3+3": {
+            "edges": 360,
+            "groups": 15,
+            "vertices": 240,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 22872,
+          "groups": 336,
+          "vertices": 10324,
+          "words": 18750
+        }
+      },
+      "7": {
+        "shapes": {
+          "2+1+1+1+1+1": {
+            "edges": 1824,
+            "groups": 6,
+            "vertices": 576,
+            "words": 10800
+          },
+          "2+2+1+1+1": {
+            "edges": 12240,
+            "groups": 60,
+            "vertices": 4320,
+            "words": 39600
+          },
+          "2+2+2+1": {
+            "edges": 8100,
+            "groups": 60,
+            "vertices": 3240,
+            "words": 14760
+          },
+          "3+1+1+1+1": {
+            "edges": 5280,
+            "groups": 30,
+            "vertices": 1920,
+            "words": 7200
+          },
+          "3+2+1+1": {
+            "edges": 20880,
+            "groups": 180,
+            "vertices": 8640,
+            "words": 17280
+          },
+          "3+2+2": {
+            "edges": 4500,
+            "groups": 60,
+            "vertices": 2160,
+            "words": 2280
+          },
+          "3+3+1": {
+            "edges": 3840,
+            "groups": 60,
+            "vertices": 1920,
+            "words": 1080
+          },
+          "4+1+1+1": {
+            "edges": 5520,
+            "groups": 60,
+            "vertices": 2400,
+            "words": 360
+          },
+          "4+2+1": {
+            "edges": 7080,
+            "groups": 120,
+            "vertices": 3600,
+            "words": 360
+          },
+          "4+3": {
+            "edges": 930,
+            "groups": 30,
+            "vertices": 600,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 70194,
+          "groups": 666,
+          "vertices": 29376,
+          "words": 93750
+        }
+      },
+      "8": {
+        "shapes": {
+          "2+2+1+1+1+1": {
+            "edges": 7200,
+            "groups": 15,
+            "vertices": 2160,
+            "words": 86400
+          },
+          "2+2+2+1+1": {
+            "edges": 19440,
+            "groups": 60,
+            "vertices": 6480,
+            "words": 133200
+          },
+          "2+2+2+2": {
+            "edges": 3240,
+            "groups": 15,
+            "vertices": 1215,
+            "words": 12960
+          },
+          "3+1+1+1+1+1": {
+            "edges": 2496,
+            "groups": 6,
+            "vertices": 768,
+            "words": 14400
+          },
+          "3+2+1+1+1": {
+            "edges": 33600,
+            "groups": 120,
+            "vertices": 11520,
+            "words": 115200
+          },
+          "3+2+2+1": {
+            "edges": 33480,
+            "groups": 180,
+            "vertices": 12960,
+            "words": 69120
+          },
+          "3+3+1+1": {
+            "edges": 14400,
+            "groups": 90,
+            "vertices": 5760,
+            "words": 16560
+          },
+          "3+3+2": {
+            "edges": 6240,
+            "groups": 60,
+            "vertices": 2880,
+            "words": 4440
+          },
+          "4+1+1+1+1": {
+            "edges": 6720,
+            "groups": 30,
+            "vertices": 2400,
+            "words": 3600
+          },
+          "4+2+1+1": {
+            "edges": 26640,
+            "groups": 180,
+            "vertices": 10800,
+            "words": 9720
+          },
+          "4+2+2": {
+            "edges": 5760,
+            "groups": 60,
+            "vertices": 2700,
+            "words": 1440
+          },
+          "4+3+1": {
+            "edges": 9840,
+            "groups": 120,
+            "vertices": 4800,
+            "words": 1680
+          },
+          "4+4": {
+            "edges": 600,
+            "groups": 15,
+            "vertices": 375,
+            "words": 30
+          }
+        },
+        "total": {
+          "edges": 169656,
+          "groups": 951,
+          "vertices": 64818,
+          "words": 468750
+        }
+      }
+    },
+    "7": {
+      "1": {
+        "shapes": {
+          "1": {
+            "edges": 7,
+            "groups": 7,
+            "vertices": 14,
+            "words": 7
+          }
+        },
+        "total": {
+          "edges": 7,
+          "groups": 7,
+          "vertices": 14,
+          "words": 7
+        }
+      },
+      "2": {
+        "shapes": {
+          "1+1": {
+            "edges": 84,
+            "groups": 21,
+            "vertices": 84,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 84,
+          "groups": 21,
+          "vertices": 84,
+          "words": 42
+        }
+      },
+      "3": {
+        "shapes": {
+          "1+1+1": {
+            "edges": 420,
+            "groups": 35,
+            "vertices": 280,
+            "words": 210
+          },
+          "2+1": {
+            "edges": 294,
+            "groups": 42,
+            "vertices": 252,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 714,
+          "groups": 77,
+          "vertices": 532,
+          "words": 252
+        }
+      },
+      "4": {
+        "shapes": {
+          "1+1+1+1": {
+            "edges": 1120,
+            "groups": 35,
+            "vertices": 560,
+            "words": 840
+          },
+          "2+1+1": {
+            "edges": 2100,
+            "groups": 105,
+            "vertices": 1260,
+            "words": 630
+          },
+          "2+2": {
+            "edges": 252,
+            "groups": 21,
+            "vertices": 189,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 3472,
+          "groups": 161,
+          "vertices": 2009,
+          "words": 1512
+        }
+      },
+      "5": {
+        "shapes": {
+          "1+1+1+1+1": {
+            "edges": 1680,
+            "groups": 21,
+            "vertices": 672,
+            "words": 2520
+          },
+          "2+1+1+1": {
+            "edges": 7280,
+            "groups": 140,
+            "vertices": 3360,
+            "words": 5040
+          },
+          "2+2+1": {
+            "edges": 3465,
+            "groups": 105,
+            "vertices": 1890,
+            "words": 1260
+          },
+          "3+1+1": {
+            "edges": 2940,
+            "groups": 105,
+            "vertices": 1680,
+            "words": 210
+          },
+          "3+2": {
+            "edges": 714,
+            "groups": 42,
+            "vertices": 504,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 16079,
+          "groups": 413,
+          "vertices": 8106,
+          "words": 9072
+        }
+      },
+      "6": {
+        "shapes": {
+          "1+1+1+1+1+1": {
+            "edges": 1344,
+            "groups": 7,
+            "vertices": 448,
+            "words": 5040
+          },
+          "2+1+1+1+1": {
+            "edges": 13440,
+            "groups": 105,
+            "vertices": 5040,
+            "words": 25200
+          },
+          "2+2+1+1": {
+            "edges": 17640,
+            "groups": 210,
+            "vertices": 7560,
+            "words": 17640
+          },
+          "2+2+2": {
+            "edges": 1890,
+            "groups": 35,
+            "vertices": 945,
+            "words": 1050
+          },
+          "3+1+1+1": {
+            "edges": 10080,
+            "groups": 140,
+            "vertices": 4480,
+            "words": 3360
+          },
+          "3+2+1": {
+            "edges": 9660,
+            "groups": 210,
+            "vertices": 5040,
+            "words": 2100
+          },
+          "3+3": {
+            "edges": 504,
+            "groups": 21,
+            "vertices": 336,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 54558,
+          "groups": 728,
+          "vertices": 23849,
+          "words": 54432
+        }
+      },
+      "7": {
+        "shapes": {
+          "1+1+1+1+1+1+1": {
+            "edges": 448,
+            "groups": 1,
+            "vertices": 128,
+            "words": 5040
+          },
+          "2+1+1+1+1+1": {
+            "edges": 12768,
+            "groups": 42,
+            "vertices": 4032,
+            "words": 75600
+          },
+          "2+2+1+1+1": {
+            "edges": 42840,
+            "groups": 210,
+            "vertices": 15120,
+            "words": 138600
+          },
+          "2+2+2+1": {
+            "edges": 18900,
+            "groups": 140,
+            "vertices": 7560,
+            "words": 34440
+          },
+          "3+1+1+1+1": {
+            "edges": 18480,
+            "groups": 105,
+            "vertices": 6720,
+            "words": 25200
+          },
+          "3+2+1+1": {
+            "edges": 48720,
+            "groups": 420,
+            "vertices": 20160,
+            "words": 40320
+          },
+          "3+2+2": {
+            "edges": 7875,
+            "groups": 105,
+            "vertices": 3780,
+            "words": 3990
+          },
+          "3+3+1": {
+            "edges": 6720,
+            "groups": 105,
+            "vertices": 3360,
+            "words": 1890
+          },
+          "4+1+1+1": {
+            "edges": 12880,
+            "groups": 140,
+            "vertices": 5600,
+            "words": 840
+          },
+          "4+2+1": {
+            "edges": 12390,
+            "groups": 210,
+            "vertices": 6300,
+            "words": 630
+          },
+          "4+3": {
+            "edges": 1302,
+            "groups": 42,
+            "vertices": 840,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 183323,
+          "groups": 1520,
+          "vertices": 73600,
+          "words": 326592
+        }
+      },
+      "8": {
+        "shapes": {
+          "2+1+1+1+1+1+1": {
+            "edges": 4928,
+            "groups": 7,
+            "vertices": 1344,
+            "words": 105840
+          },
+          "2+2+1+1+1+1": {
+            "edges": 50400,
+            "groups": 105,
+            "vertices": 15120,
+            "words": 604800
+          },
+          "2+2+2+1+1": {
+            "edges": 68040,
+            "groups": 210,
+            "vertices": 22680,
+            "words": 466200
+          },
+          "2+2+2+2": {
+            "edges": 7560,
+            "groups": 35,
+            "vertices": 2835,
+            "words": 30240
+          },
+          "3+1+1+1+1+1": {
+            "edges": 17472,
+            "groups": 42,
+            "vertices": 5376,
+            "words": 100800
+          },
+          "3+2+1+1+1": {
+            "edges": 117600,
+            "groups": 420,
+            "vertices": 40320,
+            "words": 403200
+          },
+          "3+2+2+1": {
+            "edges": 78120,
+            "groups": 420,
+            "vertices": 30240,
+            "words": 161280
+          },
+          "3+3+1+1": {
+            "edges": 33600,
+            "groups": 210,
+            "vertices": 13440,
+            "words": 38640
+          },
+          "3+3+2": {
+            "edges": 10920,
+            "groups": 105,
+            "vertices": 5040,
+            "words": 7770
+          },
+          "4+1+1+1+1": {
+            "edges": 23520,
+            "groups": 105,
+            "vertices": 8400,
+            "words": 12600
+          },
+          "4+2+1+1": {
+            "edges": 62160,
+            "groups": 420,
+            "vertices": 25200,
+            "words": 22680
+          },
+          "4+2+2": {
+            "edges": 10080,
+            "groups": 105,
+            "vertices": 4725,
+            "words": 2520
+          },
+          "4+3+1": {
+            "edges": 17220,
+            "groups": 210,
+            "vertices": 8400,
+            "words": 2940
+          },
+          "4+4": {
+            "edges": 840,
+            "groups": 21,
+            "vertices": 525,
+            "words": 42
+          }
+        },
+        "total": {
+          "edges": 502460,
+          "groups": 2415,
+          "vertices": 183645,
+          "words": 1959552
+        }
+      }
+    }
+  },
+  "singleton_replays": {
+    "1+1+1": 278,
+    "1+1+1+1": 20,
+    "2+1": 1,
+    "2+1+1": 45
+  },
+  "staircase": {
+    "interval": [
+      4,
+      4
+    ],
+    "layers": [
+      {
+        "boxes": 2,
+        "path": [],
+        "status": "EXCLUDED"
+      },
+      {
+        "boxes": 21,
+        "path": [],
+        "status": "EXCLUDED"
+      },
+      {
+        "boxes": 156,
+        "path": [],
+        "status": "EXCLUDED"
+      },
+      {
+        "boxes": 5,
+        "path": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ],
+          [
+            1,
+            1.5
+          ],
+          [
+            2,
+            1.5
+          ]
+        ],
+        "status": "VERIFIED"
+      }
+    ]
+  }
+}

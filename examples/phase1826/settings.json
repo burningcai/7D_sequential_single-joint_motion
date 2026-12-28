@@ -1,0 +1,28 @@
+{
+  "cap": 12000,
+  "max_boxes": 300000,
+  "width": 0.002,
+  "radii": [
+    0.003,
+    0.003,
+    0.009,
+    0.055
+  ],
+  "preview": 192,
+  "probe_limit": 512,
+  "workers": 4,
+  "files": {
+    "arm7/refine1826.py": "5d54030094932e31b37b2e9dbc76c1abdfcc36384fbc1f604c9aa4598b9c1a04",
+    "arm7/phase1826.py": "449cae08f5943ab8593c078eb296b8eb9863fdd6fe8dff4e9b289918311dce32",
+    "arm7/cover1825.py": "2911ab34a1f495c6ef179f353d0f2ea99ddb67775a76aeb922524ef9421723c7",
+    "arm7/orders1825.py": "09306516d391bc2923707240056ba1fb5efed7fcf8956a3668b70c944a83c005",
+    "arm7/finite1824.py": "af084bf293b6515814e256ca24102689b13ad79faf811cf33ec08c8d3047119f",
+    "arm7/audit1822.py": "57184342cdbc37170e576eab956bf629ec684cac7321c96025436ce2b8f2a07d",
+    "arm7/audit175.py": "118aa4fe3bcecedca3922209dc50f79b817054139a34b4f0e32020727eef72e0",
+    "arm7/triples1812.py": "8ba5d7e338e80aa9992ad7f5a0537ce99b8c80deddd17c709bdd0483aa5ce50b",
+    "arm7/native_arc175.py": "fb912cd4d44b38d662db33a719f538a9449b670ed52a4c50f7dd972a81454ab5",
+    "arm7/boxes187.py": "592fc00e301d82cf24deaa42b3b9bc0895ec6aeff76c2bae27fe515a61e4a471",
+    "examples/phase1825/hashes.json": "4eb00bc91655663080999bf63d3c1be904a0e76a9c61733034d646d1f141d681",
+    "docs/phase1826/protocol.md": "20b998ef9fad5519716f2096943b2a8af7e41b8bc9874c0cecae15aeaacc4e3d"
+  }
+}

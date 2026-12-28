@@ -1,0 +1,94 @@
+{
+  "phase": "18.24",
+  "audit_skill": "proof-checker",
+  "verdict": "WARN",
+  "reason_code": "same_family_provisional",
+  "summary": "Conditional claims reviewed. Same-family review only. No full robot layer-four exclusion or formal floating-point certification.",
+  "audited_input_hashes": {
+    "../phase1824.md": "466f91b41f3b8c016c9d52fc9454176e0463b59a6d5c25bef020f0ee688caaa0",
+    "../../arm7/finite1824.py": "af084bf293b6515814e256ca24102689b13ad79faf811cf33ec08c8d3047119f",
+    "../../arm7/phase1824.py": "43b9b31e87f11d4cc82b6dd15e5420d4a4d83b4ea59d20a27b0c5c94de038020",
+    "../../tests/test_phase1824.py": "4719113c7155dbc20f46a0c3052af772a684d4f8627727a139823a7c5fbcfc3d",
+    "../../examples/phase1824/summary.json": "6f978d3c48a59ca4d205a6697fc83f0e1f66cb13dd4dd5f5d699dde7f350c478",
+    "PROOF_SKELETON.md": "e61342d2fd6cd0ffff61f010a478ba7dd216ece85e77207d71e43bdb8283def9"
+  },
+  "trace_path": "PROOF_AUDIT.md",
+  "thread_id": "/root/finite24final",
+  "executor_model": "GPT-6 Codex",
+  "executor_family": "openai",
+  "reviewer_model": "native Codex (variant unconfirmed)",
+  "reviewer_family": "openai",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "generated_at": "2026-12-28T05:30:17.678272+00:00",
+  "details": {
+    "theorems_audited": 2,
+    "lemmas_audited": 4,
+    "issues": [
+      {
+        "id": "A1",
+        "location": "引理 4",
+        "note": "末轴集合只编码相邻轴不同的顺序。明确区分离散可达与非零角差，内图另查零步。",
+        "status": "resolved",
+        "severity": "major",
+        "category": "proof_scope"
+      },
+      {
+        "id": "A2",
+        "location": "定理 2",
+        "note": "补全下界例子的第一层排除前提，测试未决层和已排除层交错。",
+        "status": "resolved",
+        "severity": "major",
+        "category": "proof_scope"
+      },
+      {
+        "id": "A3",
+        "location": "收敛条件",
+        "note": "明确每盒判据有限返回、各根及层公平调度和局部可判定。有限预算耗尽时保留未决。",
+        "status": "resolved",
+        "severity": "major",
+        "category": "proof_scope"
+      },
+      {
+        "id": "A4",
+        "location": "复杂度",
+        "note": "分开图规模、可寻址字长、活跃轴遍历、几何调用及参数细分成本。",
+        "status": "resolved",
+        "severity": "minor",
+        "category": "proof_scope"
+      },
+      {
+        "id": "A5",
+        "location": "实验解释",
+        "note": "区分精确模型的条件性推导与双精度数值回放。",
+        "status": "resolved",
+        "severity": "minor",
+        "category": "proof_scope"
+      },
+      {
+        "id": "B1",
+        "location": "计数程序",
+        "note": "修复空序列的零分母，补测单轴无合法顺序的层。",
+        "status": "resolved",
+        "severity": "major",
+        "category": "implementation"
+      },
+      {
+        "id": "C1",
+        "location": "示例终点",
+        "note": "点 (1.4375, 1.5) 落在目标圆周却违反第三道门槛。终点单独检查门槛，测试同时覆盖圆周两端。此前末段已拦截此点，复算结果不变。",
+        "status": "resolved",
+        "severity": "major",
+        "category": "implementation"
+      },
+      {
+        "id": "C2",
+        "location": "示例下界",
+        "note": "以第一条跨过严格阈值的指令为依据，避免假设开区间存在最早时刻。",
+        "status": "resolved",
+        "severity": "minor",
+        "category": "proof_scope"
+      }
+    ]
+  }
+}

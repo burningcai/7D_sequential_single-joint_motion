@@ -1,0 +1,506 @@
+{
+  "overall": {
+    "n": 72,
+    "distinct_replays": 128,
+    "bounds": {
+      "3,3": 55,
+      "4,4": 16,
+      "4,inf": 1
+    },
+    "layers": {
+      "1": {
+        "status": {
+          "EXCLUDED": 72
+        },
+        "visited": 1414,
+        "cells": 0,
+        "open": 0,
+        "collision": 0,
+        "stopped": 0
+      },
+      "2": {
+        "status": {
+          "EXCLUDED": 72
+        },
+        "visited": 23174,
+        "cells": 5,
+        "open": 0,
+        "collision": 5,
+        "stopped": 0
+      },
+      "3": {
+        "status": {
+          "VERIFIED": 55,
+          "EXCLUDED": 17
+        },
+        "visited": 435410,
+        "cells": 1982,
+        "open": 3221,
+        "collision": 1231,
+        "stopped": 0
+      },
+      "4": {
+        "status": {
+          "VERIFIED": 16,
+          "UNKNOWN": 1
+        },
+        "visited": 1150164,
+        "cells": 2504,
+        "open": 39552,
+        "collision": 1583,
+        "stopped": 0
+      }
+    },
+    "methods": {
+      "words": {
+        "mean_ms": 203.69122222222006,
+        "median_ms": 22.140250000006745,
+        "p95_ms": 1483.7412799999474,
+        "tight_200ms": 180,
+        "sweeps": 44077,
+        "checks": 279579,
+        "queries": 558849,
+        "nodes": 107607,
+        "uncertain": 0
+      },
+      "memo": {
+        "mean_ms": 119.2804125000085,
+        "median_ms": 20.30755000004092,
+        "p95_ms": 784.5790749999824,
+        "tight_200ms": 183,
+        "sweeps": 21907,
+        "checks": 150531,
+        "queries": 284770,
+        "nodes": 53607,
+        "uncertain": 0
+      },
+      "graph": {
+        "mean_ms": 165.6179527777842,
+        "median_ms": 23.347300000011728,
+        "p95_ms": 1106.4435699999883,
+        "tight_200ms": 183,
+        "sweeps": 31086,
+        "checks": 225469,
+        "queries": 423563,
+        "nodes": 78052,
+        "uncertain": 0
+      },
+      "lazy": {
+        "mean_ms": 115.49719999999928,
+        "median_ms": 20.17929999988155,
+        "p95_ms": 665.4290450000304,
+        "tight_200ms": 183,
+        "sweeps": 20254,
+        "checks": 142688,
+        "queries": 269664,
+        "nodes": 50239,
+        "uncertain": 0
+      }
+    },
+    "differences": {
+      "graph_minus_memo": {
+        "mean_ms": 46.3375402777757,
+        "ci95_ms": [
+          25.17187829861472,
+          70.06754548610934
+        ],
+        "faster": 0
+      },
+      "lazy_minus_memo": {
+        "mean_ms": -3.7832125000092116,
+        "ci95_ms": [
+          -12.057467986120566,
+          3.7678727777695142
+        ],
+        "faster": 30
+      },
+      "graph_minus_words": {
+        "mean_ms": -38.07326944443585,
+        "ci95_ms": [
+          -79.91429447916754,
+          -3.2732043402671387
+        ],
+        "faster": 25
+      }
+    }
+  },
+  "robots": {
+    "panda": {
+      "n": 24,
+      "distinct_replays": 41,
+      "bounds": {
+        "3,3": 15,
+        "4,4": 9
+      },
+      "layers": {
+        "1": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 472,
+          "cells": 0,
+          "open": 0,
+          "collision": 0,
+          "stopped": 0
+        },
+        "2": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 7784,
+          "cells": 3,
+          "open": 0,
+          "collision": 3,
+          "stopped": 0
+        },
+        "3": {
+          "status": {
+            "VERIFIED": 15,
+            "EXCLUDED": 9
+          },
+          "visited": 145830,
+          "cells": 652,
+          "open": 727,
+          "collision": 498,
+          "stopped": 0
+        },
+        "4": {
+          "status": {
+            "VERIFIED": 9
+          },
+          "visited": 867428,
+          "cells": 1301,
+          "open": 29080,
+          "collision": 808,
+          "stopped": 0
+        }
+      },
+      "methods": {
+        "words": {
+          "mean_ms": 296.88417916667237,
+          "median_ms": 21.135949999973036,
+          "p95_ms": 1747.4664850000381,
+          "tight_200ms": 48,
+          "sweeps": 18949,
+          "checks": 108777,
+          "queries": 142687,
+          "nodes": 33784,
+          "uncertain": 0
+        },
+        "memo": {
+          "mean_ms": 170.7146791666787,
+          "median_ms": 18.73385000004646,
+          "p95_ms": 965.3570600000293,
+          "tight_200ms": 51,
+          "sweeps": 9090,
+          "checks": 57320,
+          "queries": 66902,
+          "nodes": 16049,
+          "uncertain": 0
+        },
+        "graph": {
+          "mean_ms": 245.37077083334205,
+          "median_ms": 20.071699999959947,
+          "p95_ms": 1251.1765000000523,
+          "tight_200ms": 51,
+          "sweeps": 13525,
+          "checks": 93996,
+          "queries": 100570,
+          "nodes": 24647,
+          "uncertain": 0
+        },
+        "lazy": {
+          "mean_ms": 170.79728333333813,
+          "median_ms": 16.476049999994302,
+          "p95_ms": 948.6109800000733,
+          "tight_200ms": 51,
+          "sweeps": 8364,
+          "checks": 58155,
+          "queries": 62711,
+          "nodes": 15350,
+          "uncertain": 0
+        }
+      },
+      "differences": {
+        "graph_minus_memo": {
+          "mean_ms": 74.65609166666336,
+          "ci95_ms": [
+            29.1906812500077,
+            126.30371229168416
+          ],
+          "faster": 0
+        },
+        "lazy_minus_memo": {
+          "mean_ms": 0.08260416665943164,
+          "ci95_ms": [
+            -3.4253305208631937,
+            3.6866541666576316
+          ],
+          "faster": 9
+        },
+        "graph_minus_words": {
+          "mean_ms": -51.513408333330325,
+          "ci95_ms": [
+            -144.8315964583184,
+            15.732598854163259
+          ],
+          "faster": 11
+        }
+      }
+    },
+    "iiwa": {
+      "n": 24,
+      "distinct_replays": 44,
+      "bounds": {
+        "3,3": 23,
+        "4,4": 1
+      },
+      "layers": {
+        "1": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 496,
+          "cells": 0,
+          "open": 0,
+          "collision": 0,
+          "stopped": 0
+        },
+        "2": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 7552,
+          "cells": 0,
+          "open": 0,
+          "collision": 0,
+          "stopped": 0
+        },
+        "3": {
+          "status": {
+            "VERIFIED": 23,
+            "EXCLUDED": 1
+          },
+          "visited": 150560,
+          "cells": 274,
+          "open": 1466,
+          "collision": 211,
+          "stopped": 0
+        },
+        "4": {
+          "status": {
+            "VERIFIED": 1
+          },
+          "visited": 0,
+          "cells": 2,
+          "open": 18,
+          "collision": 0,
+          "stopped": 0
+        }
+      },
+      "methods": {
+        "words": {
+          "mean_ms": 24.63190833333802,
+          "median_ms": 24.125349999962964,
+          "p95_ms": 45.877495000036085,
+          "tight_200ms": 72,
+          "sweeps": 2058,
+          "checks": 5008,
+          "queries": 23504,
+          "nodes": 3083,
+          "uncertain": 0
+        },
+        "memo": {
+          "mean_ms": 21.65340833334047,
+          "median_ms": 21.380949999979748,
+          "p95_ms": 34.43442999998751,
+          "tight_200ms": 72,
+          "sweeps": 1409,
+          "checks": 3568,
+          "queries": 18444,
+          "nodes": 2232,
+          "uncertain": 0
+        },
+        "graph": {
+          "mean_ms": 25.74147083334803,
+          "median_ms": 25.857349999967028,
+          "p95_ms": 42.78197999998952,
+          "tight_200ms": 72,
+          "sweeps": 1775,
+          "checks": 4740,
+          "queries": 31570,
+          "nodes": 3101,
+          "uncertain": 0
+        },
+        "lazy": {
+          "mean_ms": 21.668820833340874,
+          "median_ms": 23.60390000001189,
+          "p95_ms": 33.78931999998825,
+          "tight_200ms": 72,
+          "sweeps": 1388,
+          "checks": 3556,
+          "queries": 17331,
+          "nodes": 2239,
+          "uncertain": 0
+        }
+      },
+      "differences": {
+        "graph_minus_memo": {
+          "mean_ms": 4.088062500007557,
+          "ci95_ms": [
+            2.789971458345756,
+            5.506263645822901
+          ],
+          "faster": 0
+        },
+        "lazy_minus_memo": {
+          "mean_ms": 0.015412500000403876,
+          "ci95_ms": [
+            -0.8994044791786374,
+            0.8549195833240947
+          ],
+          "faster": 9
+        },
+        "graph_minus_words": {
+          "mean_ms": 1.1095625000100047,
+          "ci95_ms": [
+            -0.9499920833250759,
+            3.043641354181995
+          ],
+          "faster": 5
+        }
+      }
+    },
+    "ur5e": {
+      "n": 24,
+      "distinct_replays": 43,
+      "bounds": {
+        "3,3": 17,
+        "4,4": 6,
+        "4,inf": 1
+      },
+      "layers": {
+        "1": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 446,
+          "cells": 0,
+          "open": 0,
+          "collision": 0,
+          "stopped": 0
+        },
+        "2": {
+          "status": {
+            "EXCLUDED": 24
+          },
+          "visited": 7838,
+          "cells": 2,
+          "open": 0,
+          "collision": 2,
+          "stopped": 0
+        },
+        "3": {
+          "status": {
+            "VERIFIED": 17,
+            "EXCLUDED": 7
+          },
+          "visited": 139020,
+          "cells": 1056,
+          "open": 1028,
+          "collision": 522,
+          "stopped": 0
+        },
+        "4": {
+          "status": {
+            "VERIFIED": 6,
+            "UNKNOWN": 1
+          },
+          "visited": 282736,
+          "cells": 1201,
+          "open": 10454,
+          "collision": 775,
+          "stopped": 0
+        }
+      },
+      "methods": {
+        "words": {
+          "mean_ms": 289.55757916664976,
+          "median_ms": 20.641950000026554,
+          "p95_ms": 1563.994239999999,
+          "tight_200ms": 60,
+          "sweeps": 23070,
+          "checks": 165794,
+          "queries": 392658,
+          "nodes": 70740,
+          "uncertain": 0
+        },
+        "memo": {
+          "mean_ms": 165.4731500000063,
+          "median_ms": 19.271150000065518,
+          "p95_ms": 816.1876750000089,
+          "tight_200ms": 60,
+          "sweeps": 11408,
+          "checks": 89643,
+          "queries": 199424,
+          "nodes": 35326,
+          "uncertain": 0
+        },
+        "graph": {
+          "mean_ms": 225.7416166666625,
+          "median_ms": 22.623899999985042,
+          "p95_ms": 1215.9254099998855,
+          "tight_200ms": 60,
+          "sweeps": 15786,
+          "checks": 126733,
+          "queries": 291423,
+          "nodes": 50304,
+          "uncertain": 0
+        },
+        "lazy": {
+          "mean_ms": 154.02549583331884,
+          "median_ms": 20.17929999988155,
+          "p95_ms": 674.0194850000194,
+          "tight_200ms": 60,
+          "sweeps": 10502,
+          "checks": 80977,
+          "queries": 189622,
+          "nodes": 32650,
+          "uncertain": 0
+        }
+      },
+      "differences": {
+        "graph_minus_memo": {
+          "mean_ms": 60.268466666656195,
+          "ci95_ms": [
+            18.575022187473895,
+            111.26923083335295
+          ],
+          "faster": 0
+        },
+        "lazy_minus_memo": {
+          "mean_ms": -11.447654166687471,
+          "ci95_ms": [
+            -37.04308322918983,
+            11.469354166625221
+          ],
+          "faster": 12
+        },
+        "graph_minus_words": {
+          "mean_ms": -63.81596249998722,
+          "ci95_ms": [
+            -162.24083135414926,
+            7.694583437498765
+          ],
+          "faster": 9
+        }
+      }
+    }
+  },
+  "dev_peak_mib": {
+    "words": 5.741669654846191,
+    "memo": 5.8551025390625,
+    "graph": 5.734460830688477,
+    "lazy": 5.7379150390625
+  }
+}

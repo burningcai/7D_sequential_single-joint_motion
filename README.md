@@ -68,6 +68,12 @@ uv run --locked python -m arm7.demo --policy examples/phase10/student.pt --adapt
 | [Phase 18.21](#phase-1821) | 冻结论文方法与评测协议 | 主要指标、两组对照、版本清单和开发集自检 |
 | [Phase 18.22](#phase-1822) | 正式独立评测与消融 | 576 个场景、6,912 次在线调用、384 次离线判定与交叉复核 |
 | [Phase 18.23](#phase-1823) | 最少指令数证明与创新性复核 | 四条引理、一个条件定理、9,847 个几何排除与 377 条路径复验 |
+| [Phase 18.24](#phase-1824) | 任意有限指令数的统一数学框架 | 次数向量、进度图、连续盒排除与 344 条已知路径复验 |
+| [Phase 18.25](#phase-1825) | 同深度强基线与剪枝消融 | 72 个场景、四种顺序搜索、逐序列 B&B 与四项消融 |
+| [Phase 18.26](#phase-1826) | 四指令连续排除与扩展性 | 3 例最少五指令的数值判定、容差球试探和分层开销 |
+| [Phase 18.27](#phase-1827) | 数值可靠性与独立证据复核 | 逐叶检查三个最少五指令案例，比较两档数值余量 |
+| [Phase 18.28](#phase-1828) | 文献查新与创新性审查 | 区分最少使用关节数与最少指令数，核对三个严格档案例 |
+| [Phase 18.29](#phase-1829) | 指令切换成本与工程价值 | 估算路径执行时间，分析换轴成本的临界值 |
 
 [训练与监控](#training) · [独立测试结果](#phase-10-results) · [复现 Phase 10](#reproduce-10)
 
@@ -1252,6 +1258,85 @@ uv run --locked python -m arm7.audit1822 --seed 37000006 --method guard64 --repe
 ```powershell
 uv run --locked python -m arm7.phase1823
 ```
+
+<a id="phase-1824"></a>
+## Phase 18.24 · 任意有限指令数的统一数学框架
+
+[中文推导与实例](docs/phase1824.md) · [图搜索与二分参考实现](arm7/finite1824.py) · [复算入口](arm7/phase1824.py) · [结构计数](examples/phase1824/summary.json) · [证明审查](docs/phase1824/PROOF_AUDIT.md) · [离线审查页](docs/phase1824/PROOF_AUDIT.html) · [英文 PDF](docs/phase1824/proof_audit_report.pdf)
+
+先按各关节运动次数分组，用每轴的最后一次角度确定终点，其余角度描述临时运动。进度图共享相同的几何检查，同时记录上一步可能运动的关节。乐观图保留所有未决边，用于排除。见证图只接受在同一组角度上已经验证的运动，用于找路。
+
+七轴四指令的 1,512 种约简顺序分为 161 组。新图在 344 个已知角度组合上找回可行路径，其中 279 例还与原三指令实现对照。二维教学案例演示了完整二分和预算不足时的不同返回值。尚未在真实机械臂模型上完成第四层连续排除评测。
+
+```powershell
+uv run --locked python -m arm7.phase1824
+uv run --locked python -m pytest -q tests/test_phase1824.py
+```
+
+<a id="phase-1825"></a>
+## Phase 18.25 · 同深度强基线对照
+
+[补充实验报告](docs/phase1825/ablations.md) · [独立 B&B](arm7/wordbb1825.py) · [剪枝消融](arm7/ablate1825.py) · [判定率对照图](examples/phase1825/ablation/comparison.svg)
+
+复用下述 72 例做配对消融。固定同一组可行上界，完整方法与逐序列 B&B 均判定 71 例，去掉整盒碰撞排除后降至 55 例。从零搜索时，完整方法独立判定 71 例，逐序列 B&B 判定 57 例。UR5e 场景 38200005 展示了重复关节如何将四条指令缩至三条。
+
+[实验报告](docs/phase1825.md) · [事前协议](docs/phase1825/protocol.md) · [顺序求解器](arm7/orders1825.py) · [连续搜索](arm7/cover1825.py) · [对照图](examples/phase1825/comparison.svg) · [逐轮结果](examples/phase1825/trials.jsonl)
+
+在 Panda、iiwa、UR5e 各 24 个新位置场景上，四种方法使用相同的连续角度盒、碰撞判据与工作预算。55 例确定最少三条，16 例确定最少四条，1 例只确定至少四条。原版进度图相对缓存 DFS 平均慢 46.34 ms。按需图少查 7.55% 的扫掠，平均耗时差的 95% 区间为 [−12.06, +3.77] ms，尚不能主张总体加速。
+
+```powershell
+uv run --locked python -m arm7.report1825
+uv run --locked python -m arm7.results1825
+uv run --locked python -m pytest -q tests/test_phase1825.py tests/test_ablation1825.py
+```
+
+<a id="phase-1826"></a>
+## Phase 18.26 · 连续排除四条指令与扩展性
+
+[完整报告](docs/phase1826.md) · [连续搜索](arm7/refine1826.py) · [结果图](examples/phase1826/comparison.svg) · [逐场景数据](examples/phase1826/cases.jsonl) · [扩展性记录](examples/phase1826/scaling.json)
+
+在 Phase 18.22 原区间为 [4,5] 的 17 个场景中，14 例找到四指令路径，3 例完整排除前四层并复验旧档五指令路径，在当前几何与数值假设下确定最少五条。另在 Phase 18.25 的 72 例中，新搜索解决了未决的 UR5e 38200013。两组均为回顾性验证。真实碰撞几何的连续搜索到第四层，纯离散顺序图测至第八层。
+
+```powershell
+uv run --locked python -m arm7.report1826
+uv run --locked python -m pytest -q tests/test_phase1826.py
+uv run --locked python -m arm7.replay1826 --seed 37200055 --view
+```
+
+<a id="phase-1827"></a>
+## Phase 18.27 · 最少五条指令的独立数值复核
+
+[完整报告](docs/phase1827.md) · [证据生成](arm7/phase1827.py) · [独立验证器](arm7/verify1827.py) · [余量和证据哈希](examples/phase1827/summary.json)
+
+对两个 Panda 场景和一个 UR5e 场景，从原始场景及关节限位重建排除树。严格档检查了 140,260 个位置排除叶、6,152 个碰撞叶，并复验了原有五指令路径。三个场景在 1 mm 末端容差和 10 µm 数值余量下均判定最少五条。结论限于当前浮点计算与几何模型，尚无逐运算向外舍入的形式保证。
+
+~~~powershell
+uv run --locked python -m arm7.verify1827
+uv run --locked python -m pytest -q tests/test_phase1827.py
+~~~
+
+<a id="phase-1828"></a>
+## Phase 18.28 · 文献查新与创新性审查
+
+[审查报告与注释书目](docs/phase1828.md) · [检索记录](examples/phase1828/search.json) · [复算代码](arm7/phase1828.py) · [逐例证据](examples/phase1828/support.json)
+
+在 18.27 的三个回顾性案例中，最少使用的不同关节数分别是 4、4、3，最少指令数均为 5。UR5e 37200055 仅需动 J2、J3、J5，但允许更换 IK 终点后仍无法用四条以内的指令避障到达。研究重点是覆盖所有合规终点并排除更短的连续逐轴路径。
+
+~~~powershell
+uv run --locked python -m arm7.phase1828
+uv run --locked python -m pytest -q tests/test_phase1828.py
+~~~
+
+<a id="phase-1829"></a>
+## Phase 18.29 · 指令切换成本与工程价值
+
+[阶段报告](docs/phase1829.md) · [本地交互图](examples/phase1829/explorer.html) · [配对数据](examples/phase1829/pairs.csv) · [统计结果](examples/phase1829/summary.json)
+
+基于 Phase 18.22 冻结的 6,912 次规划记录，在假定 90°/s、每条指令 10 ms、每次换轴 40 ms 时，稀疏 IK 加让位相对多初值 IK 在 369 个共同成功的位置场景中平均省时 245.28 ms（13.04%）。其中 37 例更慢。打开本地交互图可调节成本并查看各场景的反转阈值。六条路径的控制步时间已经通过 MuJoCo 仿真时钟核对，实机参数尚未标定。
+
+~~~powershell
+uv run --locked python -m pytest -q tests/test_phase1829.py
+~~~
 
 <a id="training"></a>
 

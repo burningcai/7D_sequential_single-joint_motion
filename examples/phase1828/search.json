@@ -1,0 +1,378 @@
+{
+  "date_local": "2026-12-29",
+  "cutoff_utc": "2026-12-28",
+  "undermind": [
+    {
+      "query": "A serial manipulator moves only one joint at a time to a Cartesian goal. A motion planner minimizes joint switches, the number of bends or rectilinear links across inverse kinematics solutions and certifies optimality.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 15,
+      "from": null,
+      "keys": [
+        "Cho95b",
+        "Bod17",
+        "Ahn02",
+        "Cub04",
+        "Li06",
+        "Gam24",
+        "Wan26",
+        "Yan20",
+        "Lee26",
+        "Lu11",
+        "Ge26",
+        "Yan21",
+        "Yan21b",
+        "Sey16",
+        "Lee96b"
+      ]
+    },
+    {
+      "query": "Interval branch and bound certifies the minimum number of nonzero joint displacements for inverse kinematics. We give verifiable infeasibility certificates for reaching target sets with redundant robots.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 15,
+      "from": null,
+      "keys": [
+        "Yan21b",
+        "Yan21",
+        "Ge26",
+        "Lee26",
+        "Dai19",
+        "Kum15",
+        "Kum15b",
+        "Mar19b",
+        "Rao98",
+        "Ahu99b",
+        "Wu24",
+        "Wu23",
+        "Li06",
+        "Zha24c",
+        "Vot23"
+      ]
+    },
+    {
+      "query": "A coordination diagram or product graph represents all interleavings of ordered motions. We minimize the number of switches in a collision-free decoupled robot path.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 15,
+      "from": null,
+      "keys": [
+        "Olm10",
+        "Odo89",
+        "Bru10",
+        "Mon13",
+        "Bal08",
+        "Her19",
+        "Sim02",
+        "Liu92",
+        "For86",
+        "Fen91",
+        "Cur12",
+        "Ler99",
+        "Lun11",
+        "Aro98",
+        "Bru10b"
+      ]
+    },
+    {
+      "query": "Proof-producing motion planners certify infeasibility with independently checkable certificates. Continuous collision detection rules out entire parameter domains for articulated robot trajectories.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 15,
+      "from": null,
+      "keys": [
+        "Li20",
+        "Cho26",
+        "Zhe26",
+        "Li21",
+        "Ami23",
+        "Bas01",
+        "Li22b",
+        "Bra93",
+        "Hu26b",
+        "Xie26",
+        "Par16",
+        "Sch05",
+        "Fen26",
+        "Ber21",
+        "Gay06"
+      ]
+    },
+    {
+      "query": "We present provably optimal motion planning, minimum-link paths and certified global inverse kinematics for robot manipulators. A finite sequence of single-axis commands is verified in configuration space.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 15,
+      "from": "2026-06",
+      "keys": [
+        "Lee26",
+        "Ge26",
+        "Nak26",
+        "Oka26",
+        "Tam26",
+        "Nay26",
+        "Fra26",
+        "Wan26b",
+        "Sal26",
+        "Zho26",
+        "Che26b",
+        "Rat26",
+        "Bou26",
+        "Coh26b",
+        "Li26"
+      ]
+    },
+    {
+      "query": "A minimally actuated serial robot (MASR) has one mobile actuator that moves along links, rotating one joint at a time. We reduce the number of bends in configuration space paths and minimize actuator travel time.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Bit24",
+        "Coh24",
+        "Aya20",
+        "Gal22",
+        "Man17",
+        "Pei19",
+        "Man00",
+        "Ple95",
+        "Unk04",
+        "Par02",
+        "Tar93",
+        "Shi92"
+      ]
+    },
+    {
+      "query": "We consider planar robot motion planning where a move translates one robot along a single axis-aligned segment. We minimize the number of such moves in a decoupled motion plan.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Gef21",
+        "Kan24",
+        "Est25",
+        "Aga26b",
+        "Her19",
+        "Aga23",
+        "Sol18",
+        "Hor26",
+        "Ber09",
+        "Aki00",
+        "Dum07",
+        "Gho16"
+      ]
+    },
+    {
+      "query": "The Manhattan motion of a manipulator is a sequence of moves consisting of rotations of a single joint. We plan collision free paths while optimizing the number of moves.",
+      "search": "semantic",
+      "seeds": [],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Yan89",
+        "Ond90",
+        "Ral96",
+        "Hen92",
+        "Gup90",
+        "Ahu95",
+        "Paj15",
+        "Bro83b",
+        "Paj13",
+        "Gup93",
+        "War06",
+        "Pap21"
+      ]
+    },
+    {
+      "query": "A serial manipulator moves only one joint at a time to a Cartesian goal. A motion planner minimizes joint switches, the number of bends or rectilinear links across inverse kinematics solutions and certifies optimality.",
+      "search": "citations",
+      "seeds": [
+        "Man19b",
+        "Coh24"
+      ],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Ji25",
+        "Pan26",
+        "Qin23",
+        "Li24b",
+        "Zho22",
+        "Chi26",
+        "Dia21"
+      ]
+    },
+    {
+      "query": "Interval branch and bound certifies the minimum number of nonzero joint displacements for inverse kinematics. We give verifiable infeasibility certificates for reaching target sets with redundant robots.",
+      "search": "citations",
+      "seeds": [
+        "Yan21",
+        "Li20"
+      ],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Li23b",
+        "Sun23",
+        "Upa23",
+        "Tho25",
+        "Li24d",
+        "Li24c",
+        "Li21",
+        "Li23c",
+        "Gho24"
+      ]
+    },
+    {
+      "query": "We construct Manhattan paths in the joint space of a redundant manipulator. Each move changes a single joint, and reaching an end-effector goal with the fewest moves requires consideration of inverse kinematics and obstacles.",
+      "search": "citations",
+      "seeds": [
+        "Ahu95"
+      ],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Maz98b"
+      ]
+    },
+    {
+      "query": "We construct Manhattan paths in the joint space of a redundant manipulator. Each move changes a single joint, and reaching an end-effector goal with the fewest moves requires consideration of inverse kinematics and obstacles.",
+      "search": "citations",
+      "seeds": [
+        "Kan24"
+      ],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Aga26b",
+        "Ber26",
+        "Eib25",
+        "Mol26"
+      ]
+    },
+    {
+      "query": "We construct Manhattan paths in the joint space of a redundant manipulator. Each move changes a single joint, and reaching an end-effector goal with the fewest moves requires consideration of inverse kinematics and obstacles.",
+      "search": "citations",
+      "seeds": [
+        "Gal22"
+      ],
+      "limit": 12,
+      "from": null,
+      "keys": [
+        "Das26",
+        "Coh24",
+        "Bit24",
+        "Ter24"
+      ]
+    }
+  ],
+  "web": {
+    "w0": [
+      "\"minimally actuated serial\" path planning bends MASR Mann links Cohen 2025 2026",
+      "\"one joint at a time\" planning articulated manipulator single actuator minimizing turns",
+      "\"joint space\" \"minimum-link\" manipulator robot rectilinear path turns"
+    ],
+    "w1": [
+      "\"minimum-link\" rectilinear paths high dimensions fixed orientations polyhedral obstacles 3d hardness",
+      "minimum moves coordination two robots decoupled motion planning minimum number switch sliding squares Geometric reconfiguration",
+      "\"minimum number of moves\" robot manipulator joint switch decoupled motion planning 2026"
+    ],
+    "w2": [
+      "\"certified optimality gaps\" IK Ge inverse kinematics branch and bound 2026 arXiv",
+      "site:arxiv.org interval branch bound inverse kinematics Yang global redundancy 2021",
+      "\"sparse inverse kinematics\" minimum number joints move robot arm L0 manipulator"
+    ],
+    "w3": [
+      "site:arxiv.org motion planning infeasibility proof certificate robot disconnection Li Basch motion planning",
+      "formally verified collision free motion certificates articulated robots verification 2024 2025 2026",
+      "robot manipulator joint axis planning infeasibility resolution complete verified robot planning 2026"
+    ],
+    "w4": [
+      "site:arxiv.org after:2026-06-27 \"robot\" \"motion planning\" certified optimality inverse kinematics minimum-link",
+      "site:arxiv.org after:2026-06-27 \"motion planning\" infeasibility proof manipulators verified trajectories planning continuous",
+      "site:arxiv.org after:2026-06-27 \"single actuator\" path planning MASR"
+    ],
+    "w5": [
+      "site:openreview.net (ICLR OR ICML OR NeurIPS) 2025 2026 articulated motion planning certified optimality inverse kinematics",
+      "site:semanticscholar.org \"minimally actuated serial\" motion planning MASR minimizing turns",
+      "site:scholar.google.com \"minimum-link\" rectilinear path planning arm one joint at a time"
+    ],
+    "w6": [
+      "\"coordination diagram\" \"moves\" robot motion planning interleavings axis parallel optimal decoupled motion planning",
+      "\"minimum number of moves\" \"decoupled\" planning robots switch plans motion planning arxiv",
+      "\"actuator\" \"bends\" MASR motion planning algorithm 2025 2026 arxiv"
+    ],
+    "s0": [
+      "\"minimum number of moves\" \"decoupled\" two robots square motion planning turns switch minimize Geometric reconfiguration algorithm arxiv 2025 2026"
+    ],
+    "s1": [
+      "\"minimum number of moves\" robots \"one robot at a time\" optimal plan min switches geometric multi robot coordination moving line segments"
+    ],
+    "s2": [
+      "\"motion planning\" \"bounded model checking\" robot arm continuous manipulator minimal steps SMT reachability kinodynamic"
+    ],
+    "s3": [
+      "\"minimally actuated\" \"bends\" Mann mobile actuator minimum joint activation SMA robot planning 2026 algorithms path fractals"
+    ],
+    "s4": [
+      "\"Task-Based Motion Planning Using Optimal Redundancy\" number of joints activation motion planning minimally actuated",
+      "\"one joint at a time\" motion planning robot \"joint space\" redundant manipulator path obstacles minimum moves"
+    ],
+    "s5": [
+      "\"turns\" \"minimum\" axis parallel robot motion planning minimum-link arxiv rectilinear paths high dimensions arbitrary obstacles bends"
+    ],
+    "s6": [
+      "\"certified\" \"inverse kinematics\" 2026 in motion planning infeasibility proof branch bound optimal sparse arm arxiv after:2026-06-28"
+    ],
+    "t0": [
+      "\"On the Parameterized Complexity of Motion Planning for Rectangular Robots\" motion plan minimum moves site:arxiv.org",
+      "\"Tractability Frontiers\" geometric reconfiguration motion planning arxiv serial moves"
+    ],
+    "t1": [
+      "\"Towards General Infeasibility Proofs\" configuration space Li Dantam manifold proof separation pdf",
+      "\"infeasibility\" \"certificate\" robot motion planning 2026 arxiv proof infeasibility lower bounds collision motion planning"
+    ],
+    "t2": [
+      "\"disconnection proofs\" basch pdf path planning cells coordination space minimum motion planning proof",
+      "\"kinematic roadmap\" inverse kinematics Ahuactzin reachable configuration abstract"
+    ],
+    "t3": [
+      "\"certifying bimanual\" RRT motion plans Amice certificates SOS optimality arxiv",
+      "\"A feasible algorithm for planning a continuous sequence\" Noborio continuous joint angle motion planning"
+    ],
+    "t4": [
+      "\"minimally actuated serial robot\" motion planning 2026 mobile actuator algorithms Zarrouk bends MASR-switch optimizer robot path planning 3d"
+    ],
+    "t5": [
+      "\"minimum link\" rectilinear mathematical motion planning serial arm robot \"joint\" turns obstacles site:drops.dagstuhl.de axis parallel robot multi-robot 2026",
+      "\"minimum number of segments\" robot arm joint motion rectilinear reachability motion planning minimum turn configuration space"
+    ],
+    "m0": [
+      "\"Using Manhattan Paths for Manipulation Planning\" manipulator Manhattan path length single joint Ahuactzin motion minimum number segments",
+      "\"Manhattan paths\" \"joint\" robot manipulator number of elementary motions shortest paths Ariadne algorithm"
+    ],
+    "m1": [
+      "\"Manhattan\" \"one joint\" manipulator motion planning axis segments Ahuactzin minimum number of movements point to point sequence Manhattan paths proof"
+    ],
+    "m2": [
+      "\"Manhattan paths\" robot manipulator minimum number joints planning \"order\" genetic algorithm 2025 2026 serial kinematic chains"
+    ],
+    "m3": [
+      "\"On the Complexity of a Family of Decoupled\" minimum moves arxiv turn decoupled motion planning 2025 2026"
+    ],
+    "m4": [
+      "articulated arm \"minimum\" \"Manhattan paths\" axis-aligned path plan rotation one joint 1990 Ahuactzin inverse kinematics trajectory Cartesian end effector point genetic"
+    ],
+    "m5": [
+      "\"axis-aligned\" \"joint space\" shortest path Manhattan manipulator minimum moves 2026 trajectory planning actuator joint order optimal verification planning robot"
+    ]
+  },
+  "arxiv_full_text_queries": [
+    "\"motion planning\" \"one joint at a time\" actuated serial robot actuator Manhattan path",
+    "\"Manhattan paths\" configuration space motion planning Ariadne manipulator reach IK",
+    "certificates optimality lower bound motion planning minimum moves axis aligned robot obstacles",
+    "2026 inverse kinematics certified optimality motion planning robot manipulator unreachable certificate"
+  ]
+}

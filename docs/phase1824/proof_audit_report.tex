@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\tagline}[3]{\colorbox{#1!12}{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{#2}\quad #3}}\par}
+\begin{document}
+{\small\bfseries ROBOT MOTION PLANNING \hfill PHASE 18.24}\\[6pt]
+{\LARGE\bfseries Minimum commands with a finite horizon}\\[5pt]
+{\large Proof audit and scope of the implementation}
+
+\textbf{Question.} A serial arm can set one absolute joint angle per command.
+For any finite horizon $K$, can a search exclude all shorter paths to any
+endpoint inside a position ball? The fixed scene, static contact model and
+non-wrapping joint intervals are essential. A positive answer on one instance
+requires coverage of the excluded layers and a verified feasible path.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{p{.25\linewidth}p{.25\linewidth}p{.39\linewidth}}
+\hline
+Obligation & Risk and scope & Disposition\\\hline
+Discrete reachability & Ambiguity, local & Separate word and angle feasibility.\\
+Lower bound & Missing premise, local & Require a closed prefix.\\
+Convergence & Assumption, local & State fairness and finite oracle cost.\\
+Complexity & Cost model, local & Count indexed states and geometry calls.\\
+Zero layer & Implementation, local & Handle the empty word separately.\\\hline
+\end{tabular}
+\end{center}
+
+\tagline{red}{Before}{Tracking one Boolean per progress state admits consecutive repetitions.}
+\tagline{orange}{Counterexample}{For multiplicities $(2,1)$, suppose only $BA$ reaches $(1,1)$. Appending $A$ yields $BAA$, outside the reduced language.}
+\tagline{green}{After}{Store the set of possible last axes. Extend by $j$ only if some predecessor label differs from $j$.}
+For a terminal label $j$, the preceding progress is uniquely $r-e_j$.
+Induction on total progress proves both necessity and sufficiency. At a fixed
+parameter vector the pose depends only on progress, so all eligible labels
+share the same edge test. A reachable word may still include a zero turn.
+The inner graph requires nonzero movements and free closed sweeps at one
+common probe. The outer graph retains every uncertain edge.
+
+\tagline{blue}{Bound}{Exclude whole boxes only when the endpoint is impossible or the outer graph has no reduced route. Closed bisections preserve the union.}
+If the first $d$ positive layers are fully excluded and the start lies outside
+the goal, then $d+1\le N^*\le U$ for any verified witness of length $U$.
+An excluded third layer alone says nothing about the first two. Equality at
+finite $U$ establishes minimal command count under the stated assumptions.
+
+\newpage
+{\small\bfseries PROOF AUDIT \hfill PHASE 18.24}\\[6pt]
+{\LARGE\bfseries What the checks establish}
+
+\textbf{Coverage.} If $m_i$ is the number of occurrences of axis $i$, then
+$m_i-1$ separating commands are needed. Conversely, keep the preceding
+axis at count at most $\lfloor t/2\rfloor$ and every other axis at most
+$\lceil t/2\rceil$ for $t$ remaining steps. Select a largest eligible count.
+At an odd step the only count that can exceed the next cap must be chosen.
+At an even step the chosen count falls below the next cap for the preceding
+axis. This constructs every admissible multiplicity type. Assign each occurrence
+its own angle. Permuting coordinates by occurrence index preserves the full
+domain, including excursions that return to the initial angle.
+
+\textbf{Convergence.} Longest-side midpoint subdivision halves the largest
+width in at most $k$ splits along a branch. An infinite branch of nested
+closed boxes has a common point. If every point in an infeasible root has
+a relative neighborhood on which all contained boxes are rejected, this
+branch contradicts local rejection. Fair scheduling and terminating box
+tests are required. An open region of accepted probes is sufficient for
+witness discovery. Neither property is asserted at grazing contact.
+
+\textbf{Resource accounting.} Across all unfiltered count vectors of sum $k$,
+a grid vertex is a pair of nonnegative progress and remaining vectors with
+$2n$ entries summing to $k$. An edge reserves one remaining step for its
+specified axis. Hence there are $\binom{2n+k-1}{k}$ vertices and, for $k>0$,
+$n\binom{2n+k-2}{k-1}$ edges. With indexed storage in addressable words,
+one geometric test suffices per edge per box. The Python tuple keys incur
+extra overhead. Subdivision into $b$ intervals per parameter can require
+$b^k$ boxes.
+
+\tagline{blue}{Four commands, seven axes}{1,512 reduced orders in 161 admissible groups. A full grid per group totals 2,009 vertices and 3,472 geometric edges. These counts do not measure runtime.}
+\textbf{Regression.} The empty word has one group, one state and no edge.
+A single axis cannot form a reduced two-command word. Both boundary cases
+now have explicit tests. Archived singleton replays cover 279 three-command
+and 65 four-command witnesses. A separate two-coordinate example closes
+at four commands and returns $[2,4]$ with a five-box limit per layer.
+
+\tagline{yellow}{Scope}{The proofs assume sound geometric predicates. Same-family review is provisional. Neither directed rounding nor a complete continuous four-command robot benchmark is claimed.}
+\end{document}

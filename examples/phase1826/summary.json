@@ -1,0 +1,321 @@
+{
+  "cohorts": {
+    "cohort72": {
+      "n": 72,
+      "depths": [
+        {
+          "k": 1,
+          "n": 17,
+          "median_ms": 0.49179999996340484,
+          "p95_ms": 0.6876399997054247,
+          "median_sweeps": 0,
+          "median_positions": 20,
+          "median_cells": 0
+        },
+        {
+          "k": 2,
+          "n": 17,
+          "median_ms": 2.0214999999552674,
+          "p95_ms": 2.4278999998387003,
+          "median_sweeps": 0,
+          "median_positions": 357,
+          "median_cells": 0
+        },
+        {
+          "k": 3,
+          "n": 17,
+          "median_ms": 27.751900000112073,
+          "p95_ms": 198.86143999992777,
+          "median_sweeps": 57,
+          "median_positions": 6605,
+          "median_cells": 40
+        },
+        {
+          "k": 4,
+          "n": 17,
+          "median_ms": 419.6359000002303,
+          "p95_ms": 1946.2614799997937,
+          "median_sweeps": 459,
+          "median_positions": 53528,
+          "median_cells": 136
+        }
+      ],
+      "fresh": 72,
+      "prior": 71,
+      "intervals": {
+        "3,3": 55,
+        "4,4": 17
+      },
+      "boundary_hits": [
+        38200013
+      ]
+    },
+    "gap17": {
+      "n": 17,
+      "depths": [
+        {
+          "k": 1,
+          "n": 17,
+          "median_ms": 0.42579999990266515,
+          "p95_ms": 0.6947400000171909,
+          "median_sweeps": 0,
+          "median_positions": 18,
+          "median_cells": 0
+        },
+        {
+          "k": 2,
+          "n": 17,
+          "median_ms": 1.8514999997023551,
+          "p95_ms": 2.3595200001182093,
+          "median_sweeps": 0,
+          "median_positions": 306,
+          "median_cells": 0
+        },
+        {
+          "k": 3,
+          "n": 17,
+          "median_ms": 22.533299999849987,
+          "p95_ms": 67.41115999993778,
+          "median_sweeps": 56,
+          "median_positions": 4647,
+          "median_cells": 20
+        },
+        {
+          "k": 4,
+          "n": 17,
+          "median_ms": 849.8697999998512,
+          "p95_ms": 7256.833599999838,
+          "median_sweeps": 1673,
+          "median_positions": 61872,
+          "median_cells": 170
+        }
+      ],
+      "fresh": 14,
+      "prior": 17,
+      "intervals": {
+        "5,5": 3,
+        "4,4": 14
+      },
+      "boundary_hits": []
+    }
+  },
+  "five": [
+    {
+      "seed": 37000015,
+      "robot": "panda",
+      "error_mm": 0.73009747357817,
+      "path": [
+        [
+          6,
+          140.64237748945285
+        ],
+        [
+          4,
+          -131.14105214258558
+        ],
+        [
+          3,
+          49.700517146293244
+        ],
+        [
+          4,
+          -35.187015530724956
+        ],
+        [
+          2,
+          30.267898055841655
+        ]
+      ],
+      "ms": 15129.178000000138,
+      "parts": {
+        "2+2": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 0,
+          "cells": 0,
+          "split": 0,
+          "position": 0,
+          "collision": 0,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 0
+        },
+        "2+1+1": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 0,
+          "cells": 0,
+          "split": 0,
+          "position": 0,
+          "collision": 0,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 0
+        },
+        "1+1+1+1": {
+          "visited": 77531,
+          "rejected": 37469,
+          "roots": 1314,
+          "cells": 7028,
+          "split": 2857,
+          "position": 1986,
+          "collision": 2185,
+          "open": 0,
+          "guided": 2857,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 1314
+        }
+      }
+    },
+    {
+      "seed": 37000089,
+      "robot": "panda",
+      "error_mm": 0.9411606191209367,
+      "path": [
+        [
+          6,
+          144.37914759664727
+        ],
+        [
+          2,
+          14.088923313532987
+        ],
+        [
+          1,
+          160.52068659751004
+        ],
+        [
+          2,
+          1.7104870665470056
+        ],
+        [
+          4,
+          -22.743501009966792
+        ]
+      ],
+      "ms": 2479.8522999999477,
+      "parts": {
+        "2+2": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 0,
+          "cells": 0,
+          "split": 0,
+          "position": 0,
+          "collision": 0,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 0
+        },
+        "2+1+1": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 0,
+          "cells": 0,
+          "split": 0,
+          "position": 0,
+          "collision": 0,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 0
+        },
+        "1+1+1+1": {
+          "visited": 114171,
+          "rejected": 55088,
+          "roots": 2015,
+          "cells": 2117,
+          "split": 51,
+          "position": 101,
+          "collision": 1965,
+          "open": 0,
+          "guided": 48,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 2015
+        }
+      }
+    },
+    {
+      "seed": 37200055,
+      "robot": "ur5e",
+      "error_mm": 0.03253921726198541,
+      "path": [
+        [
+          3,
+          133.03762868299026
+        ],
+        [
+          2,
+          -160.30567466629847
+        ],
+        [
+          3,
+          79.01942220622486
+        ],
+        [
+          2,
+          -144.52442466629847
+        ],
+        [
+          5,
+          -99.8963112329234
+        ]
+      ],
+      "ms": 5288.747499999772,
+      "parts": {
+        "2+2": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 0,
+          "cells": 0,
+          "split": 0,
+          "position": 0,
+          "collision": 0,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 0
+        },
+        "2+1+1": {
+          "visited": 0,
+          "rejected": 0,
+          "roots": 81,
+          "cells": 173,
+          "split": 46,
+          "position": 0,
+          "collision": 127,
+          "open": 0,
+          "guided": 46,
+          "probes": 96,
+          "boundary_hit": false,
+          "frontier": 81
+        },
+        "1+1+1+1": {
+          "visited": 83165,
+          "rejected": 38961,
+          "roots": 2629,
+          "cells": 2629,
+          "split": 0,
+          "position": 0,
+          "collision": 2629,
+          "open": 0,
+          "guided": 0,
+          "probes": 0,
+          "boundary_hit": false,
+          "frontier": 2629
+        }
+      }
+    }
+  ],
+  "scaling_hash": "3614d0a83786311b077b83209d3e73a00cb35f8d3e2f3f1796bca15d8c6eda20"
+}

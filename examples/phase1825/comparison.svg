@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490">
+<title>Phase 18.25 · Paired planning time and swept-edge calls</title>
+<rect width="1080" height="490" fill="#f4f7fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#142d43">
+<text x="31" y="36" fill="#087565" font-size="14" font-weight="700" text-anchor="start">PHASE 18.25     /     72 SCENES     /     3 ROBOTS</text>
+<text x="31" y="75" fill="#142d43" font-size="30" font-weight="700" text-anchor="start">Order search under the same box budget</text>
+<rect x="27" y="100" width="500" height="328" rx="10" fill="white"/>
+<rect x="552" y="100" width="500" height="328" rx="10" fill="white"/>
+<text x="46" y="134" fill="#142d43" font-size="20" font-weight="600" text-anchor="start">Paired mean time difference (ms)</text>
+<text x="46" y="159" fill="#51687a" font-size="14" font-weight="400" text-anchor="start">95% interval     /     Negative favors the first method</text>
+<text x="573" y="134" fill="#142d43" font-size="20" font-weight="600" text-anchor="start">Sweep calls per pass</text>
+<text x="573" y="159" fill="#275f9e" font-size="14" font-weight="600" text-anchor="start">Layers 1–3</text>
+<text x="680" y="159" fill="#087565" font-size="14" font-weight="600" text-anchor="start">Layer 4</text>
+<path d="M 69.0 178 L 69.0 385" stroke="#d6e0e7" stroke-width="1"/>
+<text x="69.0" y="408" fill="#51687a" font-size="13" font-weight="400" text-anchor="middle">-80</text>
+<path d="M 171.0 178 L 171.0 385" stroke="#d6e0e7" stroke-width="1"/>
+<text x="171.0" y="408" fill="#51687a" font-size="13" font-weight="400" text-anchor="middle">-40</text>
+<path d="M 273.0 178 L 273.0 385" stroke="#51687a" stroke-width="1.5"/>
+<text x="273.0" y="408" fill="#51687a" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M 375.0 178 L 375.0 385" stroke="#d6e0e7" stroke-width="1"/>
+<text x="375.0" y="408" fill="#51687a" font-size="13" font-weight="400" text-anchor="middle">40</text>
+<path d="M 477.0 178 L 477.0 385" stroke="#d6e0e7" stroke-width="1"/>
+<text x="477.0" y="408" fill="#51687a" font-size="13" font-weight="400" text-anchor="middle">80</text>
+<text x="47" y="199" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Graph − Memo DFS</text>
+<text x="507" y="199" fill="#aa4d24" font-size="14" font-weight="600" text-anchor="end">+46.3   [+25.2, +70.1]</text>
+<path d="M 337.18828966146754 216 L 451.67224098957877 216" stroke="#aa4d24" stroke-width="4"/>
+<circle cx="391.160727708328" cy="216" r="6" fill="#aa4d24"/>
+<text x="47" y="272" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Lazy − Memo DFS</text>
+<text x="507" y="272" fill="#51687a" font-size="14" font-weight="600" text-anchor="end">-3.8   [-12.1, +3.8]</text>
+<path d="M 242.25345663539255 289 L 282.60807558331226 289" stroke="#51687a" stroke-width="4"/>
+<circle cx="263.3528081249765" cy="289" r="6" fill="#51687a"/>
+<text x="47" y="345" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Graph − Words</text>
+<text x="507" y="345" fill="#087565" font-size="14" font-weight="600" text-anchor="end">-38.1   [-79.9, -3.3]</text>
+<path d="M 69.2185490781228 362 L 264.6533289323188 362" stroke="#087565" stroke-width="4"/>
+<circle cx="175.91316291668858" cy="362" r="6" fill="#087565"/>
+<text x="573" y="198" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Words</text>
+<text x="1026" y="198" fill="#51687a" font-size="14" font-weight="600" text-anchor="end">10,240 + 33,837 = 44,077</text>
+<path d="M 573 212 L 675.4 212" stroke="#275f9e" stroke-width="13"/>
+<path d="M 675.4 212 L 1013.77 212" stroke="#087565" stroke-width="13"/>
+<text x="573" y="256" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Memo DFS</text>
+<text x="1026" y="256" fill="#51687a" font-size="14" font-weight="600" text-anchor="end">7,050 + 14,857 = 21,907</text>
+<path d="M 573 270 L 643.5 270" stroke="#275f9e" stroke-width="13"/>
+<path d="M 643.5 270 L 792.0699999999999 270" stroke="#087565" stroke-width="13"/>
+<text x="573" y="314" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Graph</text>
+<text x="1026" y="314" fill="#51687a" font-size="14" font-weight="600" text-anchor="end">8,689 + 22,397 = 31,086</text>
+<path d="M 573 328 L 659.89 328" stroke="#275f9e" stroke-width="13"/>
+<path d="M 659.89 328 L 883.86 328" stroke="#087565" stroke-width="13"/>
+<text x="573" y="372" fill="#142d43" font-size="15" font-weight="600" text-anchor="start">Lazy</text>
+<text x="1026" y="372" fill="#51687a" font-size="14" font-weight="600" text-anchor="end">7,589 + 12,665 = 20,254</text>
+<path d="M 573 386 L 648.89 386" stroke="#275f9e" stroke-width="13"/>
+<path d="M 648.89 386 L 775.54 386" stroke="#087565" stroke-width="13"/>
+<text x="31" y="462" fill="#51687a" font-size="15" font-weight="400" text-anchor="start">Timing uses the median of three runs per scene. All methods reached identical bounds. Only 17 scenes entered layer 4.</text>
+</g></svg>

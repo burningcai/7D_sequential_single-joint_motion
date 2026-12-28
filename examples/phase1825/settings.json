@@ -1,0 +1,22 @@
+{
+  "lock1821": "0b8a198e319fa916d30a84690b5afd0dc8984300c8c6ce315e0756a63b82b7cc",
+  "inputs": {
+    "docs/phase1825/protocol.md": "618dc4b831624bb8aaa97c8b191e5a917c8672deb9faa9cf82df23d898158613",
+    "examples/phase175/dev.jsonl": "f94f176e984a5821112f0b1ab2f757fcc7b9ce6f17f792b51630223bb178a3d7",
+    "arm7/finite1824.py": "af084bf293b6515814e256ca24102689b13ad79faf811cf33ec08c8d3047119f",
+    "arm7/orders1825.py": "09306516d391bc2923707240056ba1fb5efed7fcf8956a3668b70c944a83c005",
+    "arm7/cover1825.py": "2911ab34a1f495c6ef179f353d0f2ea99ddb67775a76aeb922524ef9421723c7",
+    "arm7/phase1825.py": "524e5819e03e6cd18e2cfb0a65f87a43b658a8fc9d3e9005f831bec8f9d8a76d"
+  },
+  "base": 38000000,
+  "per_robot": 24,
+  "repeats": 3,
+  "workers": 4,
+  "methods": [
+    "words",
+    "memo",
+    "graph",
+    "lazy"
+  ],
+  "snapshot_ms": 200
+}
