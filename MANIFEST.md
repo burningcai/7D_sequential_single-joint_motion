@@ -141,3 +141,19 @@
 | 2026-12-29 00:36 | Phase 18.29 | tests/test_phase1829.py | test | 成本模型与复算测试 |
 | 2026-12-29 00:36 | Phase 18.29 | docs/phase1829.md | documentation | 指令切换成本与工程价值 |
 | 2026-12-29 00:36 | Phase 18.29 | README.md | documentation | 成本分析入口 |
+| 2026-12-29 11:21 | Phase 18.30 | docs/phase1830/protocol.md | protocol | 新场景配对比较事前方案 |
+| 2026-12-29 11:21 | Phase 18.30 | arm7/phase1830.py | code | 冻结、调度、断点续跑与归档 |
+| 2026-12-29 11:21 | Phase 18.30 | arm7/search1830.py | code | 四层连续搜索与统一时间预算 |
+| 2026-12-29 11:21 | Phase 18.30 | arm7/report1830.py | code | 归档验证与分层配对分析 |
+| 2026-12-29 11:21 | Phase 18.30 | arm7/inspect1830.py | code | 逐对下界比较与路径重放 |
+| 2026-12-29 11:21 | Phase 18.30 | arm7/plot1830.py | code | 配对差值图生成器 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/lock.json | protocol | 实验配置与源文件指纹 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/before_resume.json | data | 续跑前已完成的 257 份记录指纹 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/logs.zip | data | 300 个场景及全部 3600 次调用 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/snapshots.csv | data | 三个时限逐次上下界与判定 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/summary.json | result | 主比较、消融及计算量 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/hashes.json | result | 归档与复算文件校验值 |
+| 2026-12-29 11:21 | Phase 18.30 | examples/phase1830/comparison.svg | visualization | 独立判定与共同上界差值 |
+| 2026-12-29 11:21 | Phase 18.30 | tests/test_phase1830.py | test | 预算、覆盖、复算与断点一致性 |
+| 2026-12-29 11:21 | Phase 18.30 | docs/phase1830.md | documentation | 独立确认结果与局限 |
+| 2026-12-29 11:21 | Phase 18.30 | README.md | documentation | 独立确认实验入口 |

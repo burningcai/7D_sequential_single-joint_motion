@@ -1,0 +1,73 @@
+{
+  "base": 39000000,
+  "per_robot": 100,
+  "robots": [
+    "panda",
+    "iiwa",
+    "ur5e"
+  ],
+  "repeats": 3,
+  "workers": 8,
+  "methods": [
+    "full",
+    "generic_bb",
+    "no_box_collision",
+    "no_projection"
+  ],
+  "cuts_ms": [
+    200,
+    1000,
+    5000
+  ],
+  "primary_ms": 1000,
+  "batch": 4096,
+  "probes": 128,
+  "slice_ms": 12.0,
+  "width": 0.002,
+  "radii": [
+    0.003,
+    0.003,
+    0.009,
+    0.055
+  ],
+  "draws": 20000,
+  "seed": 1830,
+  "lock1821": "0b8a198e319fa916d30a84690b5afd0dc8984300c8c6ce315e0756a63b82b7cc",
+  "power": [
+    {
+      "discordance": 0.1,
+      "effect": 0.05,
+      "approx": 0.792035661400756
+    },
+    {
+      "discordance": 0.1,
+      "effect": 0.08,
+      "approx": 0.9949019682881137
+    },
+    {
+      "discordance": 0.2,
+      "effect": 0.05,
+      "approx": 0.49554219618069567
+    },
+    {
+      "discordance": 0.2,
+      "effect": 0.08,
+      "approx": 0.8828163868054619
+    }
+  ],
+  "files": {
+    "docs/phase1830/protocol.md": "58d291599f72fc3ebd0b5c336a9c6ed3647b74a2e2f6b6510aae8b504be19a42",
+    "examples/phase1825/scenes.jsonl": "f1b067c1917074da0ac2385d8762b7f634721193305dc0f6ff5508aeabd1b851",
+    "arm7/phase1830.py": "16dc4db042975883756714a23f9543a5b4f0dd9b4cfc3c1a011dafe8974d40bb",
+    "arm7/search1830.py": "f5ffbd0187087f379b61a077a206d55c2cce967243011872a094dcf2e19e6afe",
+    "arm7/report1830.py": "e0e5724b8f6fcd90078e22062811d81a7cd5ab2a11845b0f154c1faf98121e32",
+    "arm7/phase1822.py": "9cfefc246eae95797b93ec8e2edc47a0e7960e3c983a30537ac28e33aaa99306",
+    "arm7/report1822.py": "ab9bc18b8b7ecea7b7da9f269447a86e75d0d3ee2fd369feacb4e311dd9f6650",
+    "arm7/audit1822.py": "57184342cdbc37170e576eab956bf629ec684cac7321c96025436ce2b8f2a07d",
+    "arm7/finite1824.py": "af084bf293b6515814e256ca24102689b13ad79faf811cf33ec08c8d3047119f",
+    "arm7/orders1825.py": "09306516d391bc2923707240056ba1fb5efed7fcf8956a3668b70c944a83c005",
+    "arm7/cover1825.py": "2911ab34a1f495c6ef179f353d0f2ea99ddb67775a76aeb922524ef9421723c7",
+    "arm7/ablate1825.py": "79bbafd892c1ab0c0cce0874acf25724167c8df83c7ab38b83966b3814683380",
+    "arm7/wordbb1825.py": "63d1cefce336caf6f18a0306abd020231d64847a10750e56d43fdcd39c096844"
+  }
+}

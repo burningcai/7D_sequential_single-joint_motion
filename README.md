@@ -74,6 +74,7 @@ uv run --locked python -m arm7.demo --policy examples/phase10/student.pt --adapt
 | [Phase 18.27](#phase-1827) | 数值可靠性与独立证据复核 | 逐叶检查三个最少五指令案例，比较两档数值余量 |
 | [Phase 18.28](#phase-1828) | 文献查新与创新性审查 | 区分最少使用关节数与最少指令数，核对三个严格档案例 |
 | [Phase 18.29](#phase-1829) | 指令切换成本与工程价值 | 估算路径执行时间，分析换轴成本的临界值 |
+| [Phase 18.30](#phase-1830) | 独立场景确认实验 | 比较相同时间内确定最少指令数的能力，区分找路径与排除短路径的贡献 |
 
 [训练与监控](#training) · [独立测试结果](#phase-10-results) · [复现 Phase 10](#reproduce-10)
 
@@ -1336,6 +1337,18 @@ uv run --locked python -m pytest -q tests/test_phase1828.py
 
 ~~~powershell
 uv run --locked python -m pytest -q tests/test_phase1829.py
+~~~
+
+<a id="phase-1830"></a>
+## Phase 18.30 · 独立场景确认实验
+
+[事前方案](docs/phase1830/protocol.md) · [阶段报告](docs/phase1830.md) · [配对图](examples/phase1830/comparison.svg) · [逐次结果](examples/phase1830/snapshots.csv) · [原始记录](examples/phase1830/logs.zip)
+
+在 Panda、iiwa、UR5e 各 100 个全新位置场景中，每种方法各跑三轮。1 秒内，完整方法独立确定最少指令数的比例为 **781/900（86.78%）**，逐序列分支定界为 **713/900（79.22%）**。按场景配对，差值为 **+7.56 个百分点**，95% 置信区间为 **[+4.78, +10.56]**。该时限下两者的下界逐次相同，新增判定来自及时找到匹配下界的路径，其中 65/68 为四指令路径。
+
+~~~powershell
+uv run --locked python -m arm7.report1830
+uv run --locked python -m pytest -q tests/test_phase1830.py
 ~~~
 
 <a id="training"></a>

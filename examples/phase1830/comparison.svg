@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 652" width="1160" height="652">
+<title>Independent minimum-command decisions on 300 new scenes</title>
+<rect width="1160" height="652" fill="#fafcfc"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="16">
+<text x="34" y="35" fill="#007365" font-size="14" font-weight="700" text-anchor="start">PHASE 18.30     /     FROZEN BENCHMARK</text>
+<text x="34" y="74" fill="#132f46" font-size="27" font-weight="700" text-anchor="start">How often does the planner establish the minimum command count?</text>
+<text x="34" y="104" fill="#4c6476" font-size="16" font-weight="400" text-anchor="start">300 scenes, 3 robot models, 3 runs per method. Each method must find its own path and exclude all shorter ones.</text>
+<rect x="18" y="202" width="1124" height="49" rx="8" fill="#e3f2ee"/>
+<path d="M590.0 152 L590.0 303" stroke="#738c9c" stroke-width="1.5"/>
+<path d="M590.0 387 L590.0 583" stroke="#738c9c" stroke-width="1.5"/>
+<text x="34" y="141" fill="#4c6476" font-size="15" font-weight="600" text-anchor="start">Budget</text>
+<text x="151" y="141" fill="#4c6476" font-size="15" font-weight="600" text-anchor="start">Full</text>
+<text x="315" y="141" fill="#4c6476" font-size="15" font-weight="600" text-anchor="start">Per-word B&amp;B</text>
+<text x="525" y="141" fill="#4c6476" font-size="15" font-weight="600" text-anchor="start">Full minus comparison (pp)</text>
+<text x="910" y="141" fill="#4c6476" font-size="15" font-weight="600" text-anchor="start">Difference [95% CI]</text>
+<text x="34" y="182" fill="#132f46" font-size="17" font-weight="700" text-anchor="start">200 ms</text>
+<text x="151" y="182" fill="#007365" font-size="16" font-weight="600" text-anchor="start">723/900  (80.3%)</text>
+<text x="315" y="182" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">655/900  (72.8%)</text>
+<path d="M650.6666666666667 177 L728.6666666666666 177" stroke="#007365" stroke-width="3"/>
+<path d="M650.6666666666667 171 L650.6666666666667 183" stroke="#007365" stroke-width="2"/>
+<path d="M728.6666666666666 171 L728.6666666666666 183" stroke="#007365" stroke-width="2"/>
+<circle cx="688.2222222222222" cy="177" r="5.5" fill="#007365"/>
+<text x="910" y="182" fill="#007365" font-size="16" font-weight="600" text-anchor="start">+7.56   [+4.67, +10.67]</text>
+<text x="34" y="232" fill="#132f46" font-size="17" font-weight="700" text-anchor="start">1 s  *</text>
+<text x="151" y="232" fill="#007365" font-size="16" font-weight="600" text-anchor="start">781/900  (86.8%)</text>
+<text x="315" y="232" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">713/900  (79.2%)</text>
+<path d="M652.1111111111111 227 L727.2222222222222 227" stroke="#007365" stroke-width="3"/>
+<path d="M652.1111111111111 221 L652.1111111111111 233" stroke="#007365" stroke-width="2"/>
+<path d="M727.2222222222222 221 L727.2222222222222 233" stroke="#007365" stroke-width="2"/>
+<circle cx="688.2222222222222" cy="227" r="5.5" fill="#007365"/>
+<text x="910" y="232" fill="#007365" font-size="16" font-weight="600" text-anchor="start">+7.56   [+4.78, +10.56]</text>
+<text x="34" y="282" fill="#132f46" font-size="17" font-weight="700" text-anchor="start">5 s</text>
+<text x="151" y="282" fill="#007365" font-size="16" font-weight="600" text-anchor="start">864/900  (96.0%)</text>
+<text x="315" y="282" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">819/900  (91.0%)</text>
+<path d="M620.3333333333334 277 L692.5555555555555 277" stroke="#007365" stroke-width="3"/>
+<path d="M620.3333333333334 271 L620.3333333333334 283" stroke="#007365" stroke-width="2"/>
+<path d="M692.5555555555555 271 L692.5555555555555 283" stroke="#007365" stroke-width="2"/>
+<circle cx="655.0" cy="277" r="5.5" fill="#007365"/>
+<text x="910" y="282" fill="#007365" font-size="16" font-weight="600" text-anchor="start">+5.00   [+2.33, +7.89]</text>
+<text x="34" y="333" fill="#132f46" font-size="20" font-weight="700" text-anchor="start">Secondary comparisons at 1 second</text>
+<text x="34" y="362" fill="#4c6476" font-size="15" font-weight="400" text-anchor="start">Shared bound uses the shortest verified path available to any method in the same scene and run by 1 s.</text>
+<text x="34" y="410" fill="#132f46" font-size="16" font-weight="400" text-anchor="start">Per-word B&amp;B · shared bound</text>
+<path d="M590.0 405 L590.0 405" stroke="#355f98" stroke-width="3"/>
+<path d="M590.0 399 L590.0 411" stroke="#355f98" stroke-width="2"/>
+<path d="M590.0 399 L590.0 411" stroke="#355f98" stroke-width="2"/>
+<circle cx="590.0" cy="405" r="5.5" fill="#355f98"/>
+<text x="910" y="410" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">+0.00   [+0.00, +0.00]</text>
+<text x="34" y="450" fill="#132f46" font-size="16" font-weight="400" text-anchor="start">No box collision · own path</text>
+<path d="M679.5555555555555 445 L773.4444444444445 445" stroke="#355f98" stroke-width="3"/>
+<path d="M679.5555555555555 439 L679.5555555555555 451" stroke="#355f98" stroke-width="2"/>
+<path d="M773.4444444444445 439 L773.4444444444445 451" stroke="#355f98" stroke-width="2"/>
+<circle cx="725.7777777777778" cy="445" r="5.5" fill="#355f98"/>
+<text x="910" y="450" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">+10.44   [+6.89, +14.11]</text>
+<text x="34" y="490" fill="#132f46" font-size="16" font-weight="400" text-anchor="start">No box collision · shared bound</text>
+<path d="M691.1111111111111 485 L780.6666666666666 485" stroke="#355f98" stroke-width="3"/>
+<path d="M691.1111111111111 479 L691.1111111111111 491" stroke="#355f98" stroke-width="2"/>
+<path d="M780.6666666666666 479 L780.6666666666666 491" stroke="#355f98" stroke-width="2"/>
+<circle cx="734.4444444444443" cy="485" r="5.5" fill="#355f98"/>
+<text x="910" y="490" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">+11.11   [+7.78, +14.67]</text>
+<text x="34" y="530" fill="#132f46" font-size="16" font-weight="400" text-anchor="start">No projection · own path</text>
+<path d="M712.7777777777778 525 L808.1111111111111 525" stroke="#355f98" stroke-width="3"/>
+<path d="M712.7777777777778 519 L712.7777777777778 531" stroke="#355f98" stroke-width="2"/>
+<path d="M808.1111111111111 519 L808.1111111111111 531" stroke="#355f98" stroke-width="2"/>
+<circle cx="759.0" cy="525" r="5.5" fill="#355f98"/>
+<text x="910" y="530" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">+13.00   [+9.44, +16.78]</text>
+<text x="34" y="570" fill="#132f46" font-size="16" font-weight="400" text-anchor="start">No projection · shared bound</text>
+<path d="M595.7777777777778 565 L630.4444444444445 565" stroke="#355f98" stroke-width="3"/>
+<path d="M595.7777777777778 559 L595.7777777777778 571" stroke="#355f98" stroke-width="2"/>
+<path d="M630.4444444444445 559 L630.4444444444445 571" stroke="#355f98" stroke-width="2"/>
+<circle cx="611.6666666666667" cy="565" r="5.5" fill="#355f98"/>
+<text x="910" y="570" fill="#355f98" font-size="16" font-weight="600" text-anchor="start">+1.67   [+0.44, +3.11]</text>
+<text x="525.0" y="603" fill="#4c6476" font-size="14" font-weight="400" text-anchor="middle">-5</text>
+<text x="590.0" y="603" fill="#4c6476" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="850.0" y="603" fill="#4c6476" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<path d="M34 614 L1124 614" stroke="#d2dde3" stroke-width="1"/>
+<text x="34" y="638" fill="#4c6476" font-size="15" font-weight="400" text-anchor="start">* Primary comparison. Paired 95% percentile intervals resample scenes within robot models. Positive values favor Full.</text>
+</g></svg>
